@@ -9,6 +9,12 @@ export default function Page() {
       opts={{
         pageType: "AboutPage",
         heroImage: "consultationRoom",
+        leadImage: {
+          img: "team",
+          caption:
+            "Our team at the Medcare front desk, Chapaguri Road, North Bongaigaon.",
+          priority: true,
+        },
         imageIn: [
           { match: /why medcare was started/i, img: "cmeTalk" },
           { match: /how we work/i, img: "consultation" },

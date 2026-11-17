@@ -23,7 +23,7 @@ import {
 } from "@/lib/content";
 import { bookingHref } from "@/lib/booking-context";
 import { siteConfig } from "@/lib/site-config";
-import { images, imgSrcSet, type ImageKey } from "@/lib/images";
+import { images, imgSrcSet, type ImageKey, type SiteImage } from "@/lib/images";
 import { pageGraph } from "@/lib/page-schema";
 import { pageMeta } from "@/lib/metadata";
 
@@ -38,6 +38,8 @@ export interface ContentPageOptions {
   heroImage?: ImageKey;
   /** Insert an image block inside the section whose heading matches. */
   imageIn?: { match: RegExp; img: ImageKey; caption?: string }[];
+  /** Lead figure after the hero intro, before the first section. */
+  leadImage?: { img: ImageKey; caption?: string; priority?: boolean };
   /** Replace the section body with custom content. */
   slots?: { match: RegExp; node: React.ReactNode }[];
   pageType?: "WebPage" | "AboutPage" | "ContactPage" | "CollectionPage" | "FAQPage";
@@ -115,6 +117,7 @@ export default function ContentPage({
 
       <div className="page-body">
         <div className="pb-main">
+          {opts.leadImage ? <LeadFigure lead={opts.leadImage} /> : null}
           {page.sections.map((s, i) => (
             <ContentSection key={i} section={s} page={page} opts={opts} />
           ))}
@@ -124,6 +127,46 @@ export default function ContentPage({
 
       {!opts.hideCta ? <CtaBand url={url} /> : null}
     </>
+  );
+}
+
+const LEAD_SIZES = "(max-width: 1000px) 100vw, 960px";
+
+function LeadFigure({
+  lead,
+}: {
+  lead: NonNullable<ContentPageOptions["leadImage"]>;
+}) {
+  const im: SiteImage = images[lead.img];
+  return (
+    <figure className="lead-img">
+      <picture>
+        {im.avif ? (
+          <source
+            type="image/avif"
+            srcSet={im.avif}
+            sizes={LEAD_SIZES}
+            media="(min-width: 1001px)"
+          />
+        ) : null}
+        {im.src.endsWith(".webp") ? (
+          <source type="image/webp" srcSet={imgSrcSet(im)} sizes={LEAD_SIZES} />
+        ) : null}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={im.jpg ?? im.src}
+          srcSet={imgSrcSet(im, ".jpg")}
+          sizes={LEAD_SIZES}
+          alt={im.alt}
+          width={im.width}
+          height={im.height}
+          loading={lead.priority ? "eager" : "lazy"}
+          fetchPriority={lead.priority ? "high" : undefined}
+          decoding="async"
+        />
+      </picture>
+      {lead.caption ? <figcaption>{lead.caption}</figcaption> : null}
+    </figure>
   );
 }
 

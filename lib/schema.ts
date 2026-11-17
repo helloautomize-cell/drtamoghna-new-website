@@ -197,7 +197,10 @@ export const clinicNode = {
   name: siteConfig.name,
   alternateName: ["Medcare", "Medcare Clinic Bongaigaon"],
   url: `${base}/`,
-  image: `${base}/images/medcare-storefront.jpg`,
+  image: [
+    `${base}/images/medcare-storefront.jpg`,
+    `${base}/images/medcare-team.jpg`,
+  ],
   logo: `${base}/brand/medcare-logo.png`,
   // Maps pin resolved via g.page -> place id 0x3758ffe383475f4b, CID below.
   // geo is the same pin's coordinates (clinicGeoCoordinates).

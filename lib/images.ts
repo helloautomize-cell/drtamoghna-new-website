@@ -94,6 +94,14 @@ export const images = {
     height: 960,
     alt: "Reception desk at Medcare, where patients register on arrival",
   },
+  team: {
+    src: `${B}/medcare-team.webp`, widths: [800, 1200, 1600],
+    avif: `${B}/medcare-team.avif`,
+    jpg: `${B}/medcare-team.jpg`,
+    width: 1600,
+    height: 1067,
+    alt: "The Medcare team at the reception desk of Medcare Diabetes, Obesity and Echocardiography Clinic, Bongaigaon",
+  },
   examRoom: {
     src: `${B}/clinic/clinic-exam-room.jpg`, widths: [640, 1536],
     width: 1536,
