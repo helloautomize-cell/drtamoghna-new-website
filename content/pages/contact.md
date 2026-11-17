@@ -17,14 +17,14 @@ Emergency notice above the form: This form is not for emergencies. In a medical 
 
 ### Form (`#book`)
 
-The shared slot booking form (same component as /book/): hourly slots saved to the clinic's private Google Sheet.
+The shared slot booking form (same component as /book/): hourly slots come from the clinic's private Google Sheet; submitting opens WhatsApp with the request written out.
 
 - What brings you in? New consultation · Follow-up · Show reports · Test only
 - Reason for visit, or "Which test?" for Test only, with a short prep note under the select
 - Choose a day and time: 14 day strip plus "More dates" (today to 30 days ahead); only open hourly slots can be picked
 - Your details: name, mobile number, "Anything we should know?" note (optional, 300 characters), consent checkbox
-- Button: Request appointment
-- Under the form: "No advance payment. Pay at the clinic by cash, UPI or card." and the confirmation timing line
+- Button: Send on WhatsApp
+- Under the form: "WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.", then "No advance payment. Pay at the clinic by cash, UPI or card." and the confirmation timing line
 
 ### Contact cards (beside the form, over the clinic image)
 - **Call** 60031 21297 or 93651 75235

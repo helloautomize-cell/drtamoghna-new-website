@@ -1,15 +1,13 @@
 import { type FormEvent, type RefObject } from "react";
-import { CalendarDays, CheckCircle2, Info, Phone } from "lucide-react";
+import { CalendarDays, CheckCircle2, Info, MessageCircle } from "lucide-react";
 import RouteLink from "@/components/RouteLink";
 import {
   VISIT_TYPES,
-  prettyDate,
   reasonsFor,
   type VisitType,
 } from "@/data/booking-options";
-import { maskMobile } from "@/lib/booking-schema";
 import { siteConfig } from "@/lib/site-config";
-import CallMenu from "@/components/CallMenu";
+import { whatsappUrl } from "@/lib/whatsapp";
 
 /**
  * The single source of booking-form markup: visit type cards, reason/test
@@ -69,10 +67,15 @@ export type BookingFieldsProps = {
   formId?: string;
   values: BookingValues;
   errors: BookingErrors;
-  isSubmitting: boolean;
-  startedAt: string;
-  /** Code-defined surface name sent to the action (book, home, contact). */
-  surface: string;
+  /** True once a valid submit has opened WhatsApp: the sent panel replaces
+   *  the button row while the filled form stays in place. */
+  sent: boolean;
+  /** The wa.me link built for this submission, for "Open WhatsApp again". */
+  waUrl: string;
+  sentRef: RefObject<HTMLHeadingElement | null>;
+  submitRef: RefObject<HTMLButtonElement | null>;
+  /** "Edit details" returns the button row with values untouched. */
+  onEdit: () => void;
   today: string;
   maxDate: string;
   stripDays: DayStripItem[];
@@ -84,9 +87,6 @@ export type BookingFieldsProps = {
   slotsLoading: boolean;
   offline: boolean;
   liveText: string;
-  /** "That time just filled up" style error pinned near the slot grid. */
-  slotError: string | null;
-  slotErrorRef: RefObject<HTMLParagraphElement | null>;
   prepNote: string | null;
   setField: <K extends keyof BookingValues>(
     key: K,
@@ -103,9 +103,11 @@ export function BookingFields({
   formId,
   values,
   errors,
-  isSubmitting,
-  startedAt,
-  surface,
+  sent,
+  waUrl,
+  sentRef,
+  submitRef,
+  onEdit,
   today,
   maxDate,
   stripDays,
@@ -115,8 +117,6 @@ export function BookingFields({
   slotsLoading,
   offline,
   liveText,
-  slotError,
-  slotErrorRef,
   prepNote,
   setField,
   pickDate,
@@ -295,16 +295,6 @@ export function BookingFields({
         {!slotsLoading && dayNote ? (
           <p className="fld-note bk-daynote">{dayNote}</p>
         ) : null}
-        {slotError ? (
-          <p
-            className="fld-err form-err bk-slot-err"
-            role="alert"
-            tabIndex={-1}
-            ref={slotErrorRef}
-          >
-            {slotError}
-          </p>
-        ) : null}
         {err("date")}
         {err("slotStart")}
       </fieldset>
@@ -389,12 +379,67 @@ export function BookingFields({
           autoComplete="off"
         />
       </div>
-      <input type="hidden" name="startedAt" value={startedAt} />
-      <input type="hidden" name="surface" value={surface} />
 
-      <button className="bform-submit" type="submit" disabled={isSubmitting}>
-        {isSubmitting ? "Sending..." : "Request appointment"}
-      </button>
+      {sent ? (
+        <div className="bform-sent" role="status" aria-live="polite">
+          <span className="bk-tick" aria-hidden>
+            <CheckCircle2 size={30} strokeWidth={2} />
+          </span>
+          <h2 tabIndex={-1} ref={sentRef}>
+            Your message is ready in WhatsApp
+          </h2>
+          <p>
+            {`Press Send in WhatsApp to request your appointment. ${siteConfig.doctor.name}'s team will confirm your time by WhatsApp or phone.`}
+          </p>
+          <div className="bk-acts">
+            <a
+              className="btn btn-p"
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle size={17} strokeWidth={2} aria-hidden /> Open
+              WhatsApp again
+            </a>
+            <button type="button" className="btn ghost" onClick={onEdit}>
+              Edit details
+            </button>
+          </div>
+          <p className="fld-note">
+            No WhatsApp? Call{" "}
+            {siteConfig.phone.numbers.map((n, i) => (
+              <span key={n.tel}>
+                {i > 0 ? " or " : ""}
+                <a href={`tel:${n.tel}`}>{n.display}</a>
+              </span>
+            ))}
+          </p>
+        </div>
+      ) : (
+        <>
+          <button className="bform-submit" type="submit" ref={submitRef}>
+            <MessageCircle size={17} strokeWidth={2} aria-hidden /> Send on
+            WhatsApp
+          </button>
+          <p className="fld-note under">
+            WhatsApp opens with your details written for you. Press Send in
+            WhatsApp to finish.
+          </p>
+          <noscript>
+            <p className="fld-note under">
+              JavaScript is off, so this form cannot build your message.{" "}
+              <a
+                href={whatsappUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Message us on WhatsApp
+              </a>{" "}
+              instead.
+            </p>
+          </noscript>
+        </>
+      )}
       <p className="fld-note under">
         No advance payment. Pay at the clinic by cash, UPI or card.
       </p>
@@ -410,90 +455,4 @@ export function BookingFields({
   );
 }
 
-/** Shown after a request is accepted (or silently accepted). */
-export function BookingSuccessCard({
-  bookingId,
-  mobile,
-  date,
-  slotLabel,
-  visitType,
-  reason,
-  onBookAnother,
-}: {
-  bookingId?: string;
-  mobile?: string;
-  date?: string;
-  slotLabel?: string;
-  visitType?: string;
-  reason?: string;
-  onBookAnother: () => void;
-}) {
-  return (
-    <div className="bform bk-success" role="status">
-      <span className="bk-tick" aria-hidden>
-        <CheckCircle2 size={30} strokeWidth={2} />
-      </span>
-      <h2>Request received</h2>
-      <p>
-        Not confirmed yet. We will call you within 30 to 60 minutes during
-        clinic hours.
-      </p>
-      {date && slotLabel ? (
-        <p className="bk-sum">
-          <b>{prettyDate(date)}</b> · {slotLabel}
-        </p>
-      ) : null}
-      {visitType && reason ? (
-        <p className="bk-sum">
-          {visitType}: {reason}
-        </p>
-      ) : null}
-      {bookingId ? (
-        <p className="bk-sum">
-          Booking ID: <b>{bookingId}</b>
-        </p>
-      ) : null}
-      {mobile ? (
-        <p className="bk-sum">We will call {maskMobile(mobile)}</p>
-      ) : null}
-      <button type="button" className="btn ghost" onClick={onBookAnother}>
-        Book another
-      </button>
-    </div>
-  );
-}
 
-/** Same mobile already has a request for that day. */
-export function BookingDuplicateCard({
-  onBookAnother,
-}: {
-  onBookAnother: () => void;
-}) {
-  return (
-    <div className="bform bk-success" role="status">
-      <span className="bk-tick" aria-hidden>
-        <CheckCircle2 size={30} strokeWidth={2} />
-      </span>
-      <h2>You already have a request for that day</h2>
-      <p>
-        We will call you soon, or call{" "}
-        {siteConfig.phone.numbers.map((n, i) => (
-          <span key={n.tel}>
-            {i > 0 ? " or " : ""}
-            <a href={`tel:${n.tel}`}>{n.display}</a>
-          </span>
-        ))}
-        .
-      </p>
-      <div className="bk-acts">
-        <CallMenu className="btn btn-p">
-          <Phone size={17} strokeWidth={2} aria-hidden /> Call{" "}
-          {siteConfig.phone.display}
-        </CallMenu>
-        <button type="button" className="btn ghost" onClick={onBookAnother}>
-          Pick another day
-        </button>
-      </div>
-    </div>
-  );
-}

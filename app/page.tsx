@@ -290,7 +290,7 @@ export default function Home() {
           online.
         </SectionHeading>
         <div className="book-home">
-          <DeferredBooking surface="home" layout="compact" />
+          <DeferredBooking layout="compact" />
         </div>
       </section>
 

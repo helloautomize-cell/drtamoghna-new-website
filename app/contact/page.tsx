@@ -73,7 +73,6 @@ export default async function Page({
 
         <div className="contact-grid">
           <BookingFormController
-            surface="contact"
             layout="compact"
             formId="book"
             initialVisitType={prefill?.visitType}

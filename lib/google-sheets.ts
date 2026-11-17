@@ -1,9 +1,10 @@
 /**
  * Google Sheets client over a private Apps Script web app
- * (docs/sheets-apps-script.gs). One "book" call does the capacity check and
- * the append under a lock inside the Sheet; "availability" returns slots
- * with places left. The shared secret travels in the POST body; it is
- * server only and never logged.
+ * (docs/sheets-apps-script.gs). Only the "availability" action is used:
+ * it returns slots with places left for the booking form's day strip.
+ * Appointment requests leave the site through WhatsApp, so the "book"
+ * action is no longer called. The shared secret travels in the POST
+ * body; it is server only and never logged.
  */
 
 const TIMEOUT_MS = 15000;
@@ -41,23 +42,6 @@ export type AvailabilityResponse =
       dates: AvailabilityDate[];
     }
   | { ok: false };
-
-export type BookingPayload = {
-  id: string;
-  source: string;
-  name: string;
-  mobile: string;
-  visitType: string;
-  reason: string;
-  date: string;
-  slotStart: string;
-  notes: string;
-  consent: string;
-};
-
-export type BookResponse =
-  | { ok: true; code: "ok"; slot: string }
-  | { ok: false; code?: string };
 
 async function postToWebhook(body: Record<string, unknown>): Promise<unknown> {
   const controller = new AbortController();
@@ -106,21 +90,4 @@ export async function getAvailability(
   })) as AvailabilityResponse;
   availCache.set(key, { at: Date.now(), data: json });
   return json;
-}
-
-/**
- * Book one slot. The capacity check happens inside the Apps Script under a
- * lock. Throws on HTTP, JSON or timeout errors; callers catch. Every book
- * call clears the availability cache so counts stay fresh.
- */
-export async function bookSlot(booking: BookingPayload): Promise<BookResponse> {
-  try {
-    const json = (await postToWebhook({
-      action: "book",
-      booking,
-    })) as BookResponse;
-    return json;
-  } finally {
-    availCache.clear();
-  }
 }

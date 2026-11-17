@@ -24,7 +24,7 @@ export function BookingFormMock() {
         <label>Reason for visit</label>
         <div className="fld">Diabetes or high sugar</div>
       </div>
-      <div className="pm-btn">Request appointment</div>
+      <div className="pm-btn">Send on WhatsApp</div>
       <p style={{ margin: 0, fontSize: 11.5, color: "var(--ink-2)", lineHeight: 1.4 }}>
         We confirm most requests within 30 to 60 minutes during clinic hours.
       </p>

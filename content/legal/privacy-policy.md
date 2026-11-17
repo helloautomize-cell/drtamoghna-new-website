@@ -23,7 +23,7 @@ This policy explains how we handle personal data you share with us through this 
 - Contact by email or WhatsApp: the details you choose to send
 - Technical data: basic device and browser data needed to run and secure the website. With your consent only, anonymous usage data through Google Analytics (see section 9)
 
-When you request an appointment online, your name, mobile number, visit reason, chosen time and note are saved to a private Google Sheet that only Medcare staff can open. We use them only to arrange your visit.
+Appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice's WhatsApp number. The website itself does not store or email them. We use the details you send only to arrange your visit.
 
 We ask you not to send detailed medical information through the website form.
 
@@ -58,14 +58,14 @@ For patients under 18, we ask that a parent or legal guardian make the appointme
 Only as needed:
 - **Clinic staff** involved in your care, who are bound to keep it confidential
 - **Other doctors, labs or hospitals** you are referred to or choose, with your knowledge
-- **Service providers** that help us run the clinic and website: messaging and email (WhatsApp, email), secure cloud storage, website hosting, Google (the private Google Sheet and Apps Script that store and alert us about booking requests), and, with consent, website analytics. Device makers' secure portals may process test data from monitoring devices.
+- **Service providers** that help us run the clinic and website: messaging and email (WhatsApp, email), secure cloud storage, website hosting, Google (the private Google Sheet and Apps Script that provide the bookable days and time slots), and, with consent, website analytics. Device makers' secure portals may process test data from monitoring devices.
 - **Authorities**, when the law requires it (for example, notifiable diseases or a court order)
 
 Some of these providers may store data outside India, under their own security and privacy terms and in line with Indian law.
 
 ### 8. how long we keep information
 - Medical records: at least 3 years from your last visit, or longer if needed for a legal case or complaint
-- Website booking requests that do not lead to a visit: 12 months, then deleted
+- Appointment requests that do not lead to a visit: 12 months, then deleted
 - Analytics data (only with consent): 2 months
 After these periods, we delete or securely destroy the data.
 
@@ -87,7 +87,7 @@ To use any of these rights, contact our privacy contact (section 12). We may nee
 - Paper records are kept in locked storage at the clinic
 - Digital records are kept in password-protected accounts with two-step verification
 - Only people who need the data for your care can access it
-- The website uses encrypted connections (HTTPS). Booking requests are stored in a private Google Sheet that only Medcare staff can open, not in a public database
+- The website uses encrypted connections (HTTPS). Appointment requests reach the clinic through WhatsApp; the website itself does not store them
 If a data breach affects you, we will inform you and the Data Protection Board as the law requires.
 
 ### 12. privacy contact and complaints

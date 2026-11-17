@@ -22,7 +22,6 @@ import type { BookingLayout, BookingValues } from "@/components/forms/booking-fi
  */
 
 type ControllerProps = {
-  surface: string;
   layout: BookingLayout;
   formId?: string;
   initialVisitType?: BookingValues["visitType"];
@@ -95,7 +94,11 @@ function BookingSkeleton() {
         </div>
       </fieldset>
 
-      <span className="bform-submit bks-submit">Request appointment</span>
+      <span className="bform-submit bks-submit">Send on WhatsApp</span>
+      <p className="fld-note under">
+        WhatsApp opens with your details written for you. Press Send in
+        WhatsApp to finish.
+      </p>
       <p className="fld-note under">
         No advance payment. Pay at the clinic by cash, UPI or card.
       </p>

@@ -7,7 +7,7 @@ import {
   useState,
   type FormEvent,
 } from "react";
-import { getSlots, submitBooking } from "@/lib/booking-action";
+import { getSlots } from "@/lib/booking-action";
 import {
   addDays,
   bookingSchema,
@@ -21,12 +21,10 @@ import {
   slotLabel,
   stripDateLabel,
 } from "@/data/booking-options";
-import { ContactFallbackPanel } from "@/components/forms/contact-fallback-panel";
-import LeadTracker from "@/components/LeadTracker";
+import { bookingWhatsappUrl, whatsappUrl } from "@/lib/whatsapp";
+import { trackEvent } from "@/lib/analytics";
 import {
-  BookingDuplicateCard,
   BookingFields,
-  BookingSuccessCard,
   emptyBookingValues,
   type BookingErrors,
   type BookingLayout,
@@ -39,25 +37,14 @@ import type { AvailabilityDate } from "@/lib/google-sheets";
 /**
  * State and submission for the shared booking form. Loads the 14 day strip
  * on mount (and single days for "More dates"), validates with the shared
- * zod schema, calls submitBooking and swaps in the success, duplicate or
- * fallback card. When the Sheet is unreachable the clinic's standard slots
- * stay selectable; the book call still checks capacity.
+ * zod schema, then opens WhatsApp with the request written out. Nothing is
+ * sent to or stored by the website; the patient presses Send in WhatsApp.
+ * When the Sheet is unreachable the clinic's standard slots stay
+ * selectable.
  */
 
 const LEAD_MS = 60 * 60 * 1000; // same-day lead, mirrors MinLeadMinutes
-const FALLBACK_MESSAGE =
-  "Your request could not be sent just now. Please call or WhatsApp us and we will book you in.";
-
-type Phase = "form" | "success" | "duplicate" | "failed";
-
-type SuccessData = {
-  bookingId?: string;
-  mobile?: string;
-  date?: string;
-  slotLabel?: string;
-  visitType?: string;
-  reason?: string;
-};
+const MIN_SUBMIT_MS = 3000; // bots submit instantly; humans cannot
 
 /** The clinic's standard hours as a day view, for the offline fallback. */
 function offlineDay(date: string): AvailabilityDate {
@@ -79,14 +66,11 @@ function offlineDay(date: string): AvailabilityDate {
 }
 
 export function BookingFormController({
-  surface,
   layout,
   formId,
   initialVisitType = "",
   initialReason = "",
 }: {
-  /** Where the request came from: book, home or contact. */
-  surface: string;
   layout: BookingLayout;
   /** Anchor on the form element so old #book links keep working. */
   formId?: string;
@@ -95,8 +79,9 @@ export function BookingFormController({
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9]/g, "");
   const formRef = useRef<HTMLFormElement>(null);
-  const slotErrorRef = useRef<HTMLParagraphElement>(null);
-  const [startedAt] = useState(() => new Date().toISOString());
+  const sentRef = useRef<HTMLHeadingElement>(null);
+  const submitRef = useRef<HTMLButtonElement>(null);
+  const [startedAt] = useState(() => Date.now());
   // IST date string is the same on server and client except within the
   // seconds around an IST midnight boundary.
   const [today] = useState(() => istDateString());
@@ -106,15 +91,13 @@ export function BookingFormController({
     reason: initialReason,
   });
   const [errors, setErrors] = useState<BookingErrors>({});
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [phase, setPhase] = useState<Phase>("form");
-  const [success, setSuccess] = useState<SuccessData>({});
+  const [sent, setSent] = useState(false);
+  const [waUrl, setWaUrl] = useState("");
   const [days, setDays] = useState<Record<string, AvailabilityDate>>({});
   const [stripOrder, setStripOrder] = useState<string[]>([]);
   const [loadingDays, setLoadingDays] = useState(true);
   const [offline, setOffline] = useState(false);
   const [liveText, setLiveText] = useState("");
-  const [slotError, setSlotError] = useState<string | null>(null);
 
   /* ------------------------- Availability --------------------------- */
 
@@ -178,6 +161,12 @@ export function BookingFormController({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // The sent panel swaps in under the filled form; move focus to its
+  // heading so the status is announced where the button was.
+  useEffect(() => {
+    if (sent) sentRef.current?.focus();
+  }, [sent]);
+
   /* ---------------------------- Handlers ----------------------------- */
 
   function setField<K extends keyof BookingValues>(
@@ -195,7 +184,6 @@ export function BookingFormController({
       return next;
     });
     setErrors((e) => (e[key] ? { ...e, [key]: undefined } : e));
-    if (key === "slotStart") setSlotError(null);
   }
 
   function pickDate(date: string) {
@@ -206,7 +194,6 @@ export function BookingFormController({
       date: undefined,
       slotStart: undefined,
     }));
-    setSlotError(null);
     if (!days[date]) loadDay(date);
     else {
       const n = days[date].slots.filter((s) => s.open).length;
@@ -235,9 +222,21 @@ export function BookingFormController({
     el?.focus();
   }
 
-  async function onSubmit(event: FormEvent<HTMLFormElement>) {
+  /** The picked slot's visible label, e.g. "10 am to 11 am". */
+  function timeLabel(date: string, slotStart: string): string {
+    const fromGrid = days[date]?.slots.find((s) => s.start === slotStart);
+    if (fromGrid) return fromGrid.label;
+    const end =
+      STANDARD_SLOTS.find(
+        (s) => s.day === dayName(date) && s.start === slotStart,
+      )?.end ?? slotStart;
+    return slotLabel(slotStart, end);
+  }
+
+  function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
+
     const parsed = bookingSchema.safeParse(values);
     if (!parsed.success) {
       const next: BookingErrors = {};
@@ -256,59 +255,54 @@ export function BookingFormController({
       return;
     }
     setErrors({});
-    setSlotError(null);
-    setIsSubmitting(true);
-    try {
-      // Build from the live form so a bot's honeypot value is sent as typed.
-      const fd = new FormData(form);
-      fd.set("name", parsed.data.name);
-      fd.set("mobile", parsed.data.mobile);
-      fd.set("visitType", parsed.data.visitType);
-      fd.set("reason", parsed.data.reason);
-      fd.set("date", parsed.data.date);
-      fd.set("slotStart", parsed.data.slotStart);
-      fd.set("notes", parsed.data.notes);
-      fd.set("consent", parsed.data.consent ? "on" : "");
-      fd.set("startedAt", startedAt);
-      fd.set("surface", surface);
 
-      const res = await submitBooking(fd);
-      if (res.ok) {
-        setSuccess({
-          bookingId: res.bookingId,
-          mobile: res.mobile ?? parsed.data.mobile,
-          date: parsed.data.date,
-          slotLabel:
-            res.slotLabel ??
-            slots?.find((s) => s.start === parsed.data.slotStart)?.label,
-          visitType: parsed.data.visitType,
-          reason: parsed.data.reason,
-        });
-        setPhase("success");
-      } else if (res.reason === "slot_unavailable") {
-        setValues((v) => ({ ...v, slotStart: "" }));
-        setSlotError(
-          "Sorry, that time just filled up. Please pick another time.",
-        );
-        await loadDay(parsed.data.date);
-        slotErrorRef.current?.focus();
-      } else if (res.reason === "duplicate") {
-        setPhase("duplicate");
-      } else {
-        setPhase("failed");
-      }
-    } finally {
-      setIsSubmitting(false);
+    // Honeypot filled or impossibly fast: silently accept so bots do not
+    // retry or adapt. The panel shows with the generic WhatsApp link and
+    // no details are used.
+    const fd = new FormData(form);
+    if (fd.get("website") || Date.now() - startedAt < MIN_SUBMIT_MS) {
+      setWaUrl(whatsappUrl());
+      setSent(true);
+      return;
     }
+
+    const d = parsed.data;
+    const url = bookingWhatsappUrl({
+      visitType: d.visitType,
+      reasonLabel: d.visitType === "Test only" ? "Which test" : "Reason for visit",
+      reason: d.reason,
+      date: d.date,
+      time: timeLabel(d.date, d.slotStart),
+      name: d.name,
+      mobile: d.mobile,
+      notes: d.notes,
+    });
+    setWaUrl(url);
+
+    // Open inside the submit gesture so popup blockers let it through:
+    // phones switch to the app in place, desktops get a new tab. A blank
+    // placeholder window is opened first because window.open(url, ...,
+    // "noopener") returns null even when the tab opens; if the placeholder
+    // itself is blocked we fall back to this tab.
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+    } else {
+      const w = window.open("", "_blank");
+      if (w) {
+        w.opener = null;
+        w.location.href = url;
+      } else {
+        window.location.href = url;
+      }
+    }
+    trackEvent("whatsapp_click", { placement: "booking_form" });
+    trackEvent("generate_lead", { form_type: "booking_whatsapp" });
+    setSent(true);
   }
 
-  function reset() {
-    setValues({ ...emptyBookingValues });
-    setErrors({});
-    setSlotError(null);
-    setSuccess({});
-    setPhase("form");
-    if (today) loadStrip(today);
+  function editDetails() {
+    setSent(false);
+    requestAnimationFrame(() => submitRef.current?.focus());
   }
 
   /* ---------------------------- Derived ------------------------------ */
@@ -368,31 +362,6 @@ export function BookingFormController({
             ? "All times are taken for this day. Pick another day."
             : null;
 
-  if (phase === "failed") {
-    return <ContactFallbackPanel message={FALLBACK_MESSAGE} />;
-  }
-  if (phase === "duplicate") {
-    return <BookingDuplicateCard onBookAnother={reset} />;
-  }
-  if (phase === "success") {
-    return (
-      <>
-        {/* Silently accepted bot submits have no bookingId; the old flow
-            rejected them before /thank-you/, so no lead event for them. */}
-        {success.bookingId ? <LeadTracker formType="appointment" /> : null}
-        <BookingSuccessCard
-          bookingId={success.bookingId}
-          mobile={success.mobile}
-          date={success.date}
-          slotLabel={success.slotLabel}
-          visitType={success.visitType}
-          reason={success.reason}
-          onBookAnother={reset}
-        />
-      </>
-    );
-  }
-
   return (
     <BookingFields
       layout={layout}
@@ -401,9 +370,11 @@ export function BookingFormController({
       formId={formId}
       values={values}
       errors={errors}
-      isSubmitting={isSubmitting}
-      startedAt={startedAt}
-      surface={surface}
+      sent={sent}
+      waUrl={waUrl}
+      sentRef={sentRef}
+      submitRef={submitRef}
+      onEdit={editDetails}
       today={today}
       maxDate={today ? addDays(today, 30) : ""}
       stripDays={stripDays}
@@ -413,8 +384,6 @@ export function BookingFormController({
       slotsLoading={values.date ? !selected : loadingDays}
       offline={offline}
       liveText={liveText}
-      slotError={slotError}
-      slotErrorRef={slotErrorRef}
       prepNote={prepNote}
       setField={setField}
       pickDate={pickDate}

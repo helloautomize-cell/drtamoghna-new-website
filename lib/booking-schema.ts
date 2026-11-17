@@ -2,12 +2,10 @@ import { z } from "zod";
 import { VISIT_TYPES, isReasonFor } from "@/data/booking-options";
 
 /**
- * Shared booking schema for the slot booking form. Client forms use it for
- * inline errors; the server action parses again before anything reaches the
- * Sheet. Dates are checked in Asia/Kolkata, matching the Apps Script.
+ * Shared booking schema for the slot booking form. The client form uses it
+ * for inline errors before the request is written into a WhatsApp message.
+ * Dates are checked in Asia/Kolkata, matching the Apps Script.
  */
-
-export const CONSENT_VERSION = "v1";
 
 const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;
 const YMD = /^\d{4}-\d{2}-\d{2}$/;
@@ -103,10 +101,3 @@ export const bookingSchema = z
 export type BookingInput = z.input<typeof bookingSchema>;
 export type BookingData = z.output<typeof bookingSchema>;
 export type BookingField = keyof BookingData;
-
-/** Show only the ends of a number: "9876543210" -> "98XXXXXX10". */
-export function maskMobile(mobile: string): string {
-  return mobile.length > 4
-    ? `${mobile.slice(0, 2)}XXXXXX${mobile.slice(-2)}`
-    : mobile;
-}
