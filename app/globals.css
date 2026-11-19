@@ -5742,3 +5742,95 @@ button.btn.ghost {
   flex: none;
   display: block;
 }
+
+/* ------------------------- Patient answer pages ------------------------- */
+.answer-who {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  padding: 16px 20px;
+  margin: 22px 0 0;
+  background: #fff;
+}
+.answer-who svg {
+  flex: none;
+  color: var(--primary-500);
+  margin-top: 3px;
+}
+.answer-who p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.answer-who b {
+  color: var(--ink);
+}
+.answer-quick-box .glance-h {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.answer-quick-box .glance-h svg {
+  color: var(--primary-500);
+}
+.answer-quick p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.answer-main {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 14px;
+  min-height: 48px;
+  margin: 18px 0 8px;
+  padding: 16px 20px;
+  border: 1px solid var(--primary-100);
+  border-left: 4px solid var(--primary);
+  border-radius: 14px;
+  color: var(--ink);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.answer-main:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-card);
+}
+.answer-main-k {
+  grid-column: 1;
+  font: 600 13.5px/1.4 var(--sans);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--primary-700);
+}
+.answer-main-t {
+  grid-column: 1;
+  font: 600 17px/1.4 var(--sans);
+}
+.answer-main svg {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  color: var(--primary-500);
+}
+.answer-lead p {
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 68ch;
+}
+.patient-answers .pa-intro,
+.patient-answers .pa-all {
+  font-size: 17px;
+}
+.patient-answers .pa-all a,
+.answer-hub-link a {
+  color: var(--primary-500);
+  font-weight: 600;
+}
+.answer-hub-link {
+  margin: 18px 0 0;
+  font-size: 17px;
+}

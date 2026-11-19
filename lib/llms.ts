@@ -39,7 +39,7 @@ const SOCIAL_PROFILES = [
 
 /** Entity statement, site-plan section 1 (word for word). */
 export const ENTITY_STATEMENT =
-  "Medcare is a physician-led clinic run by Dr. Tamoghna Das, MBBS, MD (Internal Medicine), with a Post Graduate Fellowship in Echocardiography (JROP, Delhi). He is a member of the Indian Academy of Echocardiography (IAE) and the European Society of Cardiology (ESC). He performs and reports every echocardiogram himself. Medcare brings diabetes, obesity and heart care under one roof, with an echocardiography lab with strain imaging, a weekly heart failure clinic run by Dr. Das, and in-house tests, so most patients can be examined, tested and treated in one place. The clinic is on Chapaguri Road, North Bongaigaon, Assam, founded in September 2023, and offers consultations, echocardiography with strain imaging, ECG, patch Holter monitoring, 24-hour blood pressure monitoring, continuous glucose monitoring, HbA1c testing, spirometry, body composition analysis, diabetic foot checks and sleep studies, a pharmacy counter and lab sample collection through an accredited partner laboratory. It is open Monday to Saturday from 9 am to 8:30 pm and Sunday from 9 am to 3:30 pm. Patients come from Bongaigaon, Chirang, Kokrajhar, Dhubri, Goalpara, Barpeta and other parts of Northeast India.";
+  "Medcare is a physician-led clinic run by Dr. Tamoghna Das, MBBS, MD (Medicine), with a Post Graduate Fellowship in Echocardiography (JROP, Delhi). He is a member of the Indian Academy of Echocardiography (IAE) and the European Society of Cardiology (ESC). He performs and reports every echocardiogram himself. Medcare brings diabetes, obesity and heart care under one roof, with an echocardiography lab with strain imaging, a weekly heart failure clinic run by Dr. Das, and in-house tests, so most patients can be examined, tested and treated in one place. The clinic is on Chapaguri Road, North Bongaigaon, Assam, founded in September 2023, and offers consultations, echocardiography with strain imaging, ECG, patch Holter monitoring, 24-hour blood pressure monitoring, continuous glucose monitoring, HbA1c testing, spirometry, body composition analysis, diabetic foot checks and sleep studies, a pharmacy counter and lab sample collection through an accredited partner laboratory. It is open Monday to Saturday from 9 am to 8:30 pm and Sunday from 9 am to 3:30 pm. Patients come from Bongaigaon, Chirang, Kokrajhar, Dhubri, Goalpara, Barpeta and other parts of Northeast India.";
 
 const GROUP_ORDER: { label: string; match: (u: string) => boolean }[] = [
   {
@@ -70,7 +70,12 @@ const GROUP_ORDER: { label: string; match: (u: string) => boolean }[] = [
         "/faqs/",
         "/contact/",
         "/health-library/",
+        "/answers/",
       ].includes(u),
+  },
+  {
+    label: "Patient answers (questions patients ask, and the page that answers each)",
+    match: (u) => u.startsWith("/answers/") && u !== "/answers/",
   },
   {
     label: "Health Library articles",
@@ -137,6 +142,15 @@ export function llmsTxt(): string {
     out.push(`## ${label}`, "");
     for (const p of list) {
       const desc = p.description ? `, ${p.description}` : "";
+      if (p.url.startsWith("/answers/") && p.url !== "/answers/") {
+        const fm = getPage(p.url).frontmatter as Record<string, unknown>;
+        const q = String(fm.title || p.title);
+        const main = typeof fm.mainPage === "string" ? fm.mainPage : "";
+        out.push(
+          `- Q: ${q} A: ${SITE_BASE}${p.url}${main ? ` (main page: ${SITE_BASE}${main})` : ""}`,
+        );
+        continue;
+      }
       out.push(`- [${p.title}](${SITE_BASE}${p.url})${desc}`);
       if (p.url === "/dr-tamoghna-das/") {
         const entries = getPage(p.url).sections

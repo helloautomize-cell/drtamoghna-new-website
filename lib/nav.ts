@@ -253,6 +253,7 @@ export const mobileNav: MobileNavItem[] = [
     href: "/coming-from-outside-bongaigaon/",
   },
   { type: "link", label: "Health Library", href: "/health-library/" },
+  { type: "link", label: "Patient answers", href: "/answers/" },
   { type: "link", label: "FAQs", href: "/faqs/" },
   { type: "link", label: "Contact", href: "/contact/" },
 ];
@@ -304,6 +305,7 @@ export const footerColumns: { heading: string; links: NavLink[] }[] = [
       },
       { label: "FAQs", href: "/faqs/" },
       { label: "Health Library", href: "/health-library/" },
+      { label: "Patient answers", href: "/answers/" },
       { label: "Contact", href: "/contact/" },
     ],
   },

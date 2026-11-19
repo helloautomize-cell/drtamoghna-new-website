@@ -5,7 +5,7 @@ import TextSizeSwitch from "./TextSizeSwitch";
 
 /**
  * Desktop utility bar (master-rules 3.1): thin white bar, hairline below.
- * Left: Plan your visit · Health Library. Right: hours, phone link, red
+ * Left: Plan your visit · Visiting doctors · Health Library · Patient answers. Right: hours, phone link, red
  * emergency line, A / A+ text-size switch. Hidden below 1024px (.ubar-wrap).
  */
 export default function UtilityBar() {
@@ -15,7 +15,8 @@ export default function UtilityBar() {
         <span>
           <RouteLink href="/plan-your-visit/">Plan your visit</RouteLink> ·{" "}
           <RouteLink href="/visiting-doctors/">Visiting doctors</RouteLink> ·{" "}
-          <RouteLink href="/health-library/">Health Library</RouteLink>
+          <RouteLink href="/health-library/">Health Library</RouteLink> ·{" "}
+          <RouteLink href="/answers/">Patient answers</RouteLink>
         </span>
         <span>
           <Clock size={16} strokeWidth={2} aria-hidden />

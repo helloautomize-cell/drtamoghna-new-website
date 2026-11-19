@@ -265,6 +265,11 @@ export default function Home() {
             Visit the Health Library <ArrowRight size={18} strokeWidth={2} aria-hidden />
           </RouteLink>
         </p>
+        <p className="more-link">
+          <RouteLink className="link-arrow" href="/answers/">
+            Read patient answers <ArrowRight size={18} strokeWidth={2} aria-hidden />
+          </RouteLink>
+        </p>
       </section>
 
       {/* 09 / Quick answers */}

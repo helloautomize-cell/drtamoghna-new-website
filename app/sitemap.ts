@@ -7,6 +7,8 @@ import { SITE_BASE } from "@/lib/metadata";
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = allContentUrls()
     .filter((u) => u !== "/thank-you/")
+    // Answer pages that canonicalise to an existing page stay out of the sitemap.
+    .filter((u) => typeof (getPage(u).frontmatter as Record<string, unknown>).canonical !== "string")
     .map((url) => {
       const file = contentFile(url);
       let lastMod: Date | undefined;

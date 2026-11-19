@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
+import PatientAnswers from "@/components/PatientAnswers";
 import ConfirmChip from "@/components/ConfirmChip";
 import ServiceBadgeCard from "@/components/ServiceBadgeCard";
 import RouteLink from "@/components/RouteLink";
@@ -254,6 +255,8 @@ export default function PostPage({
         <ReviewerBox lastReviewed={fm.lastReviewed} />
         <AuthorBox url={url} />
         <PostNotice />
+
+        <PatientAnswers url={url} />
 
         {related.length ? (
           <section className="psec" aria-labelledby="rel-svc">

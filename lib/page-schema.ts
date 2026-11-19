@@ -189,3 +189,120 @@ export function pageGraph({
 }
 
 export const schemaIds = ids;
+
+/* ------------------------------ answer pages ------------------------------ */
+
+const ANSWER_ABOUT_TYPES = new Set([
+  "MedicalCondition",
+  "MedicalSignOrSymptom",
+  "MedicalTest",
+  "ImagingTest",
+  "MedicalProcedure",
+  "MedicalSpecialty",
+  "Drug",
+  "DrugClass",
+]);
+
+/**
+ * One @graph for a patient answer page: MedicalWebPage (speakable quick
+ * answer, relatedLink to the main page it supports), FAQPage from the
+ * visible FAQs and a BreadcrumbList. Physician, clinic and website are
+ * referenced by @id only, never redefined.
+ */
+export function answerGraph({
+  page,
+  crumbs,
+  faqs,
+  mainPage,
+  directAnswer,
+  sources,
+}: {
+  page: ParsedPage;
+  crumbs: { name: string; href: string }[];
+  faqs: Faq[];
+  mainPage: string;
+  directAnswer: string;
+  sources: string[];
+}) {
+  const fm = page.frontmatter;
+  const url = `${SITE_BASE}${fm.url}`;
+  const about = fm.about
+    ? {
+        "@type": ANSWER_ABOUT_TYPES.has(fm.about.type) ? fm.about.type : "MedicalCondition",
+        name: fm.about.name,
+        ...(fm.about.alternateName
+          ? {
+              alternateName: Array.isArray(fm.about.alternateName)
+                ? fm.about.alternateName
+                : [fm.about.alternateName],
+            }
+          : {}),
+      }
+    : mainPage === "/"
+      ? { "@id": ids.clinic }
+      : { "@id": ids.physician };
+  const node: Record<string, unknown> = {
+    "@type": "MedicalWebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: fm.title,
+    headline: (fm.h1 || fm.title).replace(/\*/g, ""),
+    description: fm.description,
+    abstract: directAnswer,
+    inLanguage: "en-IN",
+    isPartOf: [{ "@id": ids.website }, { "@id": `${SITE_BASE}/answers/#webpage` }],
+    about,
+    author: { "@id": ids.clinic },
+    publisher: { "@id": ids.clinic },
+    reviewedBy: { "@id": ids.physician },
+    medicalAudience: { "@type": "MedicalAudience", audienceType: "Patient" },
+    speakable: { "@type": "SpeakableSpecification", cssSelector: [".answer-quick"] },
+    relatedLink: `${SITE_BASE}${mainPage}`,
+    breadcrumb: { "@id": `${url}#breadcrumb` },
+  };
+  if (fm.datePublished) node.datePublished = fm.datePublished;
+  if (fm.dateModified) node.dateModified = fm.dateModified;
+  if (fm.lastReviewed) node.lastReviewed = fm.lastReviewed;
+  const cites = sources.filter((s) => !/medcare\.org\.in/i.test(s));
+  if (cites.length)
+    node.citation = cites.map((s) => ({ "@type": "CreativeWork", name: s }));
+  const graph: Record<string, unknown>[] = [breadcrumbNode(url, crumbs), node];
+  if (faqs.length) graph.push({ ...faqNode(faqs, stripHtml), "@id": `${url}#faq` });
+  return { "@context": "https://schema.org", "@graph": graph };
+}
+
+/** Hub: CollectionPage with an ItemList of every answer page. */
+export function answersHubGraph(
+  items: { url: string; name: string }[],
+  crumbs: { name: string; href: string }[],
+  description: string,
+) {
+  const url = `${SITE_BASE}/answers/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbNode(url, crumbs),
+      {
+        "@type": "CollectionPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: "Patient answers",
+        description,
+        inLanguage: "en-IN",
+        isPartOf: { "@id": ids.website },
+        publisher: { "@id": ids.clinic },
+        reviewedBy: { "@id": ids.physician },
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: items.length,
+          itemListElement: items.map((it, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: `${SITE_BASE}${it.url}`,
+            name: it.name,
+          })),
+        },
+      },
+    ],
+  };
+}

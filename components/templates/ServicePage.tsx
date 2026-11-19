@@ -28,6 +28,7 @@ import { serviceTabs, type ServiceCard } from "@/lib/services";
 import { serviceBadges, type BadgeSlug } from "@/lib/service-badges";
 import { pageGraph } from "@/lib/page-schema";
 import JsonLd from "@/components/JsonLd";
+import PatientAnswers from "@/components/PatientAnswers";
 import EchoVideo from "@/components/EchoVideo";
 import { pageMeta } from "@/lib/metadata";
 import type { Metadata } from "next";
@@ -184,6 +185,8 @@ export default function ServicePage({ url }: { url: string }) {
               </div>
             </section>
           ) : null}
+
+          <PatientAnswers url={url} />
 
           <ReviewerBox lastReviewed={fm.lastReviewed} />
         </div>

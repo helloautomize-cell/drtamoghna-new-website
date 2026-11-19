@@ -21,6 +21,7 @@ import {
   type RenderToken,
 } from "@/lib/content";
 import RouteLink from "@/components/RouteLink";
+import { allAnswers } from "@/lib/answers";
 import { images } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
 import { pageGraph } from "@/lib/page-schema";
@@ -373,6 +374,26 @@ export default function Page() {
               <RouteLink href="/health-library/">
                 Browse the full Health Library
               </RouteLink>
+            </p>
+          </section>
+
+          <section className="psec" aria-labelledby="answers-reviewed">
+            <h2 id="answers-reviewed">Patient answers reviewed by Dr. Das</h2>
+            <p>
+              Short answers to the questions patients ask most, each medically
+              reviewed and approved by Dr. Das.
+            </p>
+            <div className="post-links">
+              {allAnswers()
+                .filter((a) => !a.canonical)
+                .map((a) => (
+                  <RouteLink className="post-link" key={a.url} href={a.url}>
+                    <span>{a.question}</span>
+                  </RouteLink>
+                ))}
+            </div>
+            <p>
+              <RouteLink href="/answers/">See all patient answers</RouteLink>
             </p>
           </section>
 
