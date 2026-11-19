@@ -72,7 +72,7 @@ Note for build: quotes are Dr. Das's own words from intake, lightly edited for r
 Current roles:
 - Secretary, Indian Medical Association (IMA), Bongaigaon branch
 - Secretary, Association of Physicians of India (API), Bongaigaon
-- Visiting Consultant, Swagat Hospital, Bongaigaon · Visiting Echocardiologist, Lower Assam Hospital, Bongaigaon (decision D1: shown here only)
+- Visiting Consultant, Swagat Hospital, Bongaigaon · Visiting Echocardiologist, Lower Assam Hospital, Bongaigaon
 
 Memberships:
 - Association of Physicians of India (API)
@@ -116,7 +116,7 @@ Mobile: 6 per group + "Show all (n)".
 1. **What kind of doctor is Dr. Tamoghna Das?**
    Dr. Das is a consultant physician with an MD in Medicine from Gauhati Medical College and Hospital. He looks after adults with long-term and everyday medical problems, with a focus on diabetes, weight, blood pressure and heart health. He also has fellowship training in echocardiography, so he performs and reports heart ultrasound scans himself at Medcare.
 2. **Does Dr. Das see heart patients?**
-   Yes. Many patients see Dr. Das for heart problems. He is an MD in Internal Medicine, the specialist many people call a general physician or internist, with a Post Graduate Fellowship in Clinical Echocardiography, and he works as an internal medicine and cardio-diabetic consultant. He examines, diagnoses and treats common heart conditions, including high blood pressure, heart failure, heart rhythm problems and heart risk in people with diabetes, and he performs and reports echocardiography, strain imaging and Holter monitoring himself at Medcare. Procedures such as angiography, angioplasty or a pacemaker are done in a hospital cardiology unit; if you need one, he will explain why and help you choose where to go.
+   Yes. Many patients see Dr. Das for heart problems. He is a consultant physician with a postgraduate MD in Internal Medicine and a Post Graduate Fellowship in Clinical Echocardiography, and he works as an internal medicine and cardio-diabetic consultant. Families who are looking for a general physician often come to him, and they get a specialist who can look after the heart, sugar and BP together. He examines, diagnoses and treats common heart conditions, including high blood pressure, heart failure, heart rhythm problems and heart risk in people with diabetes, and he performs and reports echocardiography, strain imaging and Holter monitoring himself at Medcare. Procedures such as angiography, angioplasty or a pacemaker are done in a hospital cardiology unit; if you need one, he will explain why and help you choose where to go.
 3. **Which languages does Dr. Das speak?**
    English, Assamese, Bengali, Bodo and Hindi. You can speak in the language you are most comfortable with, and he will explain your reports and plan in the same language.
 4. **Where does Dr. Das see patients?**

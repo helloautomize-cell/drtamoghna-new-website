@@ -2,7 +2,7 @@
 
 ```yaml
 title: "Can Type 2 Diabetes Be Reversed or Put Into Remission?"
-description: "Remission means blood sugar stays in a normal range for a sustained period without diabetes medicines. It is more likely when diabetes is recent and"
+description: "Can type 2 diabetes be reversed? Doctors call it remission: normal sugar without medicines for months. Who may reach it, and why it is not a cure."
 url: /health-library/type-2-diabetes-reversal-remission/
 category: "Type 2 Diabetes"
 badge: "diabetes"

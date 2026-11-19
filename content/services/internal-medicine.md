@@ -1,8 +1,8 @@
 # Internal medicine (hub)
 
 ```yaml
-title: "MD Medicine Physician in Bongaigaon | Medcare"
-description: "Adult medical care from an MD physician in Bongaigaon: fever, infections, fatty liver, joint pain, migraine, anaemia and long-term conditions."
+title: "Need a General Physician in Bongaigaon? See an MD Specialist"
+description: "Need a general physician in Bongaigaon? Dr. Tamoghna Das is a postgraduate MD in Internal Medicine for fever, diabetes, BP, heart, thyroid and more."
 url: /internal-medicine/
 lastReviewed: "2026-10-03"
 h1: "Internal *medicine*"
