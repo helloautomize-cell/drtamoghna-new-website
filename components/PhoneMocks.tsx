@@ -2,7 +2,7 @@ import { MessageCircle } from "lucide-react";
 
 /**
  * Code-built phone mock-ups for steps 1 and 6 of the StepTracker
- * (per IMAGE-GUIDE.md: booking form and a WhatsApp chat with "Medcare",
+ * (booking form and a WhatsApp chat with "Medcare",
  * no real names).
  */
 export function BookingFormMock() {

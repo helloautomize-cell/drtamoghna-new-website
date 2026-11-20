@@ -20,7 +20,7 @@ Diabetes can slowly damage the nerves and blood vessels of the feet, so a small 
 
 - **Who needs a check:** everyone with diabetes, at least once a year, and at every visit if your feet are at risk
 - **What we check:** feeling (nerves), pulses and blood flow, skin, nails, foot shape and footwear
-- **Tests at Medcare:** monofilament and vibration testing for nerves, Doppler for blood flow [CONFIRM: tests used, generic names only]
+- **Tests at Medcare:** monofilament and vibration testing for nerves, Doppler for blood flow
 - **Common causes of wounds:** walking barefoot, tight shoes, hot water bottles, cutting corns at home
 - **Key message:** look at your feet every day
 
@@ -48,7 +48,7 @@ Diabetes can slowly damage the nerves and blood vessels of the feet, so a small 
 3. **Nerve check.** Simple tests of feeling and vibration that do not hurt.
 4. **Blood-flow check.** Pulses and a handheld Doppler test of the foot arteries.
 5. **Risk grade.** You are told whether your feet are low, moderate or high risk, and how often they need checking.
-6. **Plan.** Daily foot care, footwear advice, sugar and BP control, and treatment for burning pain. For wounds, Dr. Das advises on dressing and infection, and explains if you need a surgeon or a hospital.
+6. **Plan.** Daily foot care, footwear advice, sugar and BP control, and treatment for burning pain. For wounds, I advise on dressing and infection, and explain if you need a surgeon or a hospital.
 
 ### Daily foot care at home
 
@@ -70,7 +70,7 @@ Diabetes can slowly damage the nerves and blood vessels of the feet, so a small 
 1. **How often should my feet be checked?**
    Everyone with diabetes should have a full foot check at least once a year. If you have lost feeling, have poor blood flow, or have had a wound before, your feet need checking at every visit, often every 1 to 3 months. Daily self-checks at home are just as important.
 2. **My feet burn at night. What can help?**
-   Burning, tingling and pins and needles are common signs of diabetic nerve damage. Better sugar control, vitamin B12 checks and specific medicines for nerve pain can help. Dr. Das will examine your feet, check for other causes and suggest treatment.
+   Burning, tingling and pins and needles are common signs of diabetic nerve damage. Better sugar control, vitamin B12 checks and specific medicines for nerve pain can help. I will examine your feet, check for other causes and suggest treatment.
 3. **Can I use home remedies on a diabetic foot wound?**
    Please do not apply home remedies, powders, oils or heat to a wound. They can hide infection or burn numb skin. Keep the wound clean and covered, take weight off the foot and get it seen quickly. Early care is the surest way to avoid serious problems.
 4. **What kind of footwear is best?**

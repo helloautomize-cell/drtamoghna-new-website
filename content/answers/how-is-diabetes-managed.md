@@ -42,7 +42,7 @@ At Medcare, Dr. Tamoghna Das, MBBS, MD (Medicine), Assam Reg. No. 20276, sees ev
 
 ### What happens at your first diabetes visit
 
-Dr. Das takes your history, reviews all medicines and old reports, and examines you, including your feet, BP and weight. HbA1c and finger-prick sugar are checked during the visit. Blood and urine samples for kidney, cholesterol and other tests are collected at Medcare and tested by an accredited partner laboratory. You leave with written targets, medicines, food advice and a follow-up date.
+I take your history, review all medicines and old reports, and examine you, including your feet, BP and weight. HbA1c and finger-prick sugar are checked during the visit. Blood and urine samples for kidney, cholesterol and other tests are collected at Medcare and tested by an accredited partner laboratory. You leave with written targets, medicines, food advice and a follow-up date.
 
 ### Sugar targets: fasting, after-meal and HbA1c
 
@@ -135,13 +135,13 @@ Diabetes cannot be wished away, but it can be controlled well enough to protect 
 3. **Is rice allowed if I have diabetes?**
    Yes, in a measured portion. Fill a quarter of the plate with rice, a quarter with fish, egg, dal or chicken, and half with vegetables. Eating vegetables and protein before rice also helps. You do not need to give up rice entirely; the total amount and what you eat with it matter most.
 4. **Can I get HbA1c done at Medcare?**
-   Yes. HbA1c and finger-prick sugar are done at Medcare and the HbA1c result is available during your visit, so Dr. Tamoghna Das can review it with you straight away. Other blood tests, such as kidney function and cholesterol, are collected at the clinic and tested by an accredited partner laboratory.
+   Yes. HbA1c and finger-prick sugar are done at Medcare and the HbA1c result is available during your visit, so I can review it with you straight away. Other blood tests, such as kidney function and cholesterol, are collected at the clinic and tested by an accredited partner laboratory.
 5. **Will I need insulin for type 2 diabetes?**
    Not everyone does. Insulin is advised when tablets and other medicines no longer keep HbA1c near target, when sugar is very high at diagnosis, in pregnancy, or during serious illness. Starting insulin is not a failure and it can often be simplified later. Your doctor will explain the reasons and the dose.
 6. **Do you see type 1 diabetes and young people?**
    Yes. Medcare treats adults and older teenagers, including young people with type 1 diabetes. Anyone under 18 must come with a parent or guardian. Insulin technique, treating low sugar and CGM are part of the care. Children with type 1 diabetes usually also need a paediatrician.
 7. **Can food advice be given in Assamese or Bengali?**
-   Yes. Dr. Tamoghna Das speaks English, Assamese, Bengali, Bodo and Hindi, so food advice can be discussed in the language you are most comfortable with. The advice is built around the food you already eat at home, including rice, fish, pitha and festival meals, and is reviewed at follow-up visits.
+   Yes. I speak English, Assamese, Bengali, Bodo and Hindi, so food advice can be discussed in the language you are most comfortable with. The advice is built around the food you already eat at home, including rice, fish, pitha and festival meals, and is reviewed at follow-up visits.
 
 ### Related questions this page covers
 

@@ -36,15 +36,15 @@ Intro: Short answers to the questions we hear most. For anything about your own 
 6. **Do I need to come fasting?**
    Only for some blood tests. Echo, ECG, Holter and most clinic tests need no fasting. When you book, tell us what you are coming for and we will tell you whether to fast. Do not skip diabetes medicines without asking.
 7. **When will I get my echo report?**
-   Dr. Das performs the echo himself and explains the findings straight after the scan. The written report is usually given the same day. [CONFIRM]
+   I perform the echo myself and explain the findings straight after the scan. The written report is usually given the same day.
 8. **Can I get a test without a consultation?**
-   Dr. Das prefers to see you first, because the right test depends on your symptoms and history. If another doctor has referred you for an echo or Holter, bring the referral note and call us to arrange it. [CONFIRM: referral-only tests accepted?]
+   I prefer to see you first, because the right test depends on your symptoms and history. If another doctor has referred you for an echo or Holter, bring the referral note and call us to arrange it.
 
 ### Payment
 9. **What payment methods do you accept?**
    Cash, UPI, and debit or credit cards.
 10. **Do you accept health insurance or cashless?**
-    Not for clinic visits. We give an itemised bill so you can claim from your insurer if your policy covers outpatient care. If you need admission, Dr. Das explains the hospital options and you choose one that suits your needs and insurance.
+    Not for clinic visits. We give an itemised bill so you can claim from your insurer if your policy covers outpatient care. If you need admission, I explain the hospital options and you choose one that suits your needs and insurance.
 11. **Are fees shown on the website?**
     No. Charges depend on the consultation and tests you need. Please call 60031 21297 or 93651 75235 for current charges.
 
@@ -54,9 +54,9 @@ Intro: Short answers to the questions we hear most. For anything about your own 
 13. **Can I ask a question on WhatsApp between visits?**
     You can send reports and simple questions on WhatsApp to 60031 21297 or 93651 75235. Treatment changes usually need a visit. WhatsApp is not watched for emergencies, so in an emergency call 108 or 112.
 14. **Do you see children?**
-    Medcare looks after adults and older teenagers, including young people with type 1 diabetes. Patients under 18 must come with a parent or guardian. [CONFIRM: minimum age]
+    Medcare looks after adults and older teenagers, including young people with type 1 diabetes. Patients under 18 must come with a parent or guardian.
 15. **Do you offer online or video consultations?**
-    Not at present. A first visit needs an examination in person. [CONFIRM]
+    Not at present. A first visit needs an examination in person.
 
 ### Privacy
 16. **Who sees my health information?**

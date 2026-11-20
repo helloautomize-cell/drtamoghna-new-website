@@ -82,7 +82,7 @@ No medicine should be started, stopped or changed without your doctor.
 
 ### Can HbA1c be tested and reviewed at the same visit in Bongaigaon?
 
-Yes. At Medcare, HbA1c and finger-prick sugar are done at the clinic and the HbA1c result is available during your visit, so Dr. Tamoghna Das can discuss it and change the plan the same day. Other blood tests usually report the same day. For the full diabetes care pathway, see [diabetes care in Bongaigaon](/diabetes-care/).
+Yes. At Medcare, HbA1c and finger-prick sugar are done at the clinic and the HbA1c result is available during your visit, so I can discuss it and change the plan the same day. Other blood tests usually report the same day. For the full diabetes care pathway, see [diabetes care in Bongaigaon](/diabetes-care/).
 
 ### How quickly can HbA1c come down?
 
@@ -118,7 +118,7 @@ A high HbA1c is a signal to rethink the plan, not a reason for blame. To have yo
 5. **How soon after a medicine change should I recheck HbA1c?**
    Recheck HbA1c about 3 months after a change, because it reflects the average sugar over the previous 2 to 3 months. Meanwhile, check fasting and after-meal sugar at home as your doctor advises. If readings are very high or you have low sugar episodes, contact the clinic before the planned test.
 6. **Can CGM help when sugar stays high?**
-   Yes. A CGM sensor records sugar every few minutes for up to about 14 days, showing when sugar rises after meals, overnight highs and hidden lows. This helps the doctor choose the right medicine and timing. At Medcare, Dr. Tamoghna Das fits the sensor on the back of the upper arm and reviews the report.
+   Yes. A CGM sensor records sugar every few minutes for up to about 14 days, showing when sugar rises after meals, overnight highs and hidden lows. This helps the doctor choose the right medicine and timing. At Medcare, I fit the sensor on the back of the upper arm and review the report.
 
 ### Related questions this page covers
 

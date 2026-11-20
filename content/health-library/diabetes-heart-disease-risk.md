@@ -413,7 +413,7 @@ Do not wait for a routine appointment in an emergency.
 
 ### At Medcare
 
-At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, Dr. Das looks at diabetes in the context of the person's wider health. Blood sugar is considered alongside blood pressure, weight, cholesterol, heart symptoms and other factors that may affect long-term cardiovascular health.
+At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, I look at diabetes in the context of the person's wider health. Blood sugar is considered alongside blood pressure, weight, cholesterol, heart symptoms and other factors that may affect long-term cardiovascular health.
 
 Depending on the clinical situation, Medcare has ECG, echocardiography with strain imaging, Holter monitoring, 24-hour ambulatory BP monitoring, HbA1c testing, body composition analysis and other listed diagnostic services available in-house.
 

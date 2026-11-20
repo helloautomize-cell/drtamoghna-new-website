@@ -349,7 +349,7 @@ In an emergency, call **108 or 112**.
 
 ### At Medcare
 
-At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, Dr. Das looks at blood sugar alongside weight, blood pressure and cardiovascular risk. HbA1c testing is available in-house, and the result is usually ready before the patient leaves.
+At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, I look at blood sugar alongside weight, blood pressure and cardiovascular risk. HbA1c testing is available in-house, and the result is usually ready before the patient leaves.
 
 Where appropriate, diabetes care, weight management and preventive health assessment can be considered together. The aim is to understand what your reports mean and what needs attention now.
 

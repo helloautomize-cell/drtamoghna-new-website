@@ -60,7 +60,7 @@ export default function EchoVideo() {
           </span>
         </button>
         <figcaption>
-          Inside our echo room. Dr. Das performs every echocardiogram himself.
+          Inside our echo room. I perform every echocardiogram myself.
         </figcaption>
       </figure>
     );
@@ -80,7 +80,7 @@ export default function EchoVideo() {
         onPlay={onPlay}
       />
       <figcaption>
-        Inside our echo room. Dr. Das performs every echocardiogram himself.
+        Inside our echo room. I perform every echocardiogram myself.
       </figcaption>
     </figure>
   );

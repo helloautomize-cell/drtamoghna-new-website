@@ -46,7 +46,7 @@ At Medcare, the analysis shows fat, muscle and water, not only kilograms.
 | Body water | Fluid in the body | Changes with hydration, food and time of day |
 | Weight, BMI and waist (measured separately) | Overall size and abdominal fat | Asian Indian cut-offs: BMI 23 overweight, 25 obesity; waist 90 cm men, 80 cm women |
 
-Depending on the machine, the report may also estimate visceral (deep abdominal) fat. Dr. Das explains which numbers matter most for you.
+Depending on the machine, the report may also estimate visceral (deep abdominal) fat. I explain which numbers matter most for you.
 
 ### How to prepare for the test
 
@@ -72,7 +72,7 @@ Depending on the machine, the report may also estimate visceral (deep abdominal)
 | ECG, and echo when useful | Heart check before more activity or medicines |
 | Sleep apnoea questions, and a sleep study if needed | Untreated sleep apnoea makes weight loss harder |
 
-At Medcare, HbA1c, ECG, body composition and BP are done at the clinic; blood samples for other tests are collected there and tested by an accredited partner laboratory. Dr. Das chooses only the tests that will change your plan.
+At Medcare, HbA1c, ECG, body composition and BP are done at the clinic; blood samples for other tests are collected there and tested by an accredited partner laboratory. I choose only the tests that will change your plan.
 
 ### How results shape your plan
 
@@ -108,7 +108,7 @@ Knowing what your weight is made of makes the plan more precise and safer. To ha
 3. **How accurate is body composition analysis?**
    It is an estimate. Results change with hydration, meals, exercise and time of day, and different machines give different numbers. It is most useful for tracking change over time on the same machine under similar conditions. More precise methods such as DEXA scans exist but are rarely needed for routine weight care.
 4. **Can I have body composition analysis without starting treatment?**
-   Dr. Das prefers to see you first, so that tests are chosen to answer a real question. Body composition is usually done as part of a weight-management or check-up consultation, where the result is explained together with your sugar, BP and other findings. Call the clinic to arrange a visit.
+   I prefer to see you first, so that tests are chosen to answer a real question. Body composition is usually done as part of a weight-management or check-up consultation, where the result is explained together with your sugar, BP and other findings. Call the clinic to arrange a visit.
 5. **Is body composition part of a preventive check-up at Medcare?**
    It can be. Medcare does not sell fixed packages; tests are chosen after a consultation. Body composition is one of the tests done at the clinic during a check-up when weight, waist, sugar or BP suggest it will help. See the preventive health check-up page for how tests are planned.
 6. **How long does the body composition test take?**

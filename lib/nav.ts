@@ -339,7 +339,6 @@ export const footerTagline =
  */
 export const builtRoutes = new Set([
   "/",
-  "/styleguide/",
   "/about/",
   "/dr-tamoghna-das/",
   "/services/",

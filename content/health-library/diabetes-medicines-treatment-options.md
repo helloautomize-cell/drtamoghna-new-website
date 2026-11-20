@@ -479,7 +479,7 @@ If you think you are having a medical emergency, **call 108 or 112**.
 
 ### At Medcare
 
-At Medcare Diabetes, Obesity and Echocardiography Clinic, Dr. Das looks at diabetes together with the other factors that commonly affect long-term health, including weight, blood pressure, heart health, thyroid problems and sleep.
+At Medcare Diabetes, Obesity and Echocardiography Clinic, I look at diabetes together with the other factors that commonly affect long-term health, including weight, blood pressure, heart health, thyroid problems and sleep.
 
 The assessment may include HbA1c, ECG, body composition analysis, diabetic foot checks or continuous glucose monitoring when clinically appropriate. HbA1c results are usually available before the patient leaves. Other blood tests can be done at a laboratory of the patient's choice.
 

@@ -66,7 +66,7 @@ At Medcare, the Holter is a disposable, wire-free patch, usually placed on the l
 3. **Normal life:** go about your usual routine, including work and walking.
 4. **Symptom log:** press the button or note the time and what you felt whenever palpitations happen.
 5. **Showering:** quick showers are fine, but do not bathe in a tub or swim.
-6. **Return and results:** the patch is returned, and Dr. Das analyses the recording and explains the results.
+6. **Return and results:** the patch is returned, and I analyse the recording and explain the results.
 
 ### What a Holter can show, and what happens next
 
@@ -80,7 +80,7 @@ The report shows your heart rate through day and night and any rhythm problems, 
 
 ### Other tests the doctor may add
 
-Depending on your history, Dr. Das may add an [echocardiogram](/heart-health/echocardiography/) to look at heart structure, and blood tests for thyroid, haemoglobin, sugar and electrolytes, collected at Medcare and tested by an accredited partner laboratory. All the heart tests are explained on [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
+Depending on your history, I may add an [echocardiogram](/heart-health/echocardiography/) to look at heart structure, and blood tests for thyroid, haemoglobin, sugar and electrolytes, collected at Medcare and tested by an accredited partner laboratory. All the heart tests are explained on [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
 
 ### How to describe your palpitations to the doctor
 
@@ -101,7 +101,7 @@ Cut down on strong tea, coffee and energy drinks, stop tobacco, limit alcohol, d
 
 ### When a cardiologist is needed
 
-A cardiologist is needed for ablation of a rhythm problem, pacemaker or defibrillator implantation, or complex rhythm disorders. At Medcare, Dr. Das explains why and helps you choose a hospital.
+A cardiologist is needed for ablation of a rhythm problem, pacemaker or defibrillator implantation, or complex rhythm disorders. At Medcare, I explain why and help you choose a hospital.
 
 ### In short
 
@@ -123,13 +123,13 @@ Capturing the heartbeat at the moment you feel it is the surest way to an answer
 2. **Can I bathe while wearing a Holter patch?**
    Quick showers are allowed with the patch Holter used at Medcare, but do not bathe in a tub, swim or soak the patch. Pat the area dry gently afterwards and do not rub it. If the patch starts to peel off, call the clinic for advice rather than pressing it back with other tape.
 3. **What if I have no palpitations during the Holter test?**
-   The recording still helps, because it shows your heart rhythm through day and night and may find problems you do not feel. If palpitations are infrequent, the patch can be worn for longer, about 7 to 10 days, or up to a month. Dr. Das decides the duration based on how often your symptoms come.
+   The recording still helps, because it shows your heart rhythm through day and night and may find problems you do not feel. If palpitations are infrequent, the patch can be worn for longer, about 7 to 10 days, or up to a month. I decide the duration based on how often your symptoms come.
 4. **Are palpitations always a heart problem?**
    No. Many palpitations come from tea or coffee, anxiety, poor sleep, fever, dehydration, an overactive thyroid, anaemia or medicines, with a normal heart. Some are rhythm problems that need treatment. An ECG, a Holter if needed, and simple blood tests usually sort out which group you are in.
 5. **Can too much tea cause palpitations?**
    Yes, in some people. Strong tea and coffee contain caffeine, which can trigger a racing heart and extra beats, especially on an empty stomach or with little sleep. Energy drinks and tobacco do the same. Cutting down for two weeks is a simple test; if palpitations continue, see a doctor.
 6. **Who reads the Holter report at Medcare?**
-   At Medcare, Dr. Tamoghna Das analyses the Holter recording and explains the results to you, linking any rhythm changes with the times in your symptom log. If a problem needs a cardiologist, for example for ablation or a pacemaker, he explains why and helps you choose a hospital.
+   At Medcare, I analyse the Holter recording and explain the results to you, linking any rhythm changes with the times in your symptom log. If a problem needs a cardiologist, for example for ablation or a pacemaker, I explain why and help you choose a hospital.
 
 ### Related questions this page covers
 

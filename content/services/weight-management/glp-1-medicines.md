@@ -15,7 +15,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-GLP-1 medicines are prescription medicines that act like a natural gut hormone to reduce appetite, help you feel full sooner and lower blood sugar. They are used for type 2 diabetes and, for some people, for weight management. At Medcare in Bongaigaon, Dr. Tamoghna Das assesses whether these medicines are suitable for you, checks for safety, and follows you up closely if you start one. A pharmacy counter operates inside the clinic during clinic hours. You are free to buy medicines from any licensed pharmacy.
+GLP-1 medicines are prescription medicines that act like a natural gut hormone to reduce appetite, help you feel full sooner and lower blood sugar. They are used for type 2 diabetes and, for some people, for weight management. At Medcare in Bongaigaon, I assess whether these medicines are suitable for you, check for safety, and follow you up closely if you start one. A pharmacy counter operates inside the clinic during clinic hours. You are free to buy medicines from any licensed pharmacy.
 
 ### At a glance
 
@@ -35,11 +35,11 @@ These medicines are effective for many people, but they are not simple weight-lo
 1. **Assessment.** Weight history, BMI, waist, body composition, BP, and conditions such as diabetes, fatty liver, sleep apnea, PCOS or joint problems.
 2. **Safety checks.** Questions and tests about past pancreatitis, gallstones, kidney function, thyroid history, pregnancy plans and current medicines.
 3. **Honest discussion.** What these medicines can and cannot do, likely side effects, follow-up needs and monthly cost, and other options including food and activity changes alone or other medicines.
-4. **If you start.** Dr. Das explains how to use the medicine, starts at a low dose and increases it slowly to reduce stomach side effects.
+4. **If you start.** I explain how to use the medicine, start at a low dose and increases it slowly to reduce stomach side effects.
 5. **Follow-up.** Regular reviews of weight, body composition, sugar, BP and side effects. Diabetes medicines are adjusted to prevent low sugar.
 6. **Protecting muscle.** Advice on protein in each meal and simple strength exercise, so you lose fat rather than muscle.
 
-Dr. Das decides if a medicine is right for you after examining you and checking your tests. Many people do well with diet, activity and other care first.
+I decide if a medicine is right for you after examining you and checking your tests. Many people do well with diet, activity and other care first.
 
 ### Common side effects
 
@@ -63,13 +63,13 @@ Use only a medicine prescribed for you, bought from a licensed pharmacy with a b
 ### FAQs
 
 1. **Is it an injection?**
-   Most GLP-1 medicines are given as a small injection under the skin, once a week or once a day, using a thin pen needle. Some forms are tablets. Dr. Das will explain which form suits you and teach you how to use it. Most people find the injections easy after the first try.
+   Most GLP-1 medicines are given as a small injection under the skin, once a week or once a day, using a thin pen needle. Some forms are tablets. I will explain which form suits you and teach you how to use it. Most people find the injections easy after the first try.
 2. **Will I have to take it for life?**
    Not necessarily, but many people regain weight after stopping. Obesity is a long-term condition, so some people need longer treatment while others stop after building strong food and activity habits. The plan is reviewed regularly, and decisions about stopping are made together with Dr. Das.
 3. **Is it safe if I have diabetes?**
    GLP-1 medicines are widely used in type 2 diabetes and can help both sugar and weight. If you also take insulin or certain sugar tablets, the doses may need to be lowered to avoid low sugar. Close follow-up in the first months is important.
 4. **How much weight will I lose?**
-   Results vary a lot between people, and nobody can promise a number. Weight loss depends on the medicine, the dose, your food and activity changes, and your body. Dr. Das will set realistic health goals, such as better sugar, BP or liver tests, alongside weight.
+   Results vary a lot between people, and nobody can promise a number. Weight loss depends on the medicine, the dose, your food and activity changes, and your body. I will set realistic health goals, such as better sugar, BP or liver tests, alongside weight.
 5. **Can I take it if I am planning a pregnancy?**
    No. These medicines are not used in pregnancy or while breastfeeding, and they are usually stopped some weeks before trying to conceive. If you are planning a pregnancy, tell Dr. Das so he can suggest a safe plan.
 6. **Do I still need to diet and exercise?**
@@ -84,4 +84,3 @@ Use only a medicine prescribed for you, bought from a licensed pharmacy with a b
 - American Diabetes Association, Standards of Care: Obesity and Weight Management
 - Central Drugs Standard Control Organisation (CDSCO) public notices on prescription medicines
 
-Reviewer note: this page is reviewed against the Drugs and Magic Remedies (Objectionable Advertisements) Act 1954 and the IMC Regulations 2002. No product names, doses or outcome numbers.

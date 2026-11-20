@@ -17,9 +17,7 @@
     "check:dashes": "node scripts/check-dashes.mjs",
     "images": "node scripts/process-images.mjs",
     "check:images": "node scripts/check-images.mjs",
-    "check:css-vars": "node scripts/check-css-vars.mjs",
-    "split-content": "node scripts/split-content.mjs",
-    "launch-check": "node scripts/launch-check.mjs"
+    "check:css-vars": "node scripts/check-css-vars.mjs"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.20",

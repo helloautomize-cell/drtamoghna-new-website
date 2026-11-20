@@ -82,7 +82,7 @@ In older adults, anaemia often has more than one cause, such as kidney disease, 
 
 ### What happens at an anaemia check at Medcare
 
-Dr. Das asks about diet, periods, bleeding, stools, medicines and family history, and examines you for pallor, jaundice and an enlarged spleen. Blood tests are chosen to find the type and cause, and the results are explained at a follow-up visit with a treatment plan. Haemoglobin is rechecked after about four weeks of treatment.
+I ask about diet, periods, bleeding, stools, medicines and family history, and examine you for pallor, jaundice and an enlarged spleen. Blood tests are chosen to find the type and cause, and the results are explained at a follow-up visit with a treatment plan. Haemoglobin is rechecked after about four weeks of treatment.
 
 ### Food that helps
 

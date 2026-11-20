@@ -37,11 +37,11 @@ It can show:
 
 ### What happens at Medcare
 
-1. **Consultation.** Dr. Das asks about your symptoms and decides how long you need to wear the patch.
+1. **Consultation.** I ask about your symptoms and decide how long you need to wear the patch.
 2. **Fitting.** The chest skin is cleaned and the patch is stuck on, usually on the left side of the chest. It takes about 10 minutes.
 3. **At home.** You carry on with normal life. Note down the time and what you felt whenever you have symptoms, or press the patch button if it has one.
-4. **Return.** You remove the patch as instructed, or come back to have it removed, and return it to the clinic. [CONFIRM: patient removes and returns, or clinic removes]
-5. **Results.** The recording is analysed, and Dr. Das explains the findings and next steps.
+4. **Return.** You remove the patch as instructed, or come back to have it removed, and return it to the clinic.
+5. **Results.** The recording is analysed, and I explain the findings and next steps.
 
 ### Patch holter compared with a standard holter
 
@@ -54,7 +54,7 @@ It can show:
 
 ### Tips while wearing the patch
 
-- Avoid soaking the patch: a quick shower is usually fine, but no bathing in a tub or swimming [CONFIRM: follow patch instructions]
+- Avoid soaking the patch: a quick shower is usually fine, but no bathing in a tub or swimming
 - Do not apply lotion or oil near the patch
 - Keep a symptom diary with times
 - Avoid strong magnets and electric blankets near the patch
@@ -71,9 +71,9 @@ It can show:
 2. **Why wear it for 3 days or more instead of 24 hours?**
    Many rhythm problems do not happen every day. Recording for several days, and longer when needed, gives a much better chance of capturing the rhythm during your symptoms, so the diagnosis is clearer and repeat tests are less likely.
 3. **Can I bathe with the patch on?**
-   Most patch monitors allow a quick shower, but should not be soaked in a bath or pool. Pat the area dry gently. Dr. Das will give you the exact instructions for the patch you are given.
+   Most patch monitors allow a quick shower, but should not be soaked in a bath or pool. Pat the area dry gently. I will give you the exact instructions for the patch you are given.
 4. **What if I have no symptoms while wearing it?**
-   That is still useful information. The recording shows your heart rhythm throughout the period, including during sleep. If symptoms are rare, Dr. Das may suggest a longer recording.
+   That is still useful information. The recording shows your heart rhythm throughout the period, including during sleep. If symptoms are rare, I may suggest a longer recording.
 5. **Is a Holter useful after a stroke?**
    Yes. Some strokes are caused by an irregular rhythm called atrial fibrillation, which can come and go. Longer recording can find it, and finding it changes treatment to prevent another stroke.
 

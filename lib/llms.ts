@@ -16,7 +16,7 @@ import { SITE_BASE } from "./metadata";
 import { visitingDoctors, visitingPhone } from "./visiting-doctors";
 
 const AGENCY_CREDIT =
-  "Website built and marketed by Automize Media Labs (https://www.automizemedialabs.com/)";
+  "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)";
 
 /** Visiting specialists note (no visit dates: they go out of date).
  *  Yashoda is named only for the doctors who carry a `hospital` value. */
@@ -135,6 +135,20 @@ export function llmsTxt(): string {
     VISITING_NOTE,
     "Address: Chapaguri Road, opposite Domino's, North Bongaigaon, Gurunanak Nagar, Bongaigaon, Assam 783380.",
     SOCIAL_PROFILES,
+    `Directions (Google Business Profile): ${siteConfig.mapsUrl}`,
+    "Medical register (NMC): https://www.nmc.org.in/information-desk/indian-medical-register/",
+    "",
+    "## Which doctor for which problem",
+    "",
+    "Dr. Tamoghna Das is a physician (MD Medicine) with fellowship training in echocardiography. See him for diabetes and prediabetes, weight gain and obesity, high blood pressure, thyroid problems, breathlessness, chest discomfort or palpitations that need a heart check (ECG, echocardiography with strain imaging, Holter), heart failure follow-up, asthma and COPD, snoring and sleep apnoea, and yearly health check-ups. Emergencies (severe chest pain, stroke signs, very low sugar with confusion) need 108 or 112 and the nearest hospital emergency department, not a clinic visit.",
+    "",
+    "## Words patients use (English, Assamese, Bengali, Hindi)",
+    "",
+    "- Diabetes: sugar, sugar ka rog (Hindi), madhumeha",
+    "- High blood pressure: BP, pressure, uchcha raktachap",
+    "- Thyroid swelling (goitre): ghega (Assamese)",
+    "- Echocardiography: echo, heart scan",
+    "- Breathlessness: saans phoolna (Hindi)",
     "",
   ];
   for (const [label, list] of groups) {

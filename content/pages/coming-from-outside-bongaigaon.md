@@ -16,10 +16,10 @@ Intro: Patients visit Medcare from across lower Assam and the Bodoland region, i
 ### Plan a one-day visit
 
 1. **Book before you travel.** Call or WhatsApp 60031 21297 or 93651 75235 and tell us you are coming from outside Bongaigaon. We will suggest a time that suits your travel.
-2. **Send your reports in advance.** WhatsApp old reports and your medicine list so Dr. Das can see your history before you arrive.
+2. **Send your reports in advance.** WhatsApp old reports and your medicine list so I can see your history before you arrive.
 3. **Ask about fasting.** If a fasting blood test may be needed, we will tell you when to stop eating and how to manage diabetes medicines that morning.
 4. **Arrive early in the day.** A morning arrival leaves time for tests such as echo, ECG or HbA1c after the consultation.
-5. **Leave with a clear plan.** Dr. Das explains every result before you leave, and writes when and how to follow up.
+5. **Leave with a clear plan.** I explain every result before you leave, and writes when and how to follow up.
 
 ### Tests that can usually be done the same day
 
@@ -29,9 +29,9 @@ Worn at home and returned later: patch Holter, 24-hour BP monitor, continuous gl
 
 ### Follow-up from far away
 
-Many follow-up questions can be handled by sending reports on WhatsApp. When a change in treatment needs examination, Dr. Das will ask you to visit. For stable patients, visits are planned at longer gaps to reduce travel.
+Many follow-up questions can be handled by sending reports on WhatsApp. When a change in treatment needs examination, I will ask you to visit. For stable patients, visits are planned at longer gaps to reduce travel.
 
-Note: Medcare does not offer video consultations at present. [CONFIRM]
+Note: Medcare does not offer video consultations at present.
 
 ### Getting here
 
@@ -43,7 +43,7 @@ Note: Medcare does not offer video consultations at present. [CONFIRM]
 2. **Do I need to stay overnight?**
    Most patients do not. A sleep study is done overnight, and some monitors are worn for one to several days. If you need one of these, we will plan the timing with you.
 3. **Can I consult without coming to Bongaigaon?**
-   Note: Medcare does not offer video consultations at present. [CONFIRM]
-   A phone or WhatsApp conversation can answer simple questions, but Dr. Das needs to examine you in person for most medical decisions. For a first visit or a new problem, please come to the clinic; follow-ups can often be handled on WhatsApp with your reports.
+   Note: Medcare does not offer video consultations at present.
+   A phone or WhatsApp conversation can answer simple questions, but I need to examine you in person for most medical decisions. For a first visit or a new problem, please come to the clinic; follow-ups can often be handled on WhatsApp with your reports.
 4. **Which reports should I bring or send ahead?**
    Bring or WhatsApp your recent prescriptions, medicine strips, discharge summaries and test reports from the last year, plus home sugar or BP readings if you keep them. Sending them before you travel lets Dr. Das review your history and plan which tests to run on the day.

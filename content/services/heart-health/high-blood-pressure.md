@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-High blood pressure (hypertension) means the force of blood against the artery walls stays too high. It usually causes no symptoms, yet over time it damages the heart, brain, kidneys and eyes. At Medcare in Bongaigaon, Dr. Tamoghna Das confirms whether you truly have high BP, looks for causes and damage, and sets up treatment and home checks that keep your BP in a safe range.
+High blood pressure (hypertension) means the force of blood against the artery walls stays too high. It usually causes no symptoms, yet over time it damages the heart, brain, kidneys and eyes. At Medcare in Bongaigaon, I confirm whether you truly have high BP, look for causes and damage, and set up treatment and home checks that keep your BP in a safe range.
 
 ### At a glance
 
@@ -70,7 +70,7 @@ At Medcare, BP is confirmed with:
 1. **I feel fine. Why should I take BP medicine?**
    High BP usually has no symptoms until it causes a heart attack, stroke or kidney damage. Feeling well does not mean your arteries are safe. Treatment lowers these risks a great deal. Many people need medicines long term, and some can reduce them with weight loss and less salt.
 2. **Can I stop BP tablets once my BP is normal?**
-   Please do not stop on your own. Normal readings usually mean the medicine is working. Stopping suddenly can make BP rise again, sometimes sharply. If your BP stays low or you make big lifestyle changes, Dr. Das may reduce the dose carefully under follow-up.
+   Please do not stop on your own. Normal readings usually mean the medicine is working. Stopping suddenly can make BP rise again, sometimes sharply. If your BP stays low or you make big lifestyle changes, I may reduce the dose carefully under follow-up.
 3. **What is 24-hour BP monitoring?**
    It is a small cuff on your arm connected to a recorder at your waist. It measures BP every 15 to 30 minutes for a full day and night while you go about normal life. It shows your true average BP, night-time BP and whether readings in the clinic are misleading.
 4. **Is my BP machine at home accurate?**

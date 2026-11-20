@@ -79,7 +79,7 @@ Recurrent infections are often the first sign of undiagnosed diabetes, so HbA1c 
 
 ### What happens at a fever visit at Medcare
 
-Dr. Das takes a careful history of the fever pattern, travel, work in fields or flood water, and medicines already taken, then examines you, including the skin for a rash or an eschar. Tests are chosen by the day of fever rather than as a fixed panel. HbA1c and a finger-prick sugar are done at the clinic when diabetes is possible. If you need admission, Dr. Das explains the hospital options and you choose the hospital.
+I take a careful history of the fever pattern, travel, work in fields or flood water, and medicines already taken, then examine you, including the skin for a rash or an eschar. Tests are chosen by the day of fever rather than as a fixed panel. HbA1c and a finger-prick sugar are done at the clinic when diabetes is possible. If you need admission, I explain the hospital options and you choose the hospital.
 
 ### Why you should not take antibiotics on your own
 

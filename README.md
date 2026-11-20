@@ -22,7 +22,6 @@ the clinic of Dr. Tamoghna Das, MBBS, MD (Medicine).
 - `npm run dev` / `npm run build` / `npm run start`
 - `npm run lint`, `npm run typecheck`
 - `npm run check:dashes`, `npm run check:images`
-- `npm run launch-check` — open confirmation items report
 - `npm test` — Playwright suite
 - `npm run indexnow` — submit sitemap URLs to IndexNow
 
@@ -31,12 +30,8 @@ the clinic of Dr. Tamoghna Das, MBBS, MD (Medicine).
 See `.env.example`. The site is indexable by default; set
 `SITE_NOINDEX=true` only as an emergency brake.
 
-## Docs for the agency
+## Docs
 
-- `docs/go-live-checklist.md` — launch steps and owners
 - `docs/BOOKING.md` — Google Sheet and Apps Script setup for online booking
-- `docs/client-inputs-needed.md` — open questions for Dr. Das
-- `docs/entity-facts.md` — canonical NAP, hours and services for listings
-- `docs/seo-meta.csv` — every page's title and description
 
-Built and marketed by Automize Media Labs - https://www.automizemedialabs.com/
+Powered by Automize Media Labs - https://www.automizemedialabs.com/

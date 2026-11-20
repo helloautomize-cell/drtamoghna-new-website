@@ -73,7 +73,7 @@ A swelling in the front of the neck can be a goitre or a nodule. Most nodules ar
 
 ### Thyroid with diabetes or weight problems
 
-Thyroid, sugar and weight affect each other. An underactive thyroid can raise cholesterol and add a little weight; an overactive thyroid can worsen sugar control. People with type 1 diabetes have more thyroid problems. At Medcare, Dr. Das manages these together in one plan, with HbA1c at the clinic and thyroid blood tests collected at the clinic and tested by an accredited partner laboratory. See [medical weight management](/weight-management/) and [one doctor for diabetes, BP, heart and thyroid](/answers/one-doctor-for-diabetes-bp-heart-thyroid/).
+Thyroid, sugar and weight affect each other. An underactive thyroid can raise cholesterol and add a little weight; an overactive thyroid can worsen sugar control. People with type 1 diabetes have more thyroid problems. At Medcare, I manage these together in one plan, with HbA1c at the clinic and thyroid blood tests collected at the clinic and tested by an accredited partner laboratory. See [medical weight management](/weight-management/) and [one doctor for diabetes, BP, heart and thyroid](/answers/one-doctor-for-diabetes-bp-heart-thyroid/).
 
 ### What to bring to a thyroid visit
 

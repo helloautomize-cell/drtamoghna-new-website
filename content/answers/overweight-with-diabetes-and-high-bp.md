@@ -52,7 +52,7 @@ Often it is, even before symptoms. Signs to watch for include a waist of 90 cm o
 | Foot check | Nerve and blood-flow damage | Yes |
 | Sleep apnoea screening | Snoring and sleepiness raise BP | Questionnaire; one-night sleep study if needed |
 
-Dr. Das orders only the tests that will affect your treatment. More on [tests before weight-loss treatment](/answers/body-composition-analysis-before-weight-loss/).
+I order only the tests that will affect your treatment. More on [tests before weight-loss treatment](/answers/body-composition-analysis-before-weight-loss/).
 
 ### One plan for three conditions
 

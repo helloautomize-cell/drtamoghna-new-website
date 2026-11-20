@@ -43,7 +43,7 @@ People with diabetes may have heart disease with mild symptoms or none at all. T
 3. **Heart tests when useful.** An ECG checks rhythm and signs of strain or past damage. An echo looks at the heart's size, pumping, valves and pressures. Strain imaging can pick up early changes in heart muscle function.
 4. **Rhythm checks.** If you have palpitations or fainting, a patch Holter records your heartbeat for days.
 5. **Treatment.** BP, sugar and cholesterol control, help to stop tobacco, weight and activity plans, and medicines when needed.
-6. **When you need more.** If you need a test or procedure not available at Medcare, such as a treadmill test, angiography or a pacemaker, Dr. Das explains why and helps you decide where to go. You choose the hospital.
+6. **When you need more.** If you need a test or procedure not available at Medcare, such as a treadmill test, angiography or a pacemaker, I explain why and help you decide where to go. You choose the hospital.
 
 ### Heart care sub-pages
 
@@ -69,11 +69,11 @@ Glass cards: High blood pressure · Heart failure care · Echocardiography with 
 2. **What is the difference between an ECG and an echo?**
    An ECG records the heart's electrical activity in a few minutes. It shows rhythm problems and some signs of strain or past damage. An echo is an ultrasound scan that shows the heart's structure, pumping strength, valves and pressures. They answer different questions, so sometimes both are needed.
 3. **Is Medcare a cardiology clinic?**
-   No. Medcare is a physician-led clinic. Dr. Das is an MD in Medicine with fellowship training in echocardiography. He manages heart risk, high BP and heart failure and performs echo tests. For procedures such as angiography, he will explain your options.
+   No. Medcare is a physician-led clinic. I am an MD in Medicine with fellowship training in echocardiography. I manage heart risk, high BP and heart failure and performs echo tests. For procedures such as angiography, he will explain your options.
 4. **Can diabetes affect the heart even if sugar is controlled?**
    Yes. Diabetes raises heart risk, and the risk is higher still with high BP, high cholesterol, smoking or kidney disease. Controlling all of these together, not only sugar, gives the heart the strongest protection. Echo with strain imaging can show early heart muscle changes in diabetes.
 5. **Which cholesterol number matters most?**
-   LDL cholesterol, often called "bad cholesterol", is the main target. Your target depends on your overall risk: people with diabetes, past heart attack or stroke need lower levels. Dr. Das will explain your target based on your full risk picture.
+   LDL cholesterol, often called "bad cholesterol", is the main target. Your target depends on your overall risk: people with diabetes, past heart attack or stroke need lower levels. I will explain your target based on your full risk picture.
 
 ### Sources
 - European Society of Cardiology, Guidelines on cardiovascular disease prevention (current edition)

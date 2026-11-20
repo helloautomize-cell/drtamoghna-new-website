@@ -73,7 +73,7 @@ Feeling well does not mean these are unnecessary, because diabetes and BP damage
 3. **Clinic tests:** HbA1c with the result during the visit, finger-prick sugar, body composition, and ECG when indicated.
 4. **Blood and urine tests:** samples collected at the clinic and tested by an accredited partner laboratory; most blood reports come the same day.
 5. **Heart tests when needed:** echo with strain imaging, Holter or 24-hour BP monitoring. See [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
-6. **Results and plan:** Dr. Das explains every result and gives a written plan with what to change and when to repeat tests.
+6. **Results and plan:** I explain every result and give a written plan with what to change and when to repeat tests.
 
 A first visit takes about 45 to 60 minutes.
 
@@ -115,11 +115,11 @@ A good check-up ends with a clear plan you understand. To book a preventive chec
 2. **How long does a check-up take at Medcare?**
    A first visit with the consultation, examination and clinic tests usually takes about 45 to 60 minutes. HbA1c results are ready during the visit, and most laboratory blood reports come the same day. If an echo is added, allow another 20 to 40 minutes. Results are explained before you leave or at a short follow-up.
 3. **Are women's screenings included?**
-   Dr. Das reviews breast, cervical and bone health as part of the history and examination, and advises which screening tests are due for your age. Cervical screening and mammography are done by a gynaecologist or at an imaging centre, and Dr. Das advises where to go and reviews the reports with you.
+   I review breast, cervical and bone health as part of the history and examination, and advise which screening tests are due for your age. Cervical screening and mammography are done by a gynaecologist or at an imaging centre, and I advise where to go and review the reports with you.
 4. **Can the whole family come together for a check-up?**
    Yes. Families often come together, especially when diabetes, BP or heart disease runs in the family. Each person has a separate consultation and their own tests, chosen for their age and risk. Book each family member when you call, so the clinic can plan the time needed.
 5. **Is the check-up available on Sunday?**
-   The clinic is open on Sunday from 9 am to 3:30 pm, but Dr. Das consults Monday to Saturday, 10 am to 2 pm and 6 pm to 8 pm, by appointment. For a physician-led check-up, book a weekday or Saturday slot. Festival hours may change, so confirm when you book.
+   The clinic is open on Sunday from 9 am to 3:30 pm, but I consult Monday to Saturday, 10 am to 2 pm and 6 pm to 8 pm, by appointment. For a physician-led check-up, book a weekday or Saturday slot. Festival hours may change, so confirm when you book.
 6. **Is there a fixed package price for the check-up?**
    No. Medcare does not sell fixed check-up packages. Tests are chosen after the consultation, so the cost depends on what you need. Fees are not listed online; ask the clinic when you book. Payment is by cash, UPI or card, and you receive an itemised bill.
 

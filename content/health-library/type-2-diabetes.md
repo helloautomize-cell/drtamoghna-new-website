@@ -420,7 +420,7 @@ For severe or rapidly worsening symptoms, **call 108 or 112**.
 
 ### At Medcare
 
-At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, Dr. Tamoghna Das approaches diabetes as part of a person's wider health rather than looking at blood sugar alone. Blood pressure, weight, heart health, thyroid problems, sleep and diabetes complications may all be considered together.
+At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, I approach diabetes as part of a person's wider health rather than looking at blood sugar alone. Blood pressure, weight, heart health, thyroid problems, sleep and diabetes complications may all be considered together.
 
 Medcare has in-house HbA1c testing, ECG, echocardiography with strain imaging, Holter monitoring, 24-hour ambulatory BP, body composition analysis and diabetic foot checks.
 

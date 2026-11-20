@@ -11,7 +11,7 @@ dateModified: "2026-10-03"
 
 H1: Conditions we look after and *tests* we do
 
-Intro: Medcare is a physician-led clinic, so one doctor looks after many linked conditions. Choose a topic below to read what it is, who it is for and what happens at the clinic. If you are not sure where your problem fits, book a general consultation and Dr. Das will guide you.
+Intro: Medcare is a physician-led clinic, so one doctor looks after many linked conditions. Choose a topic below to read what it is, who it is for and what happens at the clinic. If you are not sure where your problem fits, book a general consultation and I will guide you.
 
 Groups (glass cards, same text as the Home tabs):
 - Diabetes and weight (6 cards)
@@ -36,4 +36,4 @@ Groups (glass cards, same text as the Home tabs):
 | Diabetic foot check | Nerve feeling and blood flow in the feet | About 10 to 15 minutes |
 | Sleep study | Breathing and oxygen during sleep | One night |
 
-Note under table: Times are typical and can vary. Dr. Das decides which tests you need after examining you. [CONFIRM: typical times OK]
+Note under table: Times are typical and can vary. I decide which tests you need after examining you.

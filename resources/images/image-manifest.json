@@ -126,7 +126,7 @@
           "use": "Home 04 step 5 Your plan"
         }
       ],
-      "note": "already cleaned by Claude (branding blurred, cropped)",
+      "note": "branding blurred, cropped",
       "alt": "Dr. Tamoghna Das writing a treatment plan at his desk"
     },
     {
@@ -202,7 +202,7 @@
           "use": "Home 02 About Medcare \u00b7 About page header \u00b7 Plan your visit, Your consultation"
         }
       ],
-      "note": "already cleaned by Claude",
+      "note": "cleaned",
       "alt": "Dr. Tamoghna Das at his desk in the consultation room at Medcare, Bongaigaon"
     },
     {
@@ -220,7 +220,7 @@
           "use": "Home 04 step 4 Tests if needed \u00b7 Echocardiography, What echo can show \u00b7 Heart health hub \u00b7 Health Library post on echo"
         }
       ],
-      "note": "REDACTED by Claude. The unredacted original contains a real patient's name and must never enter the project.",
+      "note": "redacted: the unredacted original contains a real patient's name and must never enter the project.",
       "alt": "Echocardiography images with Doppler measurements on the screen of the echo system at Medcare"
     },
     {

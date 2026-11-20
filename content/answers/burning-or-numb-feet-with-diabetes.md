@@ -89,7 +89,7 @@ Your risk grade sets the timing. At Medcare, feet are graded as low, moderate or
 
 ### A wound that is slow to heal: what the physician does and when a surgeon is needed
 
-The physician assesses the wound's depth, signs of infection and blood flow, controls sugar, treats infection with the right antibiotics, advises on clean dressings, and removes pressure from the wound with rest and suitable footwear (offloading). Dr. Das refers you to a surgeon the same day for a deep infection, an abscess, black tissue (gangrene) or a cold, pale foot.
+The physician assesses the wound's depth, signs of infection and blood flow, controls sugar, treats infection with the right antibiotics, advises on clean dressings, and removes pressure from the wound with rest and suitable footwear (offloading). I refer you to a surgeon the same day for a deep infection, an abscess, black tissue (gangrene) or a cold, pale foot.
 
 ### Treatment for painful neuropathy
 
@@ -127,13 +127,13 @@ Ten minutes of checking each day and a foot test on schedule protect your feet b
 2. **Is the diabetic foot test painful?**
    No. The monofilament feels like a light touch, the vibration test feels like a gentle buzz, and the hand-held Doppler uses a little gel and a small probe on the skin. No needles are used, and you do not need to fast. You will be asked to remove your shoes and socks.
 3. **How long does a diabetic foot check take at Medcare?**
-   The foot nerve and circulation check takes about 10 to 15 minutes at Medcare. Dr. Tamoghna Das explains the result straight away, tells you your risk grade and how often you need the check repeated, and gives advice on footwear and daily care. It can be done at the same visit as a consultation.
+   The foot nerve and circulation check takes about 10 to 15 minutes at Medcare. I explain the result straight away, tell you your risk grade and how often you need the check repeated, and give advice on footwear and daily care. It can be done at the same visit as a consultation.
 4. **My mother's feet burn at night. What can help?**
    Burning feet at night are common in diabetic neuropathy. Better sugar control, checking B12 and thyroid, and medicines for nerve pain prescribed by a doctor can help. Keep the room cool, avoid hot water and tight socks, and do not apply strong ointments or home remedies without advice. She also needs a foot check.
 5. **Should a person with diabetes walk barefoot?**
    No. People with diabetes should not walk barefoot, even at home, in the courtyard or in places of worship where possible. Reduced feeling means a cut, thorn or burn from hot ground may not be noticed. Soft, closed footwear that fits well protects the feet and lowers the risk of ulcers.
 6. **Who treats a diabetic foot wound in Bongaigaon?**
-   A physician assesses the wound, controls sugar, treats infection and advises on dressings and offloading. At Medcare, Dr. Tamoghna Das does this and refers to a surgeon the same day for deep infection, an abscess, black tissue or a cold, pale foot. For a severe infection with fever, go to a hospital emergency department.
+   A physician assesses the wound, controls sugar, treats infection and advises on dressings and offloading. At Medcare, I do this and refer to a surgeon the same day for deep infection, an abscess, black tissue or a cold, pale foot. For a severe infection with fever, go to a hospital emergency department.
 
 ### Related questions this page covers
 

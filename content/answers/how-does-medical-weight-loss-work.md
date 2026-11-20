@@ -76,10 +76,10 @@ Most people manage weight without surgery.
 Keep rice to a quarter of the plate and fill half with vegetables and saag. Have fish, egg, dal or chicken at each main meal. Cut sugar in tea step by step, and keep pitha, laru and sweets for festival days in small portions. Walk after meals, and add simple strength exercises at home twice a week to protect muscle.
 
 #### Prescription medicines
-For some people, medicines including GLP-1 medicines may be considered after assessment, when food and activity changes are not enough and weight is harming health. They are not suitable for everyone, they need medical follow-up, and lifestyle changes must continue. Dr. Das discusses benefits, side effects and costs before any decision. See [GLP-1 medicines](/weight-management/glp-1-medicines/).
+For some people, medicines including GLP-1 medicines may be considered after assessment, when food and activity changes are not enough and weight is harming health. They are not suitable for everyone, they need medical follow-up, and lifestyle changes must continue. I discuss benefits, side effects and costs before any decision. See [GLP-1 medicines](/weight-management/glp-1-medicines/).
 
 #### When surgery is worth discussing
-Bariatric surgery may be discussed for severe obesity, especially with diabetes or other serious conditions. For Asian Indians, it is generally considered at a BMI of 37.5 or more, or 32.5 or more with conditions such as diabetes. Dr. Das explains whether you may benefit and helps you decide where to seek a surgical opinion.
+Bariatric surgery may be discussed for severe obesity, especially with diabetes or other serious conditions. For Asian Indians, it is generally considered at a BMI of 37.5 or more, or 32.5 or more with conditions such as diabetes. I explain whether you may benefit and help you decide where to seek a surgical opinion.
 
 ### Losing weight and gaining it back: what to do differently
 
@@ -119,7 +119,7 @@ Lasting weight change comes from a plan that fits your food, work and family, wi
 5. **Will my thyroid be checked before weight treatment?**
    Yes, when it is relevant. An underactive thyroid can add weight and tiredness, so thyroid tests are part of the checks for causes at Medcare, along with sugar, cholesterol, liver tests and a look for PCOS and sleep apnoea. Samples are collected at the clinic and tested by an accredited partner laboratory.
 6. **Is surgery ever needed for obesity?**
-   Sometimes. Bariatric surgery may be discussed for severe obesity, especially with diabetes or other serious conditions, when other treatment has not been enough. For Asian Indians this is generally at a BMI of 37.5 or more, or 32.5 or more with related conditions. Dr. Das explains whether you may benefit and where to get a surgical opinion.
+   Sometimes. Bariatric surgery may be discussed for severe obesity, especially with diabetes or other serious conditions, when other treatment has not been enough. For Asian Indians this is generally at a BMI of 37.5 or more, or 32.5 or more with related conditions. I explain whether you may benefit and where to get a surgical opinion.
 
 ### Related questions this page covers
 

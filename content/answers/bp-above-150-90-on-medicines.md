@@ -81,7 +81,7 @@ Most BP medicines show their full effect in 2 to 4 weeks, so changes are usually
 
 ### When a specialist is needed
 
-A specialist opinion helps when a hormone cause is suspected, kidney disease is advanced, BP stays high on four or more medicines, or BP is very high in a young person. Dr. Das explains why and helps you choose where to go. The wider approach is on [high blood pressure and heart health](/heart-health/).
+A specialist opinion helps when a hormone cause is suspected, kidney disease is advanced, BP stays high on four or more medicines, or BP is very high in a young person. I explain why and help you choose where to go. The wider approach is on [high blood pressure and heart health](/heart-health/).
 
 ### Living with high BP while treatment is adjusted
 
@@ -115,7 +115,7 @@ Stubborn BP is a puzzle with answers, and solving it protects your heart, brain 
 4. **Does salt in tea or khar matter for BP?**
    Yes. Salt in tea, khar, pickles, dried fish and papad all add sodium, which raises BP. Most Indians eat far more than the WHO limit of 5 g of salt a day. Cutting down slowly, using lemon, herbs and spices for taste, and checking packaged food labels can lower BP noticeably.
 5. **Which doctor should I see if my BP stays high on medicines?**
-   Start with an MD Medicine physician or your current doctor for a full review of readings, medicines and hidden causes, including a 24-hour BP test. A cardiologist, nephrologist or endocrinologist joins when a heart, kidney or hormone cause needs specialist tests or treatment. At Medcare, Dr. Das explains when that is needed.
+   Start with an MD Medicine physician or your current doctor for a full review of readings, medicines and hidden causes, including a 24-hour BP test. A cardiologist, nephrologist or endocrinologist joins when a heart, kidney or hormone cause needs specialist tests or treatment. At Medcare, I explain when that is needed.
 6. **Is a BP of 150/90 dangerous?**
    It is not an emergency, but it is above target for most adults, and if it stays there it raises the risk of stroke, heart attack, heart failure and kidney disease over time. Confirm it with home or 24-hour readings and see your doctor for a review of your treatment soon.
 

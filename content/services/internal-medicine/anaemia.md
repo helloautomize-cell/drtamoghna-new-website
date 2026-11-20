@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Anaemia means there is less haemoglobin in the blood than normal, so the body gets less oxygen. It causes tiredness, breathlessness and pale skin, and it is very common in India, especially in women. Anaemia is a sign, not a diagnosis: the important question is why it has happened. At Medcare in Bongaigaon, Dr. Tamoghna Das finds the cause and treats it, rather than only giving iron.
+Anaemia means there is less haemoglobin in the blood than normal, so the body gets less oxygen. It causes tiredness, breathlessness and pale skin, and it is very common in India, especially in women. Anaemia is a sign, not a diagnosis: the important question is why it has happened. At Medcare in Bongaigaon, I find the cause and treat it, rather than only giving iron.
 
 ### At a glance
 
@@ -39,7 +39,7 @@ Anaemia means there is less haemoglobin in the blood than normal, so the body ge
 1. **History.** Diet, periods, pregnancies, blood donation, stomach symptoms, stool colour, worms, family history, medicines (including long-term diabetes or acidity medicines that can lower B12).
 2. **Examination.** Pallor, heart and lungs, abdomen, and signs that point to a cause.
 3. **Tests.** Blood count with red cell indices, iron studies, B12 and folate as needed, kidney and thyroid tests, stool tests, and haemoglobin electrophoresis when an inherited condition is suspected.
-4. **Find the cause.** For example, heavy periods, worms or a bleeding source. Older adults with iron deficiency may need a stomach and bowel check, and Dr. Das will explain why.
+4. **Find the cause.** For example, heavy periods, worms or a bleeding source. Older adults with iron deficiency may need a stomach and bowel check, and I will explain why.
 5. **Treatment.** Iron, B12 or folate as needed, by mouth or injection, plus treatment of the cause. Inherited conditions are explained, including what they mean for family planning.
 6. **Follow-up.** Haemoglobin rechecked after a few weeks to make sure treatment is working.
 

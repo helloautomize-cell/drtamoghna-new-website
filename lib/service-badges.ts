@@ -1,6 +1,5 @@
 /**
  * service-badges.ts · service page slug to badge slug.
- * Exact map from resources/images/IMAGE-GUIDE.md section 6.
  * Badge files live at /images/icons/services/{slug}-{256,512}.{png,webp}.
  * Every service has its own badge, so no two cards anywhere share one.
  */

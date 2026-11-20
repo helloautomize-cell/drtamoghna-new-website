@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Joint pain has many causes, from wear and tear in the knees to inflammation in rheumatoid arthritis, uric acid crystals in gout, or pain after a viral fever. The right treatment depends on the cause. At Medcare in Bongaigaon, Dr. Tamoghna Das examines your joints, chooses the tests that help, and plans treatment to ease pain, protect the joints and keep you moving.
+Joint pain has many causes, from wear and tear in the knees to inflammation in rheumatoid arthritis, uric acid crystals in gout, or pain after a viral fever. The right treatment depends on the cause. At Medcare in Bongaigaon, I examine your joints, choose the tests that help, and plan treatment to ease pain, protect the joints and keep you moving.
 
 ### At a glance
 
@@ -40,7 +40,7 @@ Joint pain has many causes, from wear and tear in the knees to inflammation in r
 3. **Tests.** Chosen to answer specific questions, not a long panel for everyone.
 4. **Diagnosis.** Clear explanation of the type of arthritis and what to expect.
 5. **Treatment.** Exercises and weight advice, safe pain relief, and disease-modifying medicines for inflammatory arthritis, with blood test monitoring.
-6. **Referral when needed.** For joint injections, physiotherapy or joint replacement opinion, Dr. Das explains your options.
+6. **Referral when needed.** For joint injections, physiotherapy or joint replacement opinion, I explain your options.
 
 ### Living with joint pain
 
@@ -61,11 +61,11 @@ Joint pain has many causes, from wear and tear in the knees to inflammation in r
 2. **Is joint pain just part of getting older?**
    Some wear and tear is common with age, but pain and stiffness should not be ignored. Exercise, weight control and the right treatment can greatly reduce pain. Swelling, morning stiffness or pain at a young age needs checking for inflammatory arthritis.
 3. **Should I rest or exercise a painful knee?**
-   For osteoarthritis, regular gentle exercise helps more than rest. Strengthening the thigh muscles supports the knee and reduces pain. During a flare, reduce activity for a short time, then build up again. Dr. Das will suggest exercises that suit you.
+   For osteoarthritis, regular gentle exercise helps more than rest. Strengthening the thigh muscles supports the knee and reduces pain. During a flare, reduce activity for a short time, then build up again. I will suggest exercises that suit you.
 4. **Can diabetes cause joint problems?**
    Yes. People with diabetes more often get frozen shoulder, stiff hands, trigger finger and some foot joint problems. Good sugar control and early treatment help. Mention any joint symptoms at your diabetes visit.
 5. **Are painkillers safe for long-term use?**
-   Common painkillers can harm the stomach, kidneys and heart if used often for long periods, especially in older adults and people with diabetes or high BP. Use them only as advised. Dr. Das will choose the safest option for you and look for treatments that reduce the need for them.
+   Common painkillers can harm the stomach, kidneys and heart if used often for long periods, especially in older adults and people with diabetes or high BP. Use them only as advised. I will choose the safest option for you and look for treatments that reduce the need for them.
 
 ### Sources
 - Indian Rheumatology Association, guidelines

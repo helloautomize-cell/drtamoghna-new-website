@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Fever is the body's response to an infection or inflammation. Most short fevers settle with rest and fluids, but some, such as dengue, malaria, typhoid and scrub typhus, which are common in Assam especially in and after the monsoon, need prompt testing and treatment. At Medcare in Bongaigaon, Dr. Tamoghna Das examines you, chooses the right tests, treats the cause and watches for warning signs.
+Fever is the body's response to an infection or inflammation. Most short fevers settle with rest and fluids, but some, such as dengue, malaria, typhoid and scrub typhus, which are common in Assam especially in and after the monsoon, need prompt testing and treatment. At Medcare in Bongaigaon, I examine you, choose the right tests, treat the cause and watch for warning signs.
 
 ### At a glance
 
@@ -44,7 +44,7 @@ Fever is the body's response to an infection or inflammation. Most short fevers 
 5. **Warning signs explained.** You leave knowing exactly when to come back or go to hospital.
 6. **Review.** A follow-up visit or WhatsApp report check, especially in dengue during the risky days.
 
-Antibiotics do not help viral fevers, including dengue and flu. Taking them without need causes side effects and resistance. Dr. Das prescribes them when there is a clear reason.
+Antibiotics do not help viral fevers, including dengue and flu. Taking them without need causes side effects and resistance. I prescribe them when there is a clear reason.
 
 ### Care at home
 
@@ -70,7 +70,7 @@ Antibiotics do not help viral fevers, including dengue and flu. Taking them with
 1. **When should I see a doctor for fever?**
    See a doctor if fever lasts more than 2 to 3 days, is above 102°F, or comes with severe body pain, vomiting, rash, breathlessness or confusion. People with diabetes, heart or kidney disease, pregnant women and older adults should be seen earlier.
 2. **When should a dengue test be done?**
-   The NS1 test is most useful in the first 5 days of fever. Antibody tests become positive after about 5 days. A blood count with platelets is checked during the illness. Dr. Das will choose the right test based on the day of your fever.
+   The NS1 test is most useful in the first 5 days of fever. Antibody tests become positive after about 5 days. A blood count with platelets is checked during the illness. I will choose the right test based on the day of your fever.
 3. **Is a low platelet count always dangerous in dengue?**
    Platelets often fall in dengue, but most people recover without a transfusion. The bigger danger is fluid leaking from blood vessels, which shows as stomach pain, vomiting, cold hands or low urine. Watching for these warning signs matters more than the platelet number alone.
 4. **Can I take antibiotics for fever?**

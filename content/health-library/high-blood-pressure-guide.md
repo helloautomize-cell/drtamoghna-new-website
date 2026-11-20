@@ -300,7 +300,7 @@ If the reading is that high but you feel well, rest for 5 minutes and measure ag
 
 ### At Medcare
 
-At Medcare in Bongaigaon, Dr. Das confirms high BP with careful clinic readings and, where it helps,[24-hour ambulatory BP monitoring](/heart-health/high-blood-pressure/) before any long-term treatment is decided. ECG,[echocardiography](/heart-health/echocardiography/) and HbA1c are done at the clinic, and the results are explained in plain words at the same visit. BP is looked at together with sugar, weight, sleep and the heart, and the plan is fine-tuned over follow-up visits. Please bring your home BP notebook or machine when you come.
+At Medcare in Bongaigaon, I confirm high BP with careful clinic readings and, where it helps,[24-hour ambulatory BP monitoring](/heart-health/high-blood-pressure/) before any long-term treatment is decided. ECG,[echocardiography](/heart-health/echocardiography/) and HbA1c are done at the clinic, and the results are explained in plain words at the same visit. BP is looked at together with sugar, weight, sleep and the heart, and the plan is fine-tuned over follow-up visits. Please bring your home BP notebook or machine when you come.
 
 You can request a time through the[appointment page](/contact/#book).
 

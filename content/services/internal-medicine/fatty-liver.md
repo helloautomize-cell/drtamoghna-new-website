@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Fatty liver means extra fat has built up inside the liver. It is very common, often found by chance on an ultrasound, and is closely linked to extra weight, diabetes, high cholesterol and alcohol. Most people have no symptoms, but in some the fat causes inflammation and scarring that can slowly lead to cirrhosis. At Medcare in Bongaigaon, Dr. Tamoghna Das finds the cause, checks how much the liver is affected, and builds a plan to protect it.
+Fatty liver means extra fat has built up inside the liver. It is very common, often found by chance on an ultrasound, and is closely linked to extra weight, diabetes, high cholesterol and alcohol. Most people have no symptoms, but in some the fat causes inflammation and scarring that can slowly lead to cirrhosis. At Medcare in Bongaigaon, I find the cause, check how much the liver is affected, and build a plan to protect it.
 
 ### At a glance
 
@@ -34,7 +34,7 @@ An ultrasound report may say grade 1, 2 or 3 fatty liver. This shows how much fa
 1. **History.** Weight change, alcohol, medicines, family history, diabetes, and symptoms such as tiredness or upper right abdominal discomfort.
 2. **Examination.** Weight, waist, body composition, BP, and signs of liver disease.
 3. **Tests.** Liver function, blood count, sugar, cholesterol and hepatitis tests, with samples collected at Medcare and tested by an accredited partner laboratory. A simple score called FIB-4, calculated from routine blood tests, estimates scarring risk.
-4. **Further checks when needed.** If the score is not low, Dr. Das may advise a liver stiffness scan (elastography) at a centre that offers it, or a specialist opinion.
+4. **Further checks when needed.** If the score is not low, I may advise a liver stiffness scan (elastography) at a centre that offers it, or a specialist opinion.
 5. **Plan.** Weight, food, activity, alcohol advice, and control of diabetes, cholesterol and BP. Heart risk is also assessed, because people with fatty liver more often die of heart disease than of liver disease.
 6. **Follow-up.** Liver tests and scores rechecked to see progress.
 
@@ -61,7 +61,7 @@ An ultrasound report may say grade 1, 2 or 3 fatty liver. This shows how much fa
 3. **I am thin. Can I still have fatty liver?**
    Yes. Many Indians have fatty liver at a normal body weight, often because of fat around the waist, low muscle, diabetes or high triglycerides. This is sometimes called lean fatty liver and needs the same careful assessment.
 4. **Are there medicines for fatty liver?**
-   Lifestyle change is the main treatment. Some medicines used for diabetes or weight can also help the liver, and newer treatments exist for selected people with scarring. Dr. Das will advise if a medicine suits you. Be careful with unproven liver tonics and supplements.
+   Lifestyle change is the main treatment. Some medicines used for diabetes or weight can also help the liver, and newer treatments exist for selected people with scarring. I will advise if a medicine suits you. Be careful with unproven liver tonics and supplements.
 5. **Should I stop eating oil completely?**
    No. You need some fat in your diet. Reduce deep-fried food and use measured amounts of cooking oil. Cutting sugar, sweet drinks and large portions of rice usually helps the liver more than cutting oil alone.
 

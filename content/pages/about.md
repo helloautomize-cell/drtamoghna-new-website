@@ -18,11 +18,11 @@ Intro (answer-first): Medcare is a physician-led clinic run by Dr. Tamoghna Das,
 
 Long-term conditions rarely come alone. A person with diabetes often has high blood pressure, extra weight or a fatty liver. Over years, these quietly affect the heart, kidneys, eyes, nerves and feet. In many places, patients are sent to different clinics for each problem and lose track of who is looking after what.
 
-Dr. Das started Medcare so that one doctor could look at the full picture. His training in internal medicine covers the whole adult body. His additional training in echocardiography lets him look directly at the heart, which is where diabetes and high blood pressure cause some of their most serious harm.
+I started Medcare so that one doctor could look at the full picture. My training in internal medicine covers the whole adult body. My additional training in echocardiography lets me look directly at the heart, which is where diabetes and high blood pressure cause some of their most serious harm.
 
 ### How we work
 
-- **You see the doctor, not only an assistant.** Dr. Das takes your history, examines you and explains your plan himself.
+- **You see the doctor, not only an assistant.** I take your history, examine you and explain your plan myself.
 - **Tests are chosen, not bundled.** You only do the tests that will change a decision about your care.
 - **Reports are explained before you leave.** You go home knowing what each number means and what to do next.
 - **We look for complications early.** Eyes, kidneys, nerves, feet and heart are checked on a schedule that suits your condition.
@@ -45,13 +45,13 @@ Tests done in the clinic:
 - Diabetic foot nerve and circulation check
 - Sleep study
 
-A pharmacy counter operates inside the clinic during clinic hours; you are free to buy medicines from any licensed pharmacy. Dr. Das tells you which blood tests you need. Blood samples are collected at Medcare and tested by an accredited partner laboratory; reports are given at the clinic.
+A pharmacy counter operates inside the clinic during clinic hours; you are free to buy medicines from any licensed pharmacy. I tell you which blood tests you need. Blood samples are collected at Medcare and tested by an accredited partner laboratory; reports are given at the clinic.
 
 ### The clinic
 
 Medcare is on the ground floor, with a wheelchair available. The waiting lounge displays the Charter of Patients' Rights. We accept cash, UPI and cards.
 
-If you need hospital admission, Dr. Das explains your options, and you choose the hospital that suits your needs, location and insurance.
+If you need hospital admission, I explain your options, and you choose the hospital that suits your needs, location and insurance.
 
 ### Facts at a glance
 

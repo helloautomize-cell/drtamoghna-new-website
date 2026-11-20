@@ -91,7 +91,7 @@ Untreated sleep apnoea increases the risk of road accidents, because people can 
 
 ### What happens at Medcare
 
-1. **Screening:** Dr. Das asks about snoring, sleepiness and partner observations, and measures weight, neck, waist and BP. Dr. Das holds a Diploma in Obstructive Sleep Apnea.
+1. **Screening:** I ask about snoring, sleepiness and partner observations, and measure weight, neck, waist and BP. I hold a Diploma in Obstructive Sleep Apnea.
 2. **Linked conditions:** HbA1c, BP and, when needed, ECG, echo or 24-hour BP monitoring.
 3. **Sleep study:** a one-night home study, given and returned at the clinic.
 4. **Treatment plan:** CPAP advice where needed, weight, BP and sugar care, and ENT or specialist referral when indicated. A visiting pulmonologist with sleep medicine training sees patients at Medcare on dates available on request.
@@ -122,7 +122,7 @@ Treating sleep apnoea can improve sleep, energy, BP and sugar together. To be as
 5. **Can sleeping pills help sleep apnoea?**
    No. Sleeping pills and alcohol relax the throat muscles and can make breathing pauses longer and oxygen levels lower. Avoid them if you snore loudly or have sleep apnoea, unless a doctor who knows your diagnosis advises otherwise. Treating the apnoea itself improves sleep quality.
 6. **Is the sleep test done at home?**
-   Yes. At Medcare, the sleep study is done at home over one night. The device is given and explained at the clinic, you wear it while sleeping in your own bed, and you return it the next day. Dr. Das then reviews the result and explains the treatment plan.
+   Yes. At Medcare, the sleep study is done at home over one night. The device is given and explained at the clinic, you wear it while sleeping in your own bed, and you return it the next day. I then review the result and explain the treatment plan.
 
 ### Related questions this page covers
 

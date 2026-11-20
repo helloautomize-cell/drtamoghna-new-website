@@ -2,8 +2,6 @@ import type { BadgeSlug } from "./service-badges";
 
 /**
  * Service, step and card data for the styleguide and home sections.
- * Copy is verbatim from resources/content/new-website-content.md (Home page)
- * and resources/docs/medcare-styleguide.html where the content file has none.
  */
 
 export interface ServiceCard {

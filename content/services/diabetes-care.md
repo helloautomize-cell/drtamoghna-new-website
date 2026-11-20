@@ -16,7 +16,7 @@ dateModified: "2026-10-03"
 
 ### Intro (answer-first)
 
-Diabetes is a long-term condition in which blood sugar stays higher than normal because the body does not make enough insulin or cannot use it well. At Medcare in North Bongaigaon, Dr. Tamoghna Das looks after adults and young people with type 1, type 2 and other types of diabetes, with the aim of keeping sugar in a safe range and preventing damage to the heart, kidneys, eyes, nerves and feet. HbA1c, CGM, foot checks, ECG and echo are done in the clinic.
+Diabetes is a long-term condition in which blood sugar stays higher than normal because the body does not make enough insulin or cannot use it well. At Medcare in North Bongaigaon, I look after adults and young people with type 1, type 2 and other types of diabetes, with the aim of keeping sugar in a safe range and preventing damage to the heart, kidneys, eyes, nerves and feet. HbA1c, CGM, foot checks, ECG and echo are done in the clinic.
 
 ### At a glance
 
@@ -48,11 +48,11 @@ Many people have no symptoms for years. When symptoms do appear, they can includ
 
 ### Who should get tested
 
-- Adults aged 30 and above, every year or as advised [CONFIRM: Dr. Das's preferred screening age; Indian national programme screens from 30]
+- Adults aged 30 and above, every year or as advised
 - Anyone with a parent, brother or sister with diabetes
 - People with a large waist (90 cm or more in men, 80 cm or more in women)
 - People with high blood pressure, high cholesterol, fatty liver or PCOS
-- Women who had diabetes in a past pregnancy or a baby weighing more than 3.5 kg [CONFIRM: cut-off wording]
+- Women who had diabetes in a past pregnancy or a baby weighing more than 3.5 kg
 - Anyone with the symptoms above
 
 ### What happens at Medcare
@@ -64,7 +64,7 @@ Many people have no symptoms for years. When symptoms do appear, they can includ
 5. **Your plan.** Medicines with clear timings, a food plan built around what you eat at home, an activity goal, and a schedule for sugar checks.
 6. **Complication screening.** A yearly plan for eyes, kidneys, feet and heart, so problems are found while they are still small.
 
-Dr. Das decides which tests you need after he has examined you, so you only do the tests that help.
+I decide which tests you need after I have examined you, so you only do the tests that help.
 
 ### Treatment, in plain words
 
@@ -99,17 +99,17 @@ Callout:
 1. **Can diabetes be cured?**
    Type 1 diabetes cannot be cured at present. Type 2 diabetes is long-term, but with weight loss, food changes and activity, some people bring their sugar into the normal range and need fewer medicines. This needs regular checks, because sugar can rise again. Be careful of anyone promising a permanent cure or "insulin-free" treatment.
 2. **What is a good HbA1c?**
-   For many adults with diabetes the target is below 7%, but it depends on age, other illnesses and the risk of low sugar. An older person who lives alone may have a slightly higher target to stay safe. Dr. Das will set your personal target and explain it.
+   For many adults with diabetes the target is below 7%, but it depends on age, other illnesses and the risk of low sugar. An older person who lives alone may have a slightly higher target to stay safe. I will set your personal target and explain it.
 3. **Once I start insulin, do I have to take it for life?**
    Not always. People with type 1 diabetes need insulin for life. In type 2 diabetes, insulin is sometimes started to bring very high sugar down and later reduced or stopped when other treatment works. Insulin is not a sign of failure. It is one of the safest and most effective ways to control sugar.
 4. **Can I eat rice if I have diabetes?**
-   Yes, in sensible amounts. Fill half your plate with vegetables, a quarter with dal, fish, egg, paneer or meat, and a quarter with rice or roti. Eating vegetables and protein first and walking after meals also helps. Dr. Das will help you plan meals around foods you enjoy.
+   Yes, in sensible amounts. Fill half your plate with vegetables, a quarter with dal, fish, egg, paneer or meat, and a quarter with rice or roti. Eating vegetables and protein first and walking after meals also helps. I will help you plan meals around foods you enjoy.
 5. **Why does a diabetes doctor check my heart?**
    Diabetes raises the risk of heart attack and heart failure, sometimes without the usual warning symptoms. An ECG and echo, including strain imaging, can show early changes in heart function. Finding these early means BP, cholesterol and sugar can be treated more firmly to protect the heart.
 6. **How often should I check my sugar at home?**
-   It depends on your treatment. People on insulin often check several times a day or use CGM. People on tablets alone may check a few times a week, at different times. Dr. Das will tell you when to check and what to do with the numbers.
+   It depends on your treatment. People on insulin often check several times a day or use CGM. People on tablets alone may check a few times a week, at different times. I will tell you when to check and what to do with the numbers.
 7. **Is diabetes in young people the same as in older adults?**
-   Not always. Young people can have type 1 diabetes, type 2 diabetes or a rarer monogenic type. The right treatment depends on the type, so Dr. Das looks carefully at age, weight, family history and test results before deciding.
+   Not always. Young people can have type 1 diabetes, type 2 diabetes or a rarer monogenic type. The right treatment depends on the type, so I look carefully at age, weight, family history and test results before deciding.
 
 ### Sources
 - ICMR-INDIAB national study on diabetes and metabolic health in India, The Lancet Diabetes & Endocrinology, 2023

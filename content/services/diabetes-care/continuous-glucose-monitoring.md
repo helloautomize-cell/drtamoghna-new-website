@@ -15,7 +15,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Continuous glucose monitoring (CGM) uses a small sensor on the upper arm to record your sugar every few minutes, day and night, for up to two weeks. At Medcare in Bongaigaon, Dr. Tamoghna Das fits CGM sensors, reads the results with you, and combines them with practical insulin training and diet counselling, so you understand what moves your sugar and what to do about it.
+Continuous glucose monitoring (CGM) uses a small sensor on the upper arm to record your sugar every few minutes, day and night, for up to two weeks. At Medcare in Bongaigaon, I fit CGM sensors, reads the results with you, and combines them with practical insulin training and diet counselling, so you understand what moves your sugar and what to do about it.
 
 ### At a glance
 
@@ -40,7 +40,7 @@ This helps Dr. Das adjust treatment with real information, and it helps you see 
 
 1. **Fitting.** The sensor is applied to the back of the upper arm in a few minutes. Most people feel little or nothing.
 2. **Daily life.** You can bathe, sleep and work normally. Keep a simple note of meals, activity and medicine times.
-3. **Reading the results.** After the wear period, Dr. Das goes through the graph with you and points out patterns.
+3. **Reading the results.** After the wear period, I go through the graph with you and points out patterns.
 4. **Plan change.** Medicines, meal timing and portion sizes are adjusted based on what the sensor showed.
 
 ### Insulin counselling
@@ -55,7 +55,7 @@ Many people worry about starting insulin. Good training makes it simple and safe
 
 ### Diet counselling
 
-Food advice at Medcare is built on what you already eat. Dr. Das holds certification in diabetic diet counselling [CONFIRM]. Advice usually covers:
+Food advice at Medcare is built on what you already eat. I hold certification in diabetic diet counselling. Advice usually covers:
 - The plate method: half vegetables, a quarter protein (dal, fish, egg, paneer, chicken), a quarter rice or roti
 - Rice portions that still feel satisfying
 - Better choices at tea time and for snacks
@@ -75,7 +75,7 @@ Food advice at Medcare is built on what you already eat. Dr. Das holds certifica
 1. **Does the CGM sensor hurt?**
    Most people feel only a light press when the sensor is applied. A thin flexible filament sits just under the skin, not a needle. Many patients forget it is there within a day. Mild itching or redness under the patch can happen and usually settles.
 2. **Can I bathe or swim with the sensor?**
-   You can bathe and shower normally. Most sensors are water-resistant for short swims at shallow depth. Pat the area dry and avoid rubbing it with a towel. Dr. Das will explain the care for the type of sensor you are given.
+   You can bathe and shower normally. Most sensors are water-resistant for short swims at shallow depth. Pat the area dry and avoid rubbing it with a towel. I will explain the care for the type of sensor you are given.
 3. **Is CGM accurate?**
    Modern CGM sensors are accurate enough to guide most daily decisions. They read sugar in the fluid under the skin, so they lag a few minutes behind a finger-prick. If you feel low but the sensor reads normal, check with a finger-prick and treat based on that.
 4. **Is CGM only for people on insulin?**

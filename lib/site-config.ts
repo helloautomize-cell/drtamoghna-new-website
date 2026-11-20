@@ -1,11 +1,9 @@
 /**
  * site-config.ts · Single source of facts for Medcare Diabetes, Obesity and
  * Echocardiography Clinic.
- * Every value comes from resources/docs/client-answers.md. Nothing invented.
- * Anything awaiting Dr. Das's confirmation is listed in TODO_CONFIRM.
  */
 
-// Q24: two clinic numbers; each takes calls and WhatsApp. The personal
+// two clinic numbers; each takes calls and WhatsApp. The personal
 // number is removed. Single array so no number is hard-coded twice.
 const clinicNumbers = [
   {
@@ -29,7 +27,7 @@ export const siteConfig = {
   shortName: "Medcare",
   tagline: "Diabetes, weight, heart and thyroid care in Bongaigaon",
 
-  // Q21: canonical NAP, word for word. Display breaks per client-answers.
+  // canonical NAP, word for word. Display breaks per client-answers.
   address: {
     full: "Medcare Diabetes, Obesity and Echocardiography Clinic, Chapaguri Road, opposite Domino's, North Bongaigaon, Gurunanak Nagar, Bongaigaon, Assam 783380",
     lines: [
@@ -44,9 +42,9 @@ export const siteConfig = {
     postalCode: "783380",
     country: "IN",
   },
-  mapsUrl: "https://maps.app.goo.gl/pywFP4CULqxi2RBGA", // Q6
+  mapsUrl: "https://maps.app.goo.gl/pywFP4CULqxi2RBGA",
 
-  // Q22: OPD hours, open 7 days.
+  // OPD hours, open 7 days.
   hours: {
     weekday: { days: "Mon to Sat", opens: "09:00", closes: "20:30", display: "9 am to 8:30 pm" },
     sunday: { days: "Sun", opens: "09:00", closes: "15:30", display: "9 am to 3:30 pm" },
@@ -54,7 +52,7 @@ export const siteConfig = {
     openDaysLabel: "Open 7 days",
   },
 
-  // Q24: both numbers take calls and WhatsApp. `tel` and `schema` keep
+  // both numbers take calls and WhatsApp. `tel` and `schema` keep
   // the primary number for single-number contexts (schema, legal text).
   phone: {
     numbers: clinicNumbers,
@@ -68,7 +66,7 @@ export const siteConfig = {
     display: "60031 21297 or 93651 75235",
     // Message pattern lives in lib/whatsapp.ts (single source).
   },
-  email: "medcarebongaigaon@gmail.com", // Q25, obfuscated in HTML
+  email: "medcarebongaigaon@gmail.com", // obfuscated in HTML
 
   emergencyLine: "Medical emergency? Call 108 or 112.",
 
@@ -126,27 +124,27 @@ export const siteConfig = {
     },
   },
 
-  foundingDate: "2023-09", // Q20
+  foundingDate: "2023-09",
   foundedDisplay: "since 2023",
 
-  // Q26
+
   bookingConfirmation: "30 to 60 minutes",
 
-  // Q27
+
   amenities: ["Ground floor", "Wheelchair available"],
 
-  // Q33
+
   paymentAccepted: "Cash, UPI, Credit Card, Debit Card",
   currenciesAccepted: "INR",
 
-  // Q55
+
   social: {
     facebook: "https://www.facebook.com/people/Medcare-Clinic/61551113781226/",
     instagram: "https://www.instagram.com/medcarebongaigaon/",
   },
 
 
-  // Q52: launch date, 3 October 2026.
+  // launch date, 3 October 2026.
   legalLastUpdated: "2026-10-03" as string | null,
 
   /** Dr. Das's content sign-off date (launch). Used for lastReviewed. */
@@ -158,27 +156,8 @@ export const siteConfig = {
 } as const;
 
 /**
- * [CONFIRM] items from client-answers.md that the UI touches.
- * Rendered as yellow chips in development, hidden in production.
- */
-/**
  * Standard legal identity block, used where content marks {IDENTITY}.
- * Verbatim from new-website-content.md Part 6.
  */
 export const IDENTITY =
   'This website is run by Medcare Diabetes, Obesity and Echocardiography Clinic ("Medcare", "we", "us"), Chapaguri Road, opposite Domino\'s, North Bongaigaon, Gurunanak Nagar, Bongaigaon, Assam 783380, owned by Dr. Tamoghna Das. Phone: +91 60031 21297. Email: medcarebongaigaon@gmail.com.';
 
-export const TODO_CONFIRM = [
-  "Exact lat/long from the Maps pin (Q21)",
-  "Floor or building name for the address (Q21)",
-  "Holiday hours: open, short hours or closed (Q22)",
-  "Any step at the clinic entrance; parking type (Q27)",
-  "Nearest railway station and bus stand, distance to clinic (Q28)",
-  "Bhutan border towns mention OK (Q28)",
-  "Sleep study: home kit or overnight at the clinic (Q30)",
-  "Refund of mistaken payments within 7 working days (Q35)",
-  "Device maker portals for Holter, CGM or echo data (Q48)",
-  "Consent form names the website (Q44)",
-  "Assam Clinical Establishments registration number (Q46)",
-  "Last reviewed date: set at Dr. Das sign-off (Q58)",
-] as const;

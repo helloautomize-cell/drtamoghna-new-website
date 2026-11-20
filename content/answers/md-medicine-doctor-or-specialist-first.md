@@ -70,7 +70,7 @@ The type of pain helps you decide.
 
 **Inflammatory pain** comes with morning stiffness lasting more than 30 minutes, swelling and warmth in several small joints of the hands or feet, fever, rash, or a sudden very painful swollen joint (as in gout). This points to rheumatoid arthritis, gout or infection-related arthritis, and an MD Medicine physician or rheumatologist is the right first doctor, with blood tests to look for the cause.
 
-At Medcare, Dr. Das examines every affected joint and the spine, plans blood tests and X-rays when useful, and refers for joint injections, physiotherapy or a joint replacement opinion when needed. Independent visiting consultants in orthopaedics and paediatric orthopaedics also see patients at Medcare on visit dates; call +91 93651 75235 for the next date, or see [visiting doctors](/visiting-doctors/).
+At Medcare, I examine every affected joint and the spine, plan blood tests and X-rays when useful, and refer for joint injections, physiotherapy or a joint replacement opinion when needed. Independent visiting consultants in orthopaedics and paediatric orthopaedics also see patients at Medcare on visit dates; call +91 93651 75235 for the next date, or see [visiting doctors](/visiting-doctors/).
 
 ### Thyroid, breathing and sleep problems: can one doctor look at all three?
 
@@ -82,7 +82,7 @@ Whichever doctor you start with, a few questions keep care on track. Ask what th
 
 ### How a physician and specialists work together
 
-Good care is a team, not a competition. When a physician refers you, you should receive a short note with your history, medicines and test results. When the specialist replies, the physician fits their advice into one plan. Keep all reports in one folder and carry an up-to-date medicine list to every doctor. At Medcare, Dr. Das explains why a specialist is needed and helps you choose where to go; for admission, you choose the hospital.
+Good care is a team, not a competition. When a physician refers you, you should receive a short note with your history, medicines and test results. When the specialist replies, the physician fits their advice into one plan. Keep all reports in one folder and carry an up-to-date medicine list to every doctor. At Medcare, I explain why a specialist is needed and help you choose where to go; for admission, you choose the hospital.
 
 ### In short
 
@@ -104,11 +104,11 @@ The right first doctor is the one who listens, examines and tells you honestly w
 2. **Do I need an endocrinologist for thyroid problems?**
    Most people with an underactive or overactive thyroid can be treated by an MD Medicine physician with blood tests and tablets. An endocrinologist is useful for thyroid problems that are hard to control, thyroid disease in complex pregnancies, thyroid eye disease, pituitary problems or rare hormone disorders. A thyroid lump may need a surgeon.
 3. **Will the physician refer me if I need a specialist?**
-   A good physician will. Referral is part of the job when you need a procedure, a specialist test or a second opinion on a complex problem. At Medcare, Dr. Tamoghna Das explains why a referral is needed, what to ask the specialist and which reports to carry, and helps you choose where to go.
+   A good physician will. Referral is part of the job when you need a procedure, a specialist test or a second opinion on a complex problem. At Medcare, I explain why a referral is needed, what to ask the specialist and which reports to carry, and help you choose where to go.
 4. **Does seeing many specialists cost more?**
    Often it does, because each specialist charges a consultation fee and may repeat tests. Starting with one physician who reviews everything can avoid duplicate tests and medicines. Specialists are still worth their fee when a procedure or special test is needed. Ask each doctor whether a test will change your treatment.
 5. **Can a visiting specialist at Medcare see me instead of travelling to Guwahati?**
-   For some problems, yes. Independent visiting consultants in pulmonology, orthopaedics, paediatric orthopaedics and gastroenterology see patients at Medcare on visit dates. Dates are given on request on +91 93651 75235. Dr. Das can tell you whether your problem suits a visiting specialist or needs a hospital.
+   For some problems, yes. Independent visiting consultants in pulmonology, orthopaedics, paediatric orthopaedics and gastroenterology see patients at Medcare on visit dates. Dates are given on request on +91 93651 75235. I can tell you whether your problem suits a visiting specialist or needs a hospital.
 6. **Which doctor is right for an elderly parent with many complaints?**
    An MD Medicine physician is usually a good first doctor for an elderly parent with several complaints and many medicines. One long review can sort symptoms, remove unneeded tablets and plan tests in the right order. Go with your parent, carry all medicines and reports, and ask for a written plan.
 

@@ -15,7 +15,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Heart failure means the heart is not pumping or filling as well as the body needs. It does not mean the heart has stopped. It causes breathlessness, tiredness and swelling, and it is common in people with long-standing high blood pressure, diabetes or a past heart attack. At Medcare in Bongaigaon, Dr. Tamoghna Das diagnoses heart failure with echocardiography and provides ongoing care to ease symptoms, keep you active and reduce hospital stays.
+Heart failure means the heart is not pumping or filling as well as the body needs. It does not mean the heart has stopped. It causes breathlessness, tiredness and swelling, and it is common in people with long-standing high blood pressure, diabetes or a past heart attack. At Medcare in Bongaigaon, I diagnose heart failure with echocardiography and provide ongoing care to ease symptoms, keep you active and reduce hospital stays.
 
 ### At a glance
 
@@ -42,7 +42,7 @@ Finding heart failure at stage A or B gives the greatest chance to prevent sympt
 3. **Blood tests.** Kidney function, salts, haemoglobin, thyroid, sugar and, when needed, a heart failure marker (NT-proBNP), with samples collected at Medcare and tested by an accredited partner laboratory.
 4. **Treatment plan.** Medicines that ease fluid build-up and medicines proven to help the heart work better and live longer, started and adjusted step by step.
 5. **Self-care training.** Daily weight, fluid and salt guidance, activity, vaccines, and warning signs.
-6. **Follow-up.** Regular reviews to adjust medicines, check kidneys and salts, and repeat echo when useful. If you need a device or procedure, Dr. Das will explain your options.
+6. **Follow-up.** Regular reviews to adjust medicines, check kidneys and salts, and repeat echo when useful. If you need a device or procedure, I will explain your options.
 
 ### Living well with heart failure
 
@@ -69,9 +69,9 @@ Finding heart failure at stage A or B gives the greatest chance to prevent sympt
 4. **Why should I weigh myself every day?**
    Fluid can build up in the body a few days before breathlessness gets worse. A sudden weight gain, such as 2 kg in 3 days, is often the earliest sign. Catching it early means your medicines can be adjusted before you need hospital care.
 5. **Can I exercise with heart failure?**
-   Yes, in most cases, and it helps. Regular walking at a pace where you can still talk improves strength and breathing. Dr. Das will tell you what is safe for you and when to rest.
+   Yes, in most cases, and it helps. Regular walking at a pace where you can still talk improves strength and breathing. I will tell you what is safe for you and when to rest.
 6. **Do I need to drink less water?**
-   Some people with heart failure need to limit fluids, but not everyone. It depends on your symptoms, kidney function and salt levels. Follow the specific fluid advice Dr. Das gives you rather than general rules.
+   Some people with heart failure need to limit fluids, but not everyone. It depends on your symptoms, kidney function and salt levels. Follow the specific fluid advice I give you rather than general rules.
 
 ### Sources
 - Indian Heart Journal 2025: Gupta R, Das T, et al. Prevalence of stage B heart failure in patients undergoing echocardiography during regular clinical practice

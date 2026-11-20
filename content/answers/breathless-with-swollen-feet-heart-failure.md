@@ -81,7 +81,7 @@ At Medcare, ECG and echo are done at the clinic; blood samples are collected the
 
 ### How heart failure is treated
 
-Treatment depends on the type and cause, and the doctor decides on the medicines. For reduced EF, guidelines recommend four medicine classes together, often called the four pillars: an ARNI, ACE inhibitor or ARB; a beta-blocker; a mineralocorticoid receptor antagonist; and an SGLT2 inhibitor. Diuretics (water tablets) remove extra fluid and ease breathlessness. For preserved EF, SGLT2 inhibitors and good control of BP, sugar, weight and atrial fibrillation help. Medicines are started at low doses and increased step by step. When a pacemaker, defibrillator, valve procedure or angiography is needed, Dr. Das explains why and helps you choose a hospital.
+Treatment depends on the type and cause, and the doctor decides on the medicines. For reduced EF, guidelines recommend four medicine classes together, often called the four pillars: an ARNI, ACE inhibitor or ARB; a beta-blocker; a mineralocorticoid receptor antagonist; and an SGLT2 inhibitor. Diuretics (water tablets) remove extra fluid and ease breathlessness. For preserved EF, SGLT2 inhibitors and good control of BP, sugar, weight and atrial fibrillation help. Medicines are started at low doses and increased step by step. When a pacemaker, defibrillator, valve procedure or angiography is needed, I explain why and help you choose a hospital.
 
 ### Living with heart failure
 
@@ -95,7 +95,7 @@ Treatment depends on the type and cause, and the doctor decides on the medicines
 
 ### Follow-up after a hospital stay for heart failure
 
-The weeks after discharge are when people are most likely to be readmitted. Book a review within one to two weeks, bring the discharge summary and all medicines, and keep a daily weight and symptom diary. Doses are adjusted at these visits, and kidney tests and potassium are checked. Dr. Das runs a weekly heart failure clinic at Medcare for this kind of follow-up.
+The weeks after discharge are when people are most likely to be readmitted. Book a review within one to two weeks, bring the discharge summary and all medicines, and keep a daily weight and symptom diary. Doses are adjusted at these visits, and kidney tests and potassium are checked. I run a weekly heart failure clinic at Medcare for this kind of follow-up.
 
 ### In short
 

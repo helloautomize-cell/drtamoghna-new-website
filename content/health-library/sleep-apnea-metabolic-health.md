@@ -225,7 +225,7 @@ Treating nasal blockage improves breathing through the nose and makes CPAP easie
 
 #### Managing related conditions
 
-Treatment of sleep apnea may make blood sugar and BP easier to control. Good control of sugar, BP, cholesterol and thyroid function protects the heart and blood vessels, which are also affected by sleep apnea. Dr. Das reviews these conditions together during follow-up.
+Treatment of sleep apnea may make blood sugar and BP easier to control. Good control of sugar, BP, cholesterol and thyroid function protects the heart and blood vessels, which are also affected by sleep apnea. I review these conditions together during follow-up.
 
 ### What can you do at home?
 
@@ -294,7 +294,7 @@ Call 108 or 112, or go to the nearest hospital, if any of these occur.
 
 ### At Medcare
 
-Dr. Das assesses sleep apnea as part of the overall care of diabetes, BP, weight, thyroid and heart conditions. If symptoms suggest sleep apnea, a[sleep study](/sleep-apnea/) that is worn at home and returned the next day can be arranged. Other tests done at Medcare, such as 24-hour ambulatory BP, HbA1c, ECG, echocardiography, Holter monitoring, spirometry and body composition analysis, may be advised depending on the clinical findings. The results are explained in plain language before treatment is planned.
+I assess sleep apnea as part of the overall care of diabetes, BP, weight, thyroid and heart conditions. If symptoms suggest sleep apnea, a[sleep study](/sleep-apnea/) that is worn at home and returned the next day can be arranged. Other tests done at Medcare, such as 24-hour ambulatory BP, HbA1c, ECG, echocardiography, Holter monitoring, spirometry and body composition analysis, may be advised depending on the clinical findings. The results are explained in plain language before treatment is planned.
 
 ### Key takeaways
 

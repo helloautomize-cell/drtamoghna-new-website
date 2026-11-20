@@ -86,7 +86,7 @@ GLP-1 medicines are prescription-only under the Drugs and Cosmetics Rules. Produ
 
 ### How assessment works at Medcare
 
-Assessment at Medcare covers your weight history, BMI, waist, [body composition](/answers/body-composition-analysis-before-weight-loss/), BP, HbA1c, and checks on kidneys, liver and thyroid, with safety questions about pancreatitis, gallstones and pregnancy plans. Dr. Das then discusses all options: food, activity and sleep, other medicines, and whether this class suits you, with benefits, side effects and costs. More on the full plan is in [medical weight management](/weight-management/).
+Assessment at Medcare covers your weight history, BMI, waist, [body composition](/answers/body-composition-analysis-before-weight-loss/), BP, HbA1c, and checks on kidneys, liver and thyroid, with safety questions about pancreatitis, gallstones and pregnancy plans. I then discuss all options: food, activity and sleep, other medicines, and whether this class suits you, with benefits, side effects and costs. More on the full plan is in [medical weight management](/weight-management/).
 
 ### What happens when you stop?
 
@@ -120,7 +120,7 @@ These medicines are a tool for some people, not a shortcut for everyone. To find
 6. **Do I still need to diet and exercise on a GLP-1 medicine?**
    Yes. The medicines were tested together with diet and activity advice, and guidelines recommend them only alongside lifestyle change. Good food choices, protein, walking and strength exercise improve results, protect muscle and help keep weight off. Sleep and stress also matter. Medicines support these habits; they do not replace them.
 7. **Does Medcare sell GLP-1 medicines?**
-   Medcare provides medical assessment and follow-up. If a medicine is suitable, Dr. Das writes a prescription, which can be filled at any licensed pharmacy. Buy only what is prescribed, from a licensed pharmacy, and never from unverified online or social media sellers, because products sold that way may be counterfeit or wrongly stored.
+   Medcare provides medical assessment and follow-up. If a medicine is suitable, I write a prescription, which can be filled at any licensed pharmacy. Buy only what is prescribed, from a licensed pharmacy, and never from unverified online or social media sellers, because products sold that way may be counterfeit or wrongly stored.
 
 ### Related questions this page covers
 

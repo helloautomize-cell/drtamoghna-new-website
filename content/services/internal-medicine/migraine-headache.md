@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Most headaches are primary headaches, such as migraine and tension-type headache, which are not caused by another disease but can still disrupt work, study and family life. At Medcare in Bongaigaon, Dr. Tamoghna Das confirms the type of headache, rules out warning signs, and builds a plan to treat attacks and reduce how often they come.
+Most headaches are primary headaches, such as migraine and tension-type headache, which are not caused by another disease but can still disrupt work, study and family life. At Medcare in Bongaigaon, I confirm the type of headache, rules out warning signs, and build a plan to treat attacks and reduce how often they come.
 
 ### At a glance
 
@@ -59,7 +59,7 @@ Most headaches are primary headaches, such as migraine and tension-type headache
 ### FAQs
 
 1. **Do I need a brain scan for my headaches?**
-   Most people with migraine or tension-type headache do not need a scan. A careful history and examination are usually enough. A scan is advised when there are warning signs, such as a sudden severe headache, weakness, confusion or a change in headache pattern. Dr. Das will tell you if you need one.
+   Most people with migraine or tension-type headache do not need a scan. A careful history and examination are usually enough. A scan is advised when there are warning signs, such as a sudden severe headache, weakness, confusion or a change in headache pattern. I will tell you if you need one.
 2. **Can taking painkillers often make headaches worse?**
    Yes. Using painkillers on more than about 10 to 15 days a month can lead to medication overuse headache, where headaches become daily. Reducing painkillers with a doctor's guidance and starting preventive treatment usually breaks the cycle.
 3. **Can migraine be prevented?**

@@ -15,7 +15,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Diabetes in pregnancy means high blood sugar during pregnancy, either first found while pregnant (gestational diabetes, or GDM) or present from before. At Medcare, Dr. Tamoghna Das helps pregnant women in and around Bongaigaon keep sugar in a safe range, working alongside your obstetrician, so that you and your baby stay healthy.
+Diabetes in pregnancy means high blood sugar during pregnancy, either first found while pregnant (gestational diabetes, or GDM) or present from before. At Medcare, I help pregnant women in and around Bongaigaon keep sugar in a safe range, working alongside your obstetrician, so that you and your baby stay healthy.
 
 ### At a glance
 
@@ -29,7 +29,7 @@ Diabetes in pregnancy means high blood sugar during pregnancy, either first foun
 
 - Family history of diabetes
 - Being overweight before pregnancy
-- Age above 25 to 30 years [CONFIRM: wording]
+- Age above 25 to 30 years
 - GDM in a past pregnancy, or a past baby weighing more than 3.5 kg
 - PCOS
 - South Asian background, which by itself raises the risk
@@ -38,10 +38,10 @@ Many women with GDM have no symptoms, which is why testing every pregnant woman 
 
 ### What happens at Medcare
 
-1. **First visit.** Dr. Das reviews your antenatal card, scans and sugar results, checks BP and weight, and asks about your meals and daily routine.
+1. **First visit.** I review your antenatal card, scans and sugar results, check BP and weight, and ask about your meals and daily routine.
 2. **Sugar targets.** You get clear targets for fasting and after-meal sugar, usually checked at home with a meter. CGM can be used when sugar is hard to read or changes a lot.
 3. **Food plan.** Small regular meals, the right amount of rice or roti at each meal, enough protein, and safe snacks. The aim is steady sugar without leaving you or your baby short of nutrition.
-4. **Medicine when needed.** If food changes alone do not keep sugar on target, Dr. Das will discuss medicine. Insulin is safe in pregnancy and is widely used. He explains every step, including how to inject and how to avoid low sugar.
+4. **Medicine when needed.** If food changes alone do not keep sugar on target, I will discuss medicine. Insulin is safe in pregnancy and is widely used. I explain every step, including how to inject and how to avoid low sugar.
 5. **Thyroid and BP checks.** Thyroid problems and high BP are also common in pregnancy and are checked as needed.
 6. **Shared care.** Your readings and plan are shared with your obstetrician on your request.
 
@@ -68,7 +68,7 @@ GDM usually goes away after the baby is born, but it is a warning sign for the f
 1. **Will gestational diabetes harm my baby?**
    When sugar is well controlled, most women with GDM have healthy babies. High sugar that is not treated can make the baby grow large, make delivery harder and cause low sugar in the baby after birth. Regular checks, a good food plan and medicine if needed reduce these risks.
 2. **Is insulin safe during pregnancy?**
-   Yes. Insulin does not cross to the baby in a way that harms it, and it has been used safely in pregnancy for many decades. If your sugar stays high despite food changes, insulin is a common and safe choice. Dr. Das will teach you how to use it and how to spot low sugar.
+   Yes. Insulin does not cross to the baby in a way that harms it, and it has been used safely in pregnancy for many decades. If your sugar stays high despite food changes, insulin is a common and safe choice. I will teach you how to use it and how to spot low sugar.
 3. **Do I need to come fasting for the GDM test?**
    No. In India, the national test for pregnant women uses a 75 g glucose drink given at any time of day, regardless of when you last ate. Blood sugar is checked 2 hours later. A result of 140 mg/dL or more means gestational diabetes.
 4. **Will I still have diabetes after the baby is born?**

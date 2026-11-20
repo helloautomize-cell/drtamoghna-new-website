@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Asthma and COPD are long-term lung conditions that narrow the airways and cause cough, wheeze and breathlessness. Asthma often starts young and comes and goes, while COPD usually affects older adults exposed to smoking, chulha smoke or dust, and tends to worsen slowly. At Medcare in Bongaigaon, Dr. Tamoghna Das confirms the diagnosis with spirometry, a breathing test done in the clinic, and sets up an inhaler plan you understand and can follow.
+Asthma and COPD are long-term lung conditions that narrow the airways and cause cough, wheeze and breathlessness. Asthma often starts young and comes and goes, while COPD usually affects older adults exposed to smoking, chulha smoke or dust, and tends to worsen slowly. At Medcare in Bongaigaon, I confirm the diagnosis with spirometry, a breathing test done in the clinic, and set up an inhaler plan you understand and can follow.
 
 ### At a glance
 
@@ -75,7 +75,7 @@ Inhalers deliver medicine straight into the airways in small doses, so they work
 4. **Can COPD be reversed?**
    Lung damage in COPD does not fully reverse, but treatment can greatly improve breathing, activity and quality of life. Stopping smoking slows further damage at any age. Inhalers, vaccines, exercise and quick treatment of flare-ups help most people stay active.
 5. **Is my breathlessness from my lungs or my heart?**
-   Both can cause breathlessness, and some people have both. Spirometry checks the lungs, while ECG and echo check the heart. Because Medcare does both, Dr. Das can find the cause in the same visit in many cases.
+   Both can cause breathlessness, and some people have both. Spirometry checks the lungs, while ECG and echo check the heart. Because Medcare does both, I can find the cause in the same visit in many cases.
 
 ### Sources
 - Global Initiative for Asthma (GINA) report (current edition)

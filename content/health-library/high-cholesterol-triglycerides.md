@@ -337,7 +337,7 @@ In people with diabetes, a heart attack can show up as nothing more than breathl
 
 ### At Medcare
 
-Dr. Das reviews your lipid profile alongside your sugar, BP, weight, thyroid and kidney reports, since your LDL target depends on all of them. When the heart needs a closer look, ECG and[echocardiography](/heart-health/echocardiography/) are done in the clinic, and body composition analysis can track belly fat as you lose weight. You can get the lipid profile done at any lab you prefer and bring the report along. Patients travelling from Kokrajhar, Chirang, Dhubri, Goalpara or other parts of Lower Assam can[book an appointment](/contact/#book) before they set out.
+I review your lipid profile alongside your sugar, BP, weight, thyroid and kidney reports, since your LDL target depends on all of them. When the heart needs a closer look, ECG and[echocardiography](/heart-health/echocardiography/) are done in the clinic, and body composition analysis can track belly fat as you lose weight. You can get the lipid profile done at any lab you prefer and bring the report along. Patients travelling from Kokrajhar, Chirang, Dhubri, Goalpara or other parts of Lower Assam can[book an appointment](/contact/#book) before they set out.
 
 ### Key takeaways
 

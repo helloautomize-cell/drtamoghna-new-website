@@ -59,7 +59,7 @@ Guidelines recommend ABPM, or home monitoring, when:
 3. **During readings:** when the cuff starts to tighten, keep your arm still and relaxed at your side and stop talking until it finishes.
 4. **Diary:** note the times you sleep, wake, take medicines, exercise, and any symptoms such as dizziness or headache.
 5. **Night:** sleep as normal with the cuff on; the recorder can rest beside you on the bed.
-6. **Return:** bring the device back after 24 hours. Dr. Das reviews the report and explains it.
+6. **Return:** bring the device back after 24 hours. I review the report and explain it.
 
 You cannot bathe while wearing it, so bathe before the fitting. Avoid heavy exercise during the test.
 
@@ -121,7 +121,7 @@ One day of wearing a cuff can prevent years of unnecessary medicines, or catch B
 4. **Should I take my BP medicines on the day of the test?**
    Yes, take your medicines as usual unless the doctor tells you otherwise, because the test is meant to show how well your current treatment works through the day and night. Write the times you take each medicine in the diary, so the doctor can match them with the readings.
 5. **When will I get the 24-hour BP result?**
-   The recorder stores all readings, which are downloaded when you return the device after 24 hours. Dr. Tamoghna Das reviews the averages, night-time dipping and any symptoms in your diary, and explains what they mean for your treatment. Ask at the clinic about timing when you book.
+   The recorder stores all readings, which are downloaded when you return the device after 24 hours. I review the averages, night-time dipping and any symptoms in your diary, and explain what they mean for your treatment. Ask at the clinic about timing when you book.
 6. **Can I have ABPM if I live outside Bongaigaon?**
    Yes. Many patients come from Kokrajhar, Chirang, Dhubri, Goalpara and Barpeta. The monitor is fitted at the clinic and worn at home, then returned later. Plan the return visit with the clinic before you travel, and combine the fitting day with other tests if needed.
 

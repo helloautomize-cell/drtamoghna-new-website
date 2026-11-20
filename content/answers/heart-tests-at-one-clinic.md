@@ -32,8 +32,8 @@ Four tests answer most everyday heart questions: an ECG, an echocardiogram, a Ho
 | Test | What it checks | Time taken | Results | Who reviews it |
 |---|---|---|---|---|
 | ECG (12-lead) | Heart rhythm and electrical signs of strain or past damage | About 5 minutes | Explained at the visit | Dr. Das |
-| Echocardiography with strain | Chambers, valves, pumping and early muscle weakness | 20 to 40 minutes | Explained right after; written report usually same day | Dr. Das performs and reports |
-| Patch Holter | Every heartbeat for days | Fitted in about 10 minutes; worn 72 hours or longer | After the patch is returned | Dr. Das analyses |
+| Echocardiography with strain | Chambers, valves, pumping and early muscle weakness | 20 to 40 minutes | Explained right after; written report usually same day | I perform and report |
+| Patch Holter | Every heartbeat for days | Fitted in about 10 minutes; worn 72 hours or longer | After the patch is returned | I analyse |
 | 24-hour BP monitoring | BP every 15 to 30 minutes, day and night | Fitted in about 10 minutes; worn 24 hours | After the device is returned | Dr. Das |
 
 ### Which heart test do you need?
@@ -57,7 +57,7 @@ An electrocardiogram records the heart's electrical activity through stickers on
 
 ### Echocardiography with strain imaging
 
-An echocardiogram is an ultrasound of the heart that shows its size, valves, pumping and filling. Strain imaging adds a measurement of how well the muscle shortens, which can fall before the usual ejection fraction does. This matters for people with diabetes and high BP, where early heart changes are common without symptoms. Dr. Das performs and reports every echo himself. Details are on [echocardiography with strain imaging](/heart-health/echocardiography/).
+An echocardiogram is an ultrasound of the heart that shows its size, valves, pumping and filling. Strain imaging adds a measurement of how well the muscle shortens, which can fall before the usual ejection fraction does. This matters for people with diabetes and high BP, where early heart changes are common without symptoms. I perform and report every echo myself. Details are on [echocardiography with strain imaging](/heart-health/echocardiography/).
 
 ### Holter monitoring
 
@@ -83,7 +83,7 @@ Patients from Kokrajhar, Chirang, Dhubri, Goalpara and Barpeta often combine a c
 - Treadmill testing and coronary angiography are not done at Medcare.
 - Angiography, angioplasty, pacemakers and ablation need a hospital with a cardiology team.
 
-When these are needed, Dr. Das explains why and helps you choose a hospital, so you travel with a clear reason and your reports in hand.
+When these are needed, I explain why and help you choose a hospital, so you travel with a clear reason and your reports in hand.
 
 ### When to get urgent help
 
@@ -93,7 +93,7 @@ When these are needed, Dr. Das explains why and helps you choose a hospital, so 
 
 - ECG, echo with strain, patch Holter and 24-hour BP monitoring are available at one clinic in Bongaigaon.
 - The right test depends on your symptom; the table above is a starting guide.
-- Dr. Das reviews every result and plans treatment in the same consultation.
+- I review every result and plan treatment in the same consultation.
 - Tests that show the coronary arteries need a hospital.
 
 ### Next step
@@ -105,15 +105,15 @@ The right test, read by the doctor who examines you, answers most heart question
 ### Frequently asked questions
 
 1. **Can I get a heart test without a consultation?**
-   Ask the clinic when you book. At Medcare, tests are usually chosen after Dr. Das has heard your symptoms and examined you, so that you have only the tests that will change your plan. The result is then explained at the same visit, which avoids a second trip just to understand the report.
+   Ask the clinic when you book. At Medcare, tests are usually chosen after I have heard your symptoms and examined you, so that you have only the tests that will change your plan. The result is then explained at the same visit, which avoids a second trip just to understand the report.
 2. **Do I need a referral letter for heart tests?**
    No referral letter is required to see Dr. Das. If another doctor has advised a test, bring their note, your previous reports and your medicine list. These help the doctor decide whether the requested test is the right one, and allow your results to be compared with earlier ones.
 3. **How long does an echo take at Medcare?**
-   The echo itself takes about 20 to 40 minutes, including strain imaging. Dr. Das explains the result right after the scan, and the written report is usually ready the same day. No fasting is needed. Allow extra time for registration and the consultation if you are also seeing the doctor.
+   The echo itself takes about 20 to 40 minutes, including strain imaging. I explain the result right after the scan, and the written report is usually ready the same day. No fasting is needed. Allow extra time for registration and the consultation if you are also seeing the doctor.
 4. **Can I bring reports from another hospital?**
    Yes, please do. Earlier ECGs, echo reports, discharge summaries, angiography reports and blood tests help the doctor see what has changed over time. Bring originals or clear copies, and the medicine strips you take now. Phone photographs of reports are useful too, if they are readable.
 5. **Is a treadmill test (TMT) available at Medcare?**
-   No. Treadmill testing and angiography are not done at Medcare. If your symptoms suggest that the coronary arteries need testing, Dr. Das explains why, which test fits, and helps you choose a hospital where it can be done. Bring the referral note and reports when you go.
+   No. Treadmill testing and angiography are not done at Medcare. If your symptoms suggest that the coronary arteries need testing, I explain why, which test fits, and help you choose a hospital where it can be done. Bring the referral note and reports when you go.
 6. **Can patients from Kokrajhar or Dhubri do Holter and 24-hour BP tests?**
    Yes. Many patients come from Kokrajhar, Chirang, Dhubri, Goalpara and Barpeta. The device is fitted at the clinic and worn at home, then returned. Plan the return day with the clinic before you travel, and combine the fitting day with an ECG, echo or HbA1c if needed.
 

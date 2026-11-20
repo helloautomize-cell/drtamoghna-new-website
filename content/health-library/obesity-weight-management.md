@@ -425,7 +425,7 @@ If you think you may be having a heart attack, stroke or another medical emergen
 
 ### At Medcare
 
-At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, Dr. Tamoghna Das considers weight alongside conditions that commonly occur with it, including diabetes, BP, heart health, thyroid disorders and sleep apnea. The clinic's stated approach is to look at these connected problems together and follow patients over time.
+At Medcare Diabetes, Obesity and Echocardiography Clinic in North Bongaigaon, I consider weight alongside conditions that commonly occur with it, including diabetes, BP, heart health, thyroid disorders and sleep apnea. The clinic's stated approach is to look at these connected problems together and follow patients over time.
 
 Medcare lists obesity and weight management among its areas of care. The clinic also lists body composition analysis and HbA1c among its in-house services, while GLP-1 weight-loss medicines are included within its weight-management services.
 

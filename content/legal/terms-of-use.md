@@ -38,7 +38,7 @@ We review content regularly, but medical knowledge and clinic details can change
 To the extent allowed by law, Medcare is not liable for any loss arising from using this website or relying on its general information instead of seeking medical advice. Nothing here limits any liability that cannot be limited under Indian law.
 
 ### 10. law and jurisdiction
-These terms are governed by the laws of India. Courts at Bongaigaon, Assam, have jurisdiction. [CONFIRM: jurisdiction]
+These terms are governed by the laws of India. Courts at Bongaigaon, Assam, have jurisdiction.
 
 ### 11. contact
 Questions about these terms: medcarebongaigaon@gmail.com or +91 60031 21297.

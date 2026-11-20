@@ -47,11 +47,11 @@ People on tablets alone with stable sugar usually do well with HbA1c and occasio
 
 ### How CGM is done at Medcare
 
-1. **Consultation:** Dr. Das reviews your sugar records and decides whether CGM will help.
+1. **Consultation:** I review your sugar records and decide whether CGM will help.
 2. **Fitting:** he fits the sensor on the back of your upper arm. It takes a few minutes and feels like a quick press.
 3. **Wear:** you keep it on for about 14 days and go about normal life.
 4. **Diary:** note meals, tea, exercise, medicines and any low sugar symptoms with the time.
-5. **Review:** the readings are downloaded and Dr. Das goes through the report with you, then adjusts food timing, medicines or insulin.
+5. **Review:** the readings are downloaded and I go through the report with you, then adjust food timing, medicines or insulin.
 
 ### What the CGM report shows
 
@@ -102,7 +102,7 @@ The same service includes insulin teaching (injection technique, dose timing and
 - CGM records sugar every few minutes for about 14 days using a small arm sensor.
 - It helps most with swinging sugar, suspected lows, insulin use and mismatched HbA1c.
 - The key target for most adults is more than 70% of the day between 70 and 180 mg/dL.
-- At Medcare, Dr. Tamoghna Das fits the sensor and reviews the report with you.
+- At Medcare, I fit the sensor and review the report with you.
 
 ### Next step
 

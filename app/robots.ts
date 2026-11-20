@@ -2,14 +2,21 @@ import type { MetadataRoute } from "next";
 import { SITE_BASE } from "@/lib/metadata";
 
 /**
- * Launch robots: every agent may crawl, with explicit allow-groups for
- * search engines and AI/LLM crawlers (master Part 8). Only /styleguide/
- * and /thank-you/ are disallowed. SITE_NOINDEX="true" restores the
- * emergency full disallow.
+ * Every search engine, AI assistant and link-preview crawler may read the
+ * whole site; only /thank-you/ and server endpoints are excluded.
+ * SITE_NOINDEX="true" restores the emergency full disallow.
  */
 const AI_BOTS = [
   "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-Video",
+  "Google-Extended",
   "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckDuckBot",
+  "DuckAssistBot",
+  "YandexBot",
   "GPTBot",
   "OAI-SearchBot",
   "ChatGPT-User",
@@ -19,13 +26,19 @@ const AI_BOTS = [
   "anthropic-ai",
   "PerplexityBot",
   "Perplexity-User",
-  "Google-Extended",
-  "Applebot",
-  "Applebot-Extended",
-  "CCBot",
-  "Amazonbot",
   "Meta-ExternalAgent",
-  "DuckAssistBot",
+  "Meta-ExternalFetcher",
+  "Amazonbot",
+  "MistralAI-User",
+  "cohere-ai",
+  "YouBot",
+  "CCBot",
+  "DiffBot",
+  "Bytespider",
+  "facebookexternalhit",
+  "WhatsApp",
+  "LinkedInBot",
+  "Twitterbot",
 ];
 
 export default function robots(): MetadataRoute.Robots {
@@ -34,11 +47,11 @@ export default function robots(): MetadataRoute.Robots {
   }
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: ["/styleguide/", "/thank-you/"] },
+      { userAgent: "*", allow: "/", disallow: ["/thank-you/", "/api/"] },
       ...AI_BOTS.map((ua) => ({
         userAgent: ua,
         allow: "/",
-        disallow: ["/styleguide/", "/thank-you/"],
+        disallow: ["/thank-you/", "/api/"],
       })),
     ],
     sitemap: `${SITE_BASE}/sitemap.xml`,

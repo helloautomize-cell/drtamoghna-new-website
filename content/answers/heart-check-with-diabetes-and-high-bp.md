@@ -65,7 +65,7 @@ Doctors describe a stage called stage B heart failure: the heart has changed in 
 
 ### What happens if a problem is found
 
-Treatment depends on what is found, and the doctor decides on the medicines. Common steps include tighter BP and sugar control, cholesterol-lowering medicines, and diabetes medicines from classes shown to protect the heart and kidneys, such as SGLT2 inhibitors and GLP-1 receptor agonists. ACE inhibitors or ARBs protect the heart and kidneys in many people. If the arteries may be blocked, or the heart is weak, Dr. Das explains when a cardiologist is needed and helps you choose a hospital. For symptoms of a weak heart, see [heart failure](/heart-health/heart-failure/).
+Treatment depends on what is found, and the doctor decides on the medicines. Common steps include tighter BP and sugar control, cholesterol-lowering medicines, and diabetes medicines from classes shown to protect the heart and kidneys, such as SGLT2 inhibitors and GLP-1 receptor agonists. ACE inhibitors or ARBs protect the heart and kidneys in many people. If the arteries may be blocked, or the heart is weak, I explain when a cardiologist is needed and help you choose a hospital. For symptoms of a weak heart, see [heart failure](/heart-health/heart-failure/).
 
 ### How to bring an elderly parent for a heart check
 
@@ -106,7 +106,7 @@ A planned heart check is one of the most useful things a family can arrange for 
 2. **Can a normal ECG miss heart disease?**
    Yes. A resting ECG records only a few seconds and can be normal even with narrowed arteries or early muscle weakness. That is why the doctor combines it with your symptoms, an echo with strain imaging, BP, cholesterol and kidney tests, and sometimes a stress test at a hospital.
 3. **Is a treadmill test (TMT) needed?**
-   Not for everyone. A treadmill or stress test is useful when symptoms such as breathlessness or chest discomfort on effort suggest blocked arteries. Treadmill tests are not done at Medcare. If one is needed, Dr. Das explains why and helps you choose a hospital that offers it.
+   Not for everyone. A treadmill or stress test is useful when symptoms such as breathlessness or chest discomfort on effort suggest blocked arteries. Treadmill tests are not done at Medcare. If one is needed, I explain why and help you choose a hospital that offers it.
 4. **Can diabetes medicines protect the heart?**
    Some can. Medicines from the SGLT2 inhibitor and GLP-1 receptor agonist classes have shown heart and kidney benefits in large trials in people with diabetes. They are not suitable for everyone. The doctor chooses based on your heart, kidneys, weight, other medicines and cost, and reviews them over time.
 5. **My father has no symptoms. Does he still need a heart check?**

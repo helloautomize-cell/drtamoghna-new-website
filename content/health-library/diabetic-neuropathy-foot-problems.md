@@ -249,7 +249,7 @@ Calf pain that comes on with walking and settles with rest, or sugar readings th
 
 ### At Medcare
 
-Dr. Das examines the feet of people with diabetes as a routine part of their visits, with diabetic foot checks for sensation, pulses, skin and footwear done at the clinic. Findings are read together with your HbA1c, which is usually ready before you leave, and with your blood pressure and heart assessment. Family members are welcome to sit in, since they are often the ones who help with foot checks at home. You can read more on our[diabetic foot care](/diabetes-care/diabetic-foot-care/) page.
+I examine the feet of people with diabetes as a routine part of their visits, with diabetic foot checks for sensation, pulses, skin and footwear done at the clinic. Findings are read together with your HbA1c, which is usually ready before you leave, and with your blood pressure and heart assessment. Family members are welcome to sit in, since they are often the ones who help with foot checks at home. You can read more on our[diabetic foot care](/diabetes-care/diabetic-foot-care/) page.
 
 ### Key takeaways
 

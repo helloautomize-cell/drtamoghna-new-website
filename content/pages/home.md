@@ -50,12 +50,12 @@ H2: Care that looks at the *whole* picture
 Intro: Diabetes, blood pressure, weight, the heart, the thyroid and sleep are closely linked. At Medcare, one doctor looks at them together, so nothing falls between two clinics.
 
 Cards (6):
-1. **One physician who knows your history.** Dr. Tamoghna Das sees every patient himself and follows you over time, so you do not repeat your story at each visit.
+1. **One physician who knows your history.** I see every patient myself and follow you over time, so you do not repeat your story at each visit.
 2. **Most tests in one place.** ECG, echo, Holter, 24-hour BP, HbA1c, spirometry, body composition, foot checks and sleep studies are done right here.
 3. **Heart checks for people with diabetes.** Echocardiography with strain imaging can show early changes in heart muscle function, sometimes before symptoms appear.
 4. **Prevention, not only treatment.** We look for early signs of complications in the eyes, kidneys, nerves, feet and heart, and act on them early.
 5. **Open seven days.** Monday to Saturday 9 am to 8:30 pm, Sunday 9 am to 3:30 pm. Ground floor, with a wheelchair available.
-6. **Clear words, in your language.** Dr. Das speaks English, Assamese, Bengali, Bodo and Hindi, and explains every report before you leave.
+6. **Clear words, in your language.** I speak English, Assamese, Bengali, Bodo and Hindi, and explain every report before you leave.
 
 ### 02 / about Medcare
 
@@ -119,9 +119,9 @@ H2: Your first visit, step by *step*
 
 1. **Book.** Use the form, call or WhatsApp 60031 21297 or 93651 75235. We confirm your time within 30 to 60 minutes during clinic hours.
 2. **Arrive and register.** Bring your old prescriptions, reports and the medicines you take. If you have diabetes, bring your sugar diary or meter.
-3. **Consultation.** Dr. Das listens to your concerns, asks about your history and examines you. There is time for your questions.
+3. **Consultation.** I listen to your concerns, ask about your history and examine you. There is time for your questions.
 4. **Tests if needed.** We have all the tests available under one roof. Echo and ECG reports are available within minutes to hours. Most blood test reports are available the same day, while some may take a day or two.
-5. **Your plan.** Dr. Das explains the results in plain words and writes a plan you can follow at home: medicines, food, activity and when to come back.
+5. **Your plan.** I explain the results in plain words and writes a plan you can follow at home: medicines, food, activity and when to come back.
 6. **Follow-up.** Once your reports arrive, Medcare staff will notify you and call you for review. If you cannot come immediately, your report will be sent to you on WhatsApp, but the review is done only in person.
 
 ### Visit band
@@ -173,11 +173,11 @@ FAQs:
 1. **Do I need an appointment, or can I walk in?**
    Booking is better, because your time is reserved and waiting is shorter. You can book online, call or WhatsApp [60031 21297](tel:+916003121297) or [93651 75235](tel:+919365175235), and we confirm within 30 to 60 minutes during clinic hours. If you walk in, we will fit you in when a slot is free, but you may need to wait.
 2. **Can I get my echo or ECG done on the same day as the consultation?**
-   Usually, yes. Dr. Das first examines you and decides which tests will help. ECG, echocardiography, HbA1c and several other tests are done at Medcare, so most patients finish the consultation and tests in one visit. Some tests, such as Holter monitoring or a sleep study, are worn at home and returned later. Some tests take longer. The Holter (a disposable ambulatory cardiac monitoring patch) is worn for at least 72 hours, and its report is available after that. The CGM (continuous glucose monitoring) report is available after the device has been worn for 14 days.
+   Usually, yes. I first examine you and decide which tests will help. ECG, echocardiography, HbA1c and several other tests are done at Medcare, so most patients finish the consultation and tests in one visit. Some tests, such as Holter monitoring or a sleep study, are worn at home and returned later. Some tests take longer. The Holter (a disposable ambulatory cardiac monitoring patch) is worn for at least 72 hours, and its report is available after that. The CGM (continuous glucose monitoring) report is available after the device has been worn for 14 days.
 3. **What should I bring to my first visit?**
    Bring all your current medicines or their strips, old prescriptions, discharge papers and any test reports from the last year. If you check sugar at home, bring the meter or your diary. A list of your questions helps too. If you are coming for a fasting test, ask us when you book whether to come fasting.
 4. **Is Medcare open on Sunday?**
-   Yes. Medcare is open Monday to Saturday from 9 am to 8:30 pm and on Sunday from 9 am to 3:30 pm. Dr. Das is not available on Sunday, except for emergencies by prior appointment. All blood tests and ECG remain available, and the pharmacy is open on Sunday during the hours above.
+   Yes. Medcare is open Monday to Saturday from 9 am to 8:30 pm and on Sunday from 9 am to 3:30 pm. I am not available on Sunday, except for emergencies by prior appointment. All blood tests and ECG remain available, and the pharmacy is open on Sunday during the hours above.
 
 Link: See all FAQs →
 

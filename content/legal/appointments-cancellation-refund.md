@@ -28,9 +28,9 @@ If you arrive late, we will try to see you, but you may need to wait until a fre
 Occasionally the doctor may be delayed by an urgent case. We will inform you as early as possible and offer a new time.
 
 ### Refunds
-Because we do not take advance payments, refunds apply only to payments made in error, such as a double UPI payment or an overcharge. Tell us at the clinic or by phone, and we will refund the amount to the same payment method within 7 working days of confirming the error. [CONFIRM: 7 working days]
+Because we do not take advance payments, refunds apply only to payments made in error, such as a double UPI payment or an overcharge. Tell us at the clinic or by phone, and we will refund the amount to the same payment method within 7 working days of confirming the error.
 
 If a test cannot be completed for a reason on our side, you will not be charged for it.
 
 ### Devices lent for monitoring
-Monitoring devices such as a Holter patch, BP monitor or sleep study kit must be returned as instructed. [CONFIRM: any charge for lost or damaged reusable devices]
+Monitoring devices such as a Holter patch, BP monitor or sleep study kit must be returned as instructed.

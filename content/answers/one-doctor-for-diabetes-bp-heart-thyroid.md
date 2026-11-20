@@ -120,7 +120,7 @@ Fewer clinics and one clear list of medicines can make life much easier for an o
 ### Frequently asked questions
 
 1. **Will I still need a cardiologist if a physician manages my diabetes and BP?**
-   Sometimes. A physician manages most high BP, heart risk and heart failure with medicines and tests. You need a cardiologist for angiography, stents, pacemakers or a treadmill test, or if you already have a known heart blockage. At Medcare, Dr. Das explains when this is needed and helps you choose a hospital.
+   Sometimes. A physician manages most high BP, heart risk and heart failure with medicines and tests. You need a cardiologist for angiography, stents, pacemakers or a treadmill test, or if you already have a known heart blockage. At Medcare, I explain when this is needed and help you choose a hospital.
 2. **How often should someone with diabetes and BP get their heart checked?**
    An ECG is usually done at diagnosis and then when symptoms or risk change. An echocardiogram is useful if there is breathlessness, swelling, an abnormal ECG, long-standing BP or diabetes, or a heart murmur. Your physician decides the timing based on your history, examination and earlier results, not on a fixed package.
 3. **Can one doctor manage fatty liver, BP, diabetes and joint pain together?**

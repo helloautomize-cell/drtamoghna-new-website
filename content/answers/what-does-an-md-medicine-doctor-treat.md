@@ -86,7 +86,7 @@ More about his training is on the [Dr. Tamoghna Das, MD (Medicine)](/dr-tamoghna
 
 ### What happens in a first consultation
 
-A first visit at Medcare usually takes 45 minutes to 1 hour, longer if you need an echo or several tests. Dr. Das takes a full history, examines you from head to toe with a focus on the problem, reviews all your medicines and old reports, and orders in-house tests such as ECG, echo, sugar or spirometry only when they help. Blood samples are collected at the clinic and tested by an accredited partner laboratory. You leave with a written plan. Bring your medicines or their strips, old prescriptions and reports from the last 12 months.
+A first visit at Medcare usually takes 45 minutes to 1 hour, longer if you need an echo or several tests. I take a full history, examine you from head to toe with a focus on the problem, review all your medicines and old reports, and order in-house tests such as ECG, echo, sugar or spirometry only when they help. Blood samples are collected at the clinic and tested by an accredited partner laboratory. You leave with a written plan. Bring your medicines or their strips, old prescriptions and reports from the last 12 months.
 
 ### Conditions managed at Medcare
 

@@ -45,8 +45,8 @@ Every pause in breathing lowers oxygen and jolts the body awake for a moment. Th
 
 1. **Sleep history.** Your snoring, sleep times, daytime sleepiness, and what your partner has noticed. A short questionnaire helps score your risk.
 2. **Examination.** Weight, neck size, BP, nose and throat.
-3. **Sleep study.** Sensors record breathing, oxygen level, pulse and body position through one night. [CONFIRM: home kit or overnight at the clinic]
-4. **Results.** Dr. Das explains how many breathing pauses you have per hour and how severe the sleep apnea is.
+3. **Sleep study.** Sensors record breathing, oxygen level, pulse and body position through one night.
+4. **Results.** I explain how many breathing pauses you have per hour and how severe the sleep apnea is.
 5. **Treatment plan.** Depending on severity: weight loss, avoiding sleeping on your back, avoiding alcohol and sleeping pills at night, treatment of a blocked nose, CPAP, or referral for a dental device or surgery opinion.
 6. **Follow-up.** Checking that treatment improves sleep, BP and daytime energy.
 
@@ -61,7 +61,7 @@ Every pause in breathing lowers oxygen and jolts the body awake for a moment. Th
 4. **Can sleep apnea cause high BP?**
    Yes. Repeated drops in oxygen at night raise BP, and sleep apnea is one of the most common causes of BP that stays high despite several medicines. Treating sleep apnea can help lower BP.
 5. **Should I take sleeping pills for poor sleep?**
-   Not without a doctor's advice. Sleeping pills and alcohol relax the throat muscles and can make sleep apnea worse. If you sleep poorly, Dr. Das will look for the cause first.
+   Not without a doctor's advice. Sleeping pills and alcohol relax the throat muscles and can make sleep apnea worse. If you sleep poorly, I will look for the cause first.
 6. **Is it safe to drive if I have sleep apnea?**
    If you feel sleepy during the day, avoid driving until you are treated. Untreated sleep apnea raises the risk of road accidents. With effective treatment, most people can drive safely again.
 

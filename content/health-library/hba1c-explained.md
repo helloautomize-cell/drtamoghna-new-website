@@ -49,7 +49,7 @@ For people who already have diabetes, HbA1c shows how well the current plan is w
 
 For many adults with diabetes, the target is below 7%. Some people, such as younger adults early in diabetes, may aim lower if they can do it without low sugar. Others, such as older adults living alone, people with frequent lows or serious heart or kidney disease, may have a slightly higher target to stay safe.
 
-Your target is a decision between you and your doctor. At Medcare, Dr. Das explains your number and your target at every review.
+Your target is a decision between you and your doctor. At Medcare, I explain your number and your target at every review.
 
 ### How often should it be checked?
 
@@ -65,7 +65,7 @@ HbA1c depends on red blood cells, so anything that changes them can make the num
 - Inherited haemoglobin conditions, such as haemoglobin E trait, common in Northeast India, can affect some test methods
 - Advanced kidney disease can make results less reliable
 
-If your HbA1c does not match your home readings, Dr. Das may suggest continuous glucose monitoring (CGM) to see what is really happening.
+If your HbA1c does not match your home readings, I may suggest continuous glucose monitoring (CGM) to see what is really happening.
 
 > **Tip:** you do not need to fast for HbA1c. At Medcare, HbA1c can be tested during your visit, with the result ready before you leave.
 

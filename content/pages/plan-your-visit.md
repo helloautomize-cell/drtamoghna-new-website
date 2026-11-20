@@ -21,7 +21,7 @@ Intro: Medcare is on Chapaguri Road, opposite Domino's, in North Bongaigaon. We 
 | Sunday | 9 am to 3:30 pm |
 | Festival holidays | Hours may change. Please call before you visit. |
 
-Dr. Das sees patients by prior appointment, Monday to Saturday, 10 am to 2 pm and 6 pm to 8 pm.
+I see patients by prior appointment, Monday to Saturday, 10 am to 2 pm and 6 pm to 8 pm.
 
 ### Address and directions
 
@@ -76,8 +76,8 @@ Medcare looks after adults and older teenagers. Young people with type 1 diabete
 1. **How long does a first visit take?**
    Plan for about 45 minutes to 1 hour for a first visit, and longer if you need an echo or several tests. Follow-up visits are usually shorter. Booking ahead reduces waiting.
 2. **Can a family member come into the consultation?**
-   Yes. Many patients bring a family member to help remember the advice or to translate. Dr. Das will ask your permission first if they need to step out at any point.
+   Yes. Many patients bring a family member to help remember the advice or to translate. I will ask your permission first if they need to step out at any point.
 3. **Do you give a written plan?**
-   Yes. You receive a prescription with medicines, doses and timings, and the tests and follow-up date. Dr. Das also explains food, activity and warning signs before you leave.
+   Yes. You receive a prescription with medicines, doses and timings, and the tests and follow-up date. I also explain food, activity and warning signs before you leave.
 4. **Can I send my reports on WhatsApp before the visit?**
    You can send reports on WhatsApp to 60031 21297 or 93651 75235 so the clinic has them ready. Please still bring the originals. WhatsApp is not monitored for emergencies.

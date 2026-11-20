@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-Obesity is a long-term medical condition in which extra body fat, especially around the waist, raises the risk of diabetes, high blood pressure, fatty liver, joint pain, sleep apnea and heart disease. At Medcare in Bongaigaon, Dr. Tamoghna Das treats weight as a medical problem, not a matter of willpower. He looks for the causes, checks how weight is affecting your health, and builds a plan you can keep.
+Obesity is a long-term medical condition in which extra body fat, especially around the waist, raises the risk of diabetes, high blood pressure, fatty liver, joint pain, sleep apnea and heart disease. At Medcare in Bongaigaon, I treat weight as a medical problem, not a matter of willpower. I look for the causes, checks how weight is affecting your health, and builds a plan you can keep.
 
 ### At a glance
 
@@ -57,12 +57,12 @@ Understanding these helps us choose a plan that works with your body, not agains
 
 ### When surgery may be discussed
 
-For people with severe obesity, especially with diabetes or other serious conditions, weight-loss (bariatric) surgery can be an option. Dr. Das will explain whether you may benefit and help you decide where to seek a surgical opinion.
+For people with severe obesity, especially with diabetes or other serious conditions, weight-loss (bariatric) surgery can be an option. I will explain whether you may benefit and help you decide where to seek a surgical opinion.
 
 ### FAQs
 
 1. **What is a healthy weight for me?**
-   For Indian adults, a BMI between 18.5 and 22.9 is considered healthy, and a waist under 90 cm for men and 80 cm for women. But health matters more than a number. Dr. Das looks at your sugar, BP, liver, joints and body composition to set a target that suits you.
+   For Indian adults, a BMI between 18.5 and 22.9 is considered healthy, and a waist under 90 cm for men and 80 cm for women. But health matters more than a number. I look at your sugar, BP, liver, joints and body composition to set a target that suits you.
 2. **Why do you measure body composition?**
    Two people with the same weight can have very different amounts of fat and muscle. Body composition analysis shows fat, muscle and water. It helps check that you are losing fat rather than muscle and shows progress even when the scale moves slowly.
 3. **Can thyroid problems cause weight gain?**
@@ -70,7 +70,7 @@ For people with severe obesity, especially with diabetes or other serious condit
 4. **How fast should I lose weight?**
    A steady loss of about 0.5 to 1 kg a week is safe for most people. Very fast loss often comes from muscle and water and is hard to keep off. Small steady changes that you can continue are better than strict short-term diets.
 5. **Are weight-loss medicines right for me?**
-   Medicines can help some people when food and activity changes are not enough, especially if weight is harming health. They are not suitable for everyone and need medical follow-up. Dr. Das will assess you and discuss the benefits, side effects and costs honestly before any decision.
+   Medicines can help some people when food and activity changes are not enough, especially if weight is harming health. They are not suitable for everyone and need medical follow-up. I will assess you and discuss the benefits, side effects and costs honestly before any decision.
 6. **Do you give a diet chart?**
    You will get clear food advice, but not a one-size chart. Advice is built around what you already eat, your work hours and your family meals, so it is easier to follow. It is reviewed and changed at follow-up visits.
 

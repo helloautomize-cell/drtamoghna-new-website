@@ -191,7 +191,7 @@ For anyone with diabetes, unexplained breathlessness, heavy sweating or upper st
 
 ### At Medcare
 
-Before suggesting any heart test, Dr. Das looks at your symptoms alongside your sugar, BP, weight and earlier reports, because the right test depends on the whole picture. ECG,[echocardiography with strain imaging](/heart-health/echocardiography/) and[Holter monitoring](/heart-health/holter-monitoring/) are done at the clinic in Bongaigaon, as is 24-hour ambulatory BP monitoring when office readings are not telling the full story. If a stress test or another investigation is needed, he will explain why and what comes next. Patients with a weak or stiff heart continue regular review through[heart failure care](/heart-health/heart-failure/).
+Before suggesting any heart test, I look at your symptoms alongside your sugar, BP, weight and earlier reports, because the right test depends on the whole picture. ECG,[echocardiography with strain imaging](/heart-health/echocardiography/) and[Holter monitoring](/heart-health/holter-monitoring/) are done at the clinic in Bongaigaon, as is 24-hour ambulatory BP monitoring when office readings are not telling the full story. If a stress test or another investigation is needed, he will explain why and what comes next. Patients with a weak or stiff heart continue regular review through[heart failure care](/heart-health/heart-failure/).
 
 ### Key takeaways
 

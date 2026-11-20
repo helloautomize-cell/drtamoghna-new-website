@@ -67,11 +67,11 @@ This lets Dr. Das spot subtle heart muscle problems early and treat the causes m
 4. You may be asked to breathe in, hold, or turn slightly.
 5. The gel is wiped off and you can go back to your normal day.
 
-A female attendant can be present on request. [CONFIRM]
+A female attendant can be present on request.
 
 ### After the test
 
-Dr. Das explains the findings right after the scan, in plain words, and what they mean for your treatment. The written report is usually given the same day. [CONFIRM] If anything needs urgent attention, you are told straight away.
+I explain the findings right after the scan, in plain words, and what they mean for your treatment. The written report is usually given the same day. If anything needs urgent attention, you are told straight away.
 
 ### FAQs
 
@@ -86,9 +86,9 @@ Dr. Das explains the findings right after the scan, in plain words, and what the
 5. **Why does strain imaging matter if my ejection fraction is normal?**
    The ejection fraction can stay normal while the heart muscle is already under stress, for example in diabetes or high BP. Strain imaging can pick up these early changes, giving a chance to treat the cause before the pumping strength drops.
 6. **Can an echo detect blocked arteries?**
-   Not directly. An echo shows how the heart muscle moves, and it may show areas that are not moving well after a heart attack. Blocked arteries are usually assessed with other tests, such as a treadmill test, CT angiography or angiography. Dr. Das will advise if you need one.
+   Not directly. An echo shows how the heart muscle moves, and it may show areas that are not moving well after a heart attack. Blocked arteries are usually assessed with other tests, such as a treadmill test, CT angiography or angiography. I will advise if you need one.
 7. **Who performs the echo at Medcare?**
-   Dr. Tamoghna Das performs and reports every echo himself. He trained in echocardiography at JROP Institute, Delhi, completing a Post Graduate Diploma and a one-year Post Graduate Fellowship in Clinical Echocardiography.
+   I perform and report every echo myself. He trained in echocardiography at JROP Institute, Delhi, completing a Post Graduate Diploma and a one-year Post Graduate Fellowship in Clinical Echocardiography.
 
 ### Sources
 - American Society of Echocardiography, chamber quantification and diastolic function guidelines

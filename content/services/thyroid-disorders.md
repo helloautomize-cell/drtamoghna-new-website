@@ -14,7 +14,7 @@ dateModified: "2026-10-03"
 
 ### Intro
 
-The thyroid is a small butterfly-shaped gland in the front of the neck that controls how fast the body uses energy. When it makes too little or too much hormone, you can feel tired, gain or lose weight, feel cold or hot, or notice changes in mood, periods or heartbeat. At Medcare in Bongaigaon, Dr. Tamoghna Das diagnoses and treats thyroid problems, adjusts treatment over time, and pays special attention to thyroid health in pregnancy.
+The thyroid is a small butterfly-shaped gland in the front of the neck that controls how fast the body uses energy. When it makes too little or too much hormone, you can feel tired, gain or lose weight, feel cold or hot, or notice changes in mood, periods or heartbeat. At Medcare in Bongaigaon, I diagnose and treat thyroid problems, adjust treatment over time, and pays special attention to thyroid health in pregnancy.
 
 ### At a glance
 
@@ -74,13 +74,13 @@ The thyroid is a small butterfly-shaped gland in the front of the neck that cont
 1. **Is thyroid medicine for life?**
    For most people with an underactive thyroid caused by long-term inflammation of the gland, yes, the tablet is usually lifelong. It replaces a hormone the body is not making enough of, and it is safe when the dose is right. Some temporary thyroid problems settle and the tablet can be stopped.
 2. **Can thyroid problems cause weight gain?**
-   An underactive thyroid can add a few kilograms and make weight loss harder. Treating it helps, but it is rarely the only reason for significant weight gain. Dr. Das will look at other causes too, such as food, sleep, PCOS and medicines.
+   An underactive thyroid can add a few kilograms and make weight loss harder. Treating it helps, but it is rarely the only reason for significant weight gain. I will look at other causes too, such as food, sleep, PCOS and medicines.
 3. **Can I take my thyroid tablet with tea?**
    It is better not to. Tea, coffee, milk and food reduce how much of the tablet is absorbed. Take it with plain water on an empty stomach and wait 30 to 60 minutes before tea or breakfast.
 4. **How often should my TSH be checked?**
-   About 6 to 8 weeks after starting treatment or changing the dose, then every 6 to 12 months once stable. In pregnancy, it is checked more often. Dr. Das will tell you when your next test is due.
+   About 6 to 8 weeks after starting treatment or changing the dose, then every 6 to 12 months once stable. In pregnancy, it is checked more often. I will tell you when your next test is due.
 5. **I have a lump in my neck. Is it cancer?**
-   Most thyroid lumps are not cancer. Still, every new lump should be examined. An ultrasound of the neck, and sometimes a needle test, helps decide. Dr. Das will examine you and guide you on the next steps.
+   Most thyroid lumps are not cancer. Still, every new lump should be examined. An ultrasound of the neck, and sometimes a needle test, helps decide. I will examine you and guide you on the next steps.
 
 ### Sources
 - American Thyroid Association, guidelines on hypothyroidism, hyperthyroidism and thyroid disease in pregnancy

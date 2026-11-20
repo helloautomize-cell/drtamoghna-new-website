@@ -137,7 +137,7 @@ export default function Footer() {
             by Dr. Tamoghna Das. The information here is for general education and is not a
             substitute for a consultation. Registration: {siteConfig.doctor.registration}.
             <span className="foot-credit">
-              Built &amp; Marketed by{" "}
+              Powered by{" "}
               <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
                 Automize Media Labs
               </a>

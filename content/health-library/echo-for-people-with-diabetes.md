@@ -63,7 +63,7 @@ A standard echo can look normal while the heart muscle is already struggling. St
 
 ### Who may benefit from an echo
 
-Dr. Das may suggest an echo if you have:
+I may suggest an echo if you have:
 - diabetes for several years, especially with high BP, kidney disease or high cholesterol
 - high BP for a long time, or BP that is hard to control
 - breathlessness, swelling of the feet, palpitations or reduced exercise ability
@@ -75,12 +75,12 @@ The decision is made after a consultation, based on your own risks.
 ### FAQs
 
 1. **I have diabetes but no heart symptoms. Do I need an echo?**
-   Not everyone does. An echo is most useful when diabetes has been present for several years, especially with high BP, kidney disease, high cholesterol or obesity, or if you have any symptoms. Dr. Das decides after examining you and reviewing your risks.
+   Not everyone does. An echo is most useful when diabetes has been present for several years, especially with high BP, kidney disease, high cholesterol or obesity, or if you have any symptoms. I decide after examining you and reviewing your risks.
 2. **What does a normal ejection fraction mean?**
    It means the main pumping chamber is pushing out a normal share of blood with each beat, usually 55% or more. It does not rule out all heart problems. The heart can be stiff or under strain with a normal ejection fraction, which is why relaxation and strain are also checked.
 3. **If my echo shows stage B changes, what happens next?**
    Treatment focuses on protecting the heart: firm BP control, sugar and cholesterol management, weight care, stopping tobacco and regular activity. Some medicines that protect the heart may be added. A repeat echo after some time shows whether the heart is stable or improving.
 4. **How often should the echo be repeated?**
-   It depends on the findings. A normal echo may not need repeating for some years unless symptoms appear. If changes are found, a repeat may be advised after 6 to 12 months. Dr. Das will tell you what suits your situation.
+   It depends on the findings. A normal echo may not need repeating for some years unless symptoms appear. If changes are found, a repeat may be advised after 6 to 12 months. I will tell you what suits your situation.
 
 Sources: Gupta R, Das T, et al. Indian Heart Journal, 2025 · European Society of Cardiology, heart failure guidelines · American Society of Echocardiography guidance

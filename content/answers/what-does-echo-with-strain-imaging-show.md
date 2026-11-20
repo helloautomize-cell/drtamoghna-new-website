@@ -69,11 +69,11 @@ Heart failure develops in stages:
 | C | Symptoms of heart failure, such as breathlessness or swelling |
 | D | Advanced heart failure needing specialist care |
 
-Stage B is the window where treatment can slow or prevent progress. A study in the Indian Heart Journal (2025) looked at 227 patients having routine echocardiography at a referral centre in North India. It found stage B heart failure in 52.4% of them, and reduced GLS in 47%, which shows how often early heart changes go unnoticed without symptoms. Dr. Tamoghna Das is a co-author of this study.
+Stage B is the window where treatment can slow or prevent progress. A study in the Indian Heart Journal (2025) looked at 227 patients having routine echocardiography at a referral centre in North India. It found stage B heart failure in 52.4% of them, and reduced GLS in 47%, which shows how often early heart changes go unnoticed without symptoms. I am a co-author of this study.
 
 ### How the test is done at Medcare
 
-Dr. Das performs and reports every echo himself. He trained in echocardiography with a one-year PG fellowship in clinical echocardiography at JROP Institute, Delhi, and reports follow ASE guidance.
+I perform and report every echo myself. He trained in echocardiography with a one-year PG fellowship in clinical echocardiography at JROP Institute, Delhi, and reports follow ASE guidance.
 
 1. No fasting is needed. Take your usual medicines.
 2. You lie on your left side on the couch, with the upper body uncovered under a gown or sheet. A female attendant is available on request.
@@ -83,7 +83,7 @@ Dr. Das performs and reports every echo himself. He trained in echocardiography 
 
 ### What echo can and cannot show
 
-An echo shows the muscle, valves and pumping, but it does not show the coronary arteries, so it cannot rule out blocked arteries on its own. A normal resting echo does not exclude angina. If blockage is suspected, Dr. Das explains why a stress test, CT coronary angiography or angiography may be needed and helps you choose a hospital.
+An echo shows the muscle, valves and pumping, but it does not show the coronary arteries, so it cannot rule out blocked arteries on its own. A normal resting echo does not exclude angina. If blockage is suspected, I explain why a stress test, CT coronary angiography or angiography may be needed and help you choose a hospital.
 
 ### After the test: what happens if strain is reduced?
 
@@ -95,14 +95,14 @@ Reduced strain is a warning, not a diagnosis of heart failure. The plan usually 
 - Medicine classes that protect the heart muscle, chosen by the doctor
 - A repeat echo, often after 6 to 12 months, on the same machine to compare strain
 
-If the echo shows a weak pump, significant valve disease or a cardiomyopathy, Dr. Das explains when a cardiologist is needed. Related pages: [heart check for diabetes and BP](/health-library/heart-tests-for-people-with-diabetes/), [heart failure](/heart-health/heart-failure/) and [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
+If the echo shows a weak pump, significant valve disease or a cardiomyopathy, I explain when a cardiologist is needed. Related pages: [heart check for diabetes and BP](/health-library/heart-tests-for-people-with-diabetes/), [heart failure](/heart-health/heart-failure/) and [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
 
 ### In short
 
 - An echo is a safe ultrasound of the heart with no radiation or needles.
 - Strain imaging (GLS) can show early muscle weakness while EF is still normal.
 - Stage B heart failure is common and can be found before symptoms appear.
-- At Medcare, Dr. Das performs and reports every echo, usually with the report the same day.
+- At Medcare, I perform and report every echo, usually with the report the same day.
 
 ### Next step
 
@@ -123,9 +123,9 @@ Finding a strained heart early gives time to protect it. To book an echo with st
 5. **How long does an echo with strain take?**
    At Medcare, the scan takes about 20 to 40 minutes, depending on what needs to be measured. Strain analysis is done from the recorded images. Allow extra time for registration and for the doctor to explain the result. No admission or recovery time is needed afterwards.
 6. **Can strain imaging detect blocked arteries?**
-   No. An echo shows the heart muscle, valves and pumping, not the coronary arteries. Strain can show muscle that is not working normally, which may raise suspicion, but blockages are confirmed with a stress test, CT coronary angiography or angiography. Dr. Das explains if these are needed.
+   No. An echo shows the heart muscle, valves and pumping, not the coronary arteries. Strain can show muscle that is not working normally, which may raise suspicion, but blockages are confirmed with a stress test, CT coronary angiography or angiography. I explain if these are needed.
 7. **Can I have an echo without seeing the doctor first?**
-   Ask the clinic when you book. Dr. Das performs every echo himself and explains the result at the same visit, so the scan and the discussion usually happen together. Bring your previous reports, ECGs and medicine list, so the result can be compared and placed in context.
+   Ask the clinic when you book. I perform every echo myself and explain the result at the same visit, so the scan and the discussion usually happen together. Bring your previous reports, ECGs and medicine list, so the result can be compared and placed in context.
 
 ### Related questions this page covers
 
