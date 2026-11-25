@@ -73,7 +73,11 @@ export default function VisitingDoctorCard({
             </ul>
           ) : null}
           {doctor.registration ? (
-            <p className="vdc-reg">Reg. No. {doctor.registration}</p>
+            <p className="vdc-reg">
+              {doctor.registration.startsWith("Medical Council")
+                ? doctor.registration
+                : `Reg. No. ${doctor.registration}`}
+            </p>
           ) : null}
         </div>
       ) : null}

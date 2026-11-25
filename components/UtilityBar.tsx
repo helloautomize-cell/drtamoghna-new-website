@@ -18,7 +18,7 @@ export default function UtilityBar() {
           <RouteLink href="/health-library/">Health Library</RouteLink> ·{" "}
           <RouteLink href="/answers/">Patient answers</RouteLink>
         </span>
-        <span>
+        <span className="ubar-hours">
           <Clock size={16} strokeWidth={2} aria-hidden />
           {siteConfig.hours.display}
         </span>

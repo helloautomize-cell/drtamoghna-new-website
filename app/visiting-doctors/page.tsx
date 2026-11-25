@@ -23,7 +23,7 @@ export const revalidate = 3600;
 const PAGE_URL = "/visiting-doctors/";
 const TITLE = "Visiting specialists | Medcare Bongaigaon";
 const DESCRIPTION =
-  "Pulmonology (lung and breathing problems), paediatric orthopaedics (children's bone and joint problems), orthopedics and gastroenterology. Book by phone.";
+  "Neurology, psychiatry and de-addiction, pulmonology (lung and breathing problems), paediatric orthopaedics (children's bone and joint problems), orthopedics and gastroenterology. Book by phone.";
 const H1 = "Visiting specialists at *Medcare*";
 
 export const metadata: Metadata = pageMeta({

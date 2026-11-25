@@ -18,7 +18,7 @@ export type VisitingDoctor = {
   title: string;           // "Consultant Orthopedics"
   hospital?: string;       // "Yashoda Hospitals, Hitec City, Hyderabad"
   qualifications?: string[]; // degree / training lines, shown in this order
-  registration?: string;   // "AMC 22748", shown as "Reg. No. ..."
+  registration?: string;   // "AMC 22748", shown as "Reg. No. ..." unless the value already starts with "Medical Council"
   specialInterest?: string;
   conditions: string[];
   photo: string;           // /images/visiting-doctors/....webp
@@ -32,6 +32,9 @@ export type VisitingDoctor = {
   visits: string[];        // "YYYY-MM-DD", any order; [] = next date on request
   /** schema.org MedicalSpecialty URL(s), used in the page's Physician JSON-LD. */
   medicalSpecialty: string | string[];
+  /** Specialty wording for the llms.txt note when it differs from `specialty`
+   *  on the card (e.g. "Psychiatry and de-addiction"). */
+  llmsSpecialty?: string;
   /** One-line note for llms.txt and directory listings (no visit dates). */
   llmsDetail?: string;
   /** Physician schema description, when the page should output one. */
@@ -155,6 +158,75 @@ export const visitingDoctors: VisitingDoctor[] = [
     llmsDetail: "MBBS, MS (Orthopaedics), FIPO",
     schemaDescription:
       "Consultant Paediatric Orthopaedic Surgeon. Consultations at Medcare, Bongaigaon by appointment.",
+  },
+  {
+    slug: "dr-annesh-bhattacharjee",
+    name: "Dr. Annesh Bhattacharjee",
+    specialty: "Neurology",
+    title: "Consultant Neurologist",
+    qualifications: ["MD, DM (Neurology), DrNB (Neurology)"],
+    conditions: [
+      "Brain Stroke (Cerebrovascular Stroke)",
+      "Epilepsy / Seizure Disorder",
+      "Parkinsonism & Other Movement Disorders",
+      "Encephalitis (Brain Inflammation)",
+      "Headache / Migraine",
+      "Back Pain / Sciatica",
+      "Pain in Legs",
+      "Weakness of Limbs",
+      "Memory Loss / Dementia",
+      "Sleep Disorders",
+      "Vertigo (Giddiness)",
+      "Treatment for All Other Neurological Disorders",
+    ],
+    photo: `${IMG}/dr-annesh-bhattacharjee.webp`,
+    photoFallback: `${IMG}/dr-annesh-bhattacharjee.jpg`,
+    poster: `${IMG}/dr-annesh-bhattacharjee-poster.webp`,
+    posterSmall: `${IMG}/dr-annesh-bhattacharjee-poster-640w.webp`,
+    posterFallback: `${IMG}/dr-annesh-bhattacharjee-poster.jpg`,
+    posterWidth: 1254,
+    posterHeight: 1254,
+    visits: [],
+    medicalSpecialty: "https://schema.org/Neurologic",
+    llmsDetail: "MD, DM (Neurology), DrNB (Neurology)",
+    schemaDescription:
+      "Consultant Neurologist. Consultations at Medcare, Bongaigaon by appointment.",
+  },
+  {
+    slug: "dr-ramling-dhabale",
+    name: "Dr. Ramling Dhabale",
+    specialty: "Psychiatry",
+    title: "Consultant Neuro-Psychiatrist & De-addiction Specialist",
+    qualifications: [
+      "MBBS, MD (Psychiatry)",
+      "MD Psychiatry from CIP Ranchi",
+    ],
+    registration: "Medical Council Registration No. 88771 (Karnataka)",
+    conditions: [
+      "Stress & Anxiety",
+      "Sleep Disorders",
+      "Depression & Mood Disorders",
+      "Psychiatric Conditions",
+      "Neurological & Behavioural Concerns",
+      "Addiction / Substance Use Disorders (De-addiction)",
+      "Memory & Cognitive Problems",
+      "Child & Adolescent Mental Health",
+      "Geriatric (Elderly) Mental Health",
+      "Overall Emotional & Mental Well-being",
+    ],
+    photo: `${IMG}/dr-ramling-dhabale.webp`,
+    photoFallback: `${IMG}/dr-ramling-dhabale.jpg`,
+    poster: `${IMG}/dr-ramling-dhabale-poster.webp`,
+    posterSmall: `${IMG}/dr-ramling-dhabale-poster-640w.webp`,
+    posterFallback: `${IMG}/dr-ramling-dhabale-poster.jpg`,
+    posterWidth: 1254,
+    posterHeight: 1254,
+    visits: [],
+    medicalSpecialty: "https://schema.org/Psychiatric",
+    llmsSpecialty: "Psychiatry and de-addiction",
+    llmsDetail: "MBBS, MD (Psychiatry), CIP Ranchi",
+    schemaDescription:
+      "Consultant Neuro-Psychiatrist & De-addiction Specialist. Consultations at Medcare, Bongaigaon by appointment.",
   },
 ];
 

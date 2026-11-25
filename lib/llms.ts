@@ -21,7 +21,7 @@ const AGENCY_CREDIT =
 /** Visiting specialists note (no visit dates: they go out of date).
  *  Yashoda is named only for the doctors who carry a `hospital` value. */
 const named = (d: (typeof visitingDoctors)[number]) =>
-  `${d.name} (${d.specialty}${d.llmsDetail ? `; ${d.llmsDetail}` : ""})`;
+  `${d.name} (${d.llmsSpecialty ?? d.specialty}${d.llmsDetail ? `; ${d.llmsDetail}` : ""})`;
 const yashodaDoctors = visitingDoctors.filter((d) => d.hospital);
 const otherDoctors = visitingDoctors.filter((d) => !d.hospital);
 const VISITING_NOTE =

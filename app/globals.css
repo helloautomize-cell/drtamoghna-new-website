@@ -359,13 +359,24 @@ html[data-text="large"] body {
 .ubar {
   display: flex;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
   flex-wrap: wrap;
-  padding: 8px 20px;
-  font-size: 13.5px;
+  padding: 8px 12px;
+  font-size: 13px;
   color: var(--ink-2);
   border-bottom: 1px solid var(--line);
   background: #fff;
+}
+.ubar > * {
+  white-space: nowrap;
+}
+/* With the fourth link the bar only just fits the 1240 container; below
+   1280px the hours drop (they are repeated in the footer and on the visit
+   pages) so the remaining items keep one row without wrapping. */
+@media (max-width: 1279px) {
+  .ubar .ubar-hours {
+    display: none;
+  }
 }
 .ubar a {
   color: var(--ink);
