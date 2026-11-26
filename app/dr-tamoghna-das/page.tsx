@@ -22,7 +22,7 @@ import {
 } from "@/lib/content";
 import RouteLink from "@/components/RouteLink";
 import { allAnswers } from "@/lib/answers";
-import { images } from "@/lib/images";
+import { images, imgSrcSet } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
 import { pageGraph } from "@/lib/page-schema";
 import { pageMeta } from "@/lib/metadata";
@@ -38,6 +38,10 @@ export const metadata: Metadata = pageMeta({
 function t(html: string, tokens: RenderToken[]) {
   return <RichHtml html={html} tokens={tokens} />;
 }
+
+/** Award item that gets the certificate photo (matched by its text). */
+const FELLOWSHIP_MATCH =
+  "Post Graduate Fellowship in Clinical Echocardiography";
 
 /** Markdown line -> {html,tokens} for bespoke lists. */
 function rich(text: string): { html: string; tokens: RenderToken[] } {
@@ -267,7 +271,7 @@ export default function Page() {
               <ol className="timeline">
                 {education.map((e, i) => (
                   <li key={i}>
-                    <span className="tl-period">{e.period}</span>
+                    <span className="tl-period">{e.period}</span>{" "}
                     <span>{t(e.text.html, e.text.tokens)}<ProfileDocument html={e.text.html} /></span>
                   </li>
                 ))}
@@ -290,7 +294,7 @@ export default function Page() {
             <ol className="timeline">
               {work.map((e, i) => (
                 <li key={i}>
-                  <span className="tl-period">{e.period}</span>
+                  <span className="tl-period">{e.period}</span>{" "}
                   <span>{t(e.text.html, e.text.tokens)}</span>
                 </li>
               ))}
@@ -321,7 +325,43 @@ export default function Page() {
                     <b>{g.label}</b>
                     <ul>
                       {g.items.map((it, j) => (
-                        <li key={j}>{t(it.html, it.tokens)}<ProfileDocument html={it.html} /></li>
+                        <li key={j}>
+                          {t(it.html, it.tokens)}<ProfileDocument html={it.html} />
+                          {it.html.includes(FELLOWSHIP_MATCH) ? (
+                            <figure className="sec-img award-fig">
+                              <picture>
+                                <source
+                                  srcSet={images.fellowshipCert.avif}
+                                  type="image/avif"
+                                  sizes="(max-width: 1000px) 100vw, 960px"
+                                  media="(min-width: 1001px)"
+                                />
+                                <source
+                                  srcSet={imgSrcSet(images.fellowshipCert, ".webp")}
+                                  type="image/webp"
+                                  sizes="(max-width: 1000px) 100vw, 960px"
+                                />
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img
+                                  src={images.fellowshipCert.src}
+                                  srcSet={imgSrcSet(images.fellowshipCert)}
+                                  sizes="(max-width: 1000px) 100vw, 960px"
+                                  alt={images.fellowshipCert.alt}
+                                  width={images.fellowshipCert.width}
+                                  height={images.fellowshipCert.height}
+                                  loading="lazy"
+                                  decoding="async"
+                                />
+                              </picture>
+                              <figcaption>
+                                Dr. Das (in the grey blazer) receiving his
+                                fellowship certificate at the 53rd Comprehensive
+                                Course on Echocardiography, JROP Institute,
+                                Delhi, November 2026.
+                              </figcaption>
+                            </figure>
+                          ) : null}
+                        </li>
                       ))}
                     </ul>
                   </div>

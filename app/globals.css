@@ -3849,6 +3849,15 @@ button.ccard {
   color: var(--ink-2);
   margin-top: 8px;
 }
+/* Fellowship photo inside the Awards item in Certifications and roles: same
+   radius and spacing as .sec-img, framed 3:2 like the supplied file. */
+.sec-img.award-fig {
+  margin: 10px 0 4px;
+}
+.sec-img.award-fig img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
 /* Lead figure inside a content page (e.g. the About team photo): sits
    between the hero intro and the first section. Storefront rounding. */
 .lead-img {

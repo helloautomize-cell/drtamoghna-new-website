@@ -50,6 +50,13 @@ export const images = {
     height: 853,
     alt: "Dr. Tamoghna Das speaking at the Association of Physicians of India Mid Term CME, Assam State Chapter",
   },
+  fellowshipCert: {
+    src: `${B}/doctors/medcare-fellowship-certificate.jpg`, widths: [800, 1200, 1600],
+    avif: `${B}/doctors/medcare-fellowship-certificate.avif`,
+    width: 1600,
+    height: 1067,
+    alt: "Dr. Tamoghna Das receiving his Post Graduate Fellowship in Clinical Echocardiography certificate at the 53rd Comprehensive Course on Echocardiography, JROP Institute, Delhi",
+  },
   plaques: {
     src: `${B}/doctors/dr-das-plaques.jpg`, widths: [640, 1536],
     width: 1536,

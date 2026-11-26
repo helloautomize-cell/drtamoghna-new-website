@@ -92,7 +92,8 @@ Talks and teaching:
 - Speaker, API Assam State Chapter Mid Term CME
 - Invited speaker at national medical education programmes
 
-Award:
+Awards and recognition:
+- November 2026: Presented with the Post Graduate Fellowship in Clinical Echocardiography certificate at the 53rd Comprehensive Course on Echocardiography, JROP Institute, Delhi.
 - COVID-19 award for exemplary service, Divisional Railway Manager, Rangiya Division, Indian Railways, 15 August 2021
 
 Publications:

@@ -141,7 +141,10 @@ export const physicianNode = {
     },
   ],
   memberOf: memberships.map((name) => ({ "@type": "Organization", name })),
-  award: "COVID-19 award for exemplary service, Rangiya Division (N.F. Railway), 2021",
+  award: [
+    "Post Graduate Fellowship in Clinical Echocardiography certificate, JROP Institute, Delhi, presented November 2026",
+    "COVID-19 award for exemplary service, Rangiya Division (N.F. Railway), 2021",
+  ],
   knowsLanguage: siteConfig.doctor.languageCodes,
   sameAs: [
     siteConfig.doctor.social.linkedin,
