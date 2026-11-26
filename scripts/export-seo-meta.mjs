@@ -98,5 +98,6 @@ const csv = ["url,title,description"]
     ),
   )
   .join("\n");
+mkdirSync("docs", { recursive: true });
 writeFileSync("docs/seo-meta.csv", csv + "\n");
 console.log(`seo-meta: ${rows.length} pages OK, wrote docs/seo-meta.csv`);

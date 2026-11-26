@@ -27,3 +27,6 @@ _screenshots/
 _review/
 AGENTS.md
 docs/seo-meta.csv
+
+# drop-in asset archives (extracted, never committed)
+*.zip

@@ -1,6 +1,6 @@
 /**
  * Google Sheets client over a private Apps Script web app
- * (docs/sheets-apps-script.gs). Only the "availability" action is used:
+ * (script source kept outside the repo). Only the "availability" action is used:
  * it returns slots with places left for the booking form's day strip.
  * Appointment requests leave the site through WhatsApp, so the "book"
  * action is no longer called. The shared secret travels in the POST
