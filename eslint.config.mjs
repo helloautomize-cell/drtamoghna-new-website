@@ -14,8 +14,6 @@ const eslintConfig = defineConfig([
     "resources/**",
     "_kit-archive/**",
     "docs/**",
-    "playwright-report/**",
-    "test-results/**",
   ]),
 ]);
 
