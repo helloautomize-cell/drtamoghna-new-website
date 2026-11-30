@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
+import Badge from "@/components/Badge";
 import PatientAnswers from "@/components/PatientAnswers";
 import ConfirmChip from "@/components/ConfirmChip";
 import ServiceBadgeCard from "@/components/ServiceBadgeCard";
@@ -17,6 +18,7 @@ import { pageGraph } from "@/lib/page-schema";
 import { pageMeta } from "@/lib/metadata";
 import { formatDate } from "@/lib/format";
 import { siteConfig } from "@/lib/site-config";
+import type { BadgeSlug } from "@/lib/service-badges";
 
 export const POST_URLS = allContentUrls().filter(
   (u) => u.startsWith("/health-library/") && u !== "/health-library/",
@@ -141,6 +143,7 @@ export default function PostPage({
   const dateOk = fm.datePublished && !/CONFIRM/.test(fm.datePublished);
   const hero = typeof fx.image === "string" ? blogImages[fx.image] : undefined;
   const heroAlt = (fx.imageAlt as string) || hero?.alt || "";
+  const heroBadge = !hero && typeof fx.heroBadge === "string" ? (fx.heroBadge as BadgeSlug) : undefined;
 
   const graph = pageGraph({
     page,
@@ -200,6 +203,15 @@ export default function PostPage({
               height={hero.height}
               priority
             />
+          </figure>
+        ) : null}
+
+        {heroBadge ? (
+          <figure
+            className="post-hero-badge"
+            style={{ display: "flex", justifyContent: "center", margin: "8px 0 24px" }}
+          >
+            <Badge slug={heroBadge} size="lg" eager />
           </figure>
         ) : null}
 

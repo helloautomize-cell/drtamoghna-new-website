@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowRight, CheckCircle2, User } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
+import Badge from "@/components/Badge";
 import RouteLink from "@/components/RouteLink";
 import Faqs from "@/components/content/Faqs";
 import RichHtml from "@/components/content/RichHtml";
@@ -18,6 +19,7 @@ import { answerGraph } from "@/lib/page-schema";
 import { pageMeta, SITE_BASE } from "@/lib/metadata";
 import { formatDate } from "@/lib/format";
 import { siteConfig } from "@/lib/site-config";
+import type { BadgeSlug } from "@/lib/service-badges";
 
 export function answerMetadata(url: string): Metadata {
   const page = getPage(url);
@@ -42,6 +44,8 @@ const inline = (md: string) => mdToHtml(md);
 export default function AnswerPage({ url }: { url: string }) {
   const page = getPage(url);
   const fm = page.frontmatter;
+  const fx = fm as Record<string, unknown>;
+  const heroBadge = typeof fx.heroBadge === "string" ? (fx.heroBadge as BadgeSlug) : undefined;
   const a = getAnswer(url);
   const h1 = pageH1(page);
   const pre = answerPreamble(url);
@@ -98,6 +102,15 @@ export default function AnswerPage({ url }: { url: string }) {
             ) : null}
           </p>
         </header>
+
+        {heroBadge ? (
+          <figure
+            className="post-hero-badge"
+            style={{ display: "flex", justifyContent: "center", margin: "8px 0 24px" }}
+          >
+            <Badge slug={heroBadge} size="lg" eager />
+          </figure>
+        ) : null}
 
         {pre.whoFor ? (
           <div className="answer-who">
