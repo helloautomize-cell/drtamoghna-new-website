@@ -1,7 +1,7 @@
 # Adult Vaccination in Bongaigaon
 
 ```yaml
-title: "Which Vaccines Do Adults Need, and Where to Get Them in Bongaigaon?"
+title: "Which Vaccines Do Adults Need? Bongaigaon Guide"
 description: "Flu, pneumonia, hepatitis B, shingles and Tdap vaccines for adults, who needs them most, and physician-planned adult vaccination at Medcare, Bongaigaon."
 url: "/answers/which-vaccines-do-adults-need/"
 h1: "Adult Vaccination in Bongaigaon"
