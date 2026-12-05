@@ -22,7 +22,7 @@ import {
 } from "@/lib/content";
 import RouteLink from "@/components/RouteLink";
 import { allAnswers } from "@/lib/answers";
-import { images, imgSrcSet } from "@/lib/images";
+import { images, imgFormatSrcSet, type SiteImage } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
 import { pageGraph } from "@/lib/page-schema";
 import { pageMeta } from "@/lib/metadata";
@@ -39,7 +39,7 @@ function t(html: string, tokens: RenderToken[]) {
   return <RichHtml html={html} tokens={tokens} />;
 }
 
-/** Award item that gets the certificate photo (matched by its text). */
+/** Award item that gets the Milestones link (matched by its text). */
 const FELLOWSHIP_MATCH =
   "Post Graduate Fellowship in Clinical Echocardiography";
 
@@ -94,6 +94,51 @@ function subLists(raw: string) {
     }
   }
   return groups;
+}
+
+function MilestoneFigure({
+  image,
+  sizes,
+  figureClass,
+  caption,
+}: {
+  image: SiteImage;
+  sizes: string;
+  figureClass: string;
+  caption: string;
+}) {
+  return (
+    <figure className={`milestone-fig ${figureClass}`}>
+      <a href={image.src} target="_blank" rel="noopener">
+        <picture>
+          {image.avif ? (
+            <source
+              srcSet={image.avif}
+              type="image/avif"
+              sizes={sizes}
+              media="(min-width: 1001px)"
+            />
+          ) : null}
+          <source
+            srcSet={imgFormatSrcSet(image, "webp")}
+            type="image/webp"
+            sizes={sizes}
+          />
+          <img
+            src={image.src}
+            srcSet={imgFormatSrcSet(image, "jpg")}
+            sizes={sizes}
+            alt={image.alt}
+            width={image.width}
+            height={image.height}
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+      </a>
+      <figcaption>{caption}</figcaption>
+    </figure>
+  );
 }
 
 function ProfileDocument({ html }: { html: string }) {
@@ -265,6 +310,68 @@ export default function Page() {
             </div>
           </section>
 
+          <section id="milestones" className="psec milestones" aria-labelledby="milestones-title">
+            <h2 id="milestones-title">Milestones</h2>
+            <p className="milestones-intro">
+              Two proud moments from November 2026 at the JROP Institute &amp; Research Centre, Delhi, a well-known echocardiography training centre with delegates from across India and abroad.
+            </p>
+            <div className="milestone-cards">
+              <article className="milestone-card">
+                <div className="milestone-copy">
+                  <span className="chip milestone-label">Faculty · November 2026</span>
+                  <h3>Invited as Faculty at the 53rd Comprehensive Course on Echocardiography</h3>
+                  <p>
+                    For the first time, Dr. Das was invited as Faculty to teach echocardiography at the hands-on sessions of the 53rd Comprehensive Course on Echocardiography, held from 19 to 22 November 2026 at the Echo &amp; Color Doppler Centre, JROP Institute &amp; Research Centre, Delhi. The course trains doctors in echocardiography, with delegates coming from across India and abroad. The same echocardiography skills he teaches there are used every day for patients at Medcare, Bongaigaon.
+                  </p>
+                </div>
+                <div className="milestone-photos faculty-photos">
+                  <MilestoneFigure
+                    image={images.facultyBadge}
+                    sizes="(max-width: 600px) 50vw, (max-width: 1000px) 45vw, 300px"
+                    figureClass="ratio-3x4 faculty-badge"
+                    caption="Dr. Das's faculty badge for the course, 19 to 22 November 2026."
+                  />
+                  <MilestoneFigure
+                    image={images.facultyTalk}
+                    sizes="(max-width: 600px) 50vw, (max-width: 1000px) 45vw, 360px"
+                    figureClass="ratio-3x2 faculty-talk"
+                    caption="Speaking at the course, JROP Institute, Delhi."
+                  />
+                  <MilestoneFigure
+                    image={images.facultyFelicitation}
+                    sizes="(max-width: 1000px) 100vw, 560px"
+                    figureClass="ratio-16x9 faculty-felicitation"
+                    caption="Dr. Das (centre, holding the certificate) with the course faculty, November 2026."
+                  />
+                </div>
+              </article>
+
+              <article className="milestone-card">
+                <div className="milestone-copy">
+                  <span className="chip milestone-label">Fellowship · Presented November 2026</span>
+                  <h3>Post Graduate Fellowship in Clinical Echocardiography: certificate and citation</h3>
+                  <p>
+                    At the same course, Dr. Das was presented with the citation and certificate of his Post Graduate Fellowship in Clinical Echocardiography (JROP Institute, Delhi, with Parul University, 2023 to 2024) in a ceremony at the institute. He completed the fellowship and passed it after a rigorous examination process in 2024.
+                  </p>
+                </div>
+                <div className="milestone-photos fellowship-photos">
+                  <MilestoneFigure
+                    image={images.fellowshipPortrait}
+                    sizes="(max-width: 600px) 50vw, (max-width: 1000px) 45vw, 300px"
+                    figureClass="ratio-4x5 fellowship-portrait"
+                    caption="With his fellowship certificate and citation, JROP Institute, Delhi."
+                  />
+                  <MilestoneFigure
+                    image={images.fellowshipCert}
+                    sizes="(max-width: 1000px) 100vw, 960px"
+                    figureClass="ratio-cert fellowship-certificate"
+                    caption="Dr. Das (in the grey blazer) receiving his fellowship certificate at the 53rd Comprehensive Course on Echocardiography, JROP Institute, Delhi, November 2026."
+                  />
+                </div>
+              </article>
+            </div>
+          </section>
+
           <section className="psec" aria-labelledby="edu">
             <h2 id="edu">Education and training</h2>
             <div className="edu-grid">
@@ -328,38 +435,10 @@ export default function Page() {
                         <li key={j}>
                           {t(it.html, it.tokens)}<ProfileDocument html={it.html} />
                           {it.html.includes(FELLOWSHIP_MATCH) ? (
-                            <figure className="sec-img award-fig">
-                              <picture>
-                                <source
-                                  srcSet={images.fellowshipCert.avif}
-                                  type="image/avif"
-                                  sizes="(max-width: 1000px) 100vw, 960px"
-                                  media="(min-width: 1001px)"
-                                />
-                                <source
-                                  srcSet={imgSrcSet(images.fellowshipCert, ".webp")}
-                                  type="image/webp"
-                                  sizes="(max-width: 1000px) 100vw, 960px"
-                                />
-                                {/* eslint-disable-next-line @next/next/no-img-element */}
-                                <img
-                                  src={images.fellowshipCert.src}
-                                  srcSet={imgSrcSet(images.fellowshipCert)}
-                                  sizes="(max-width: 1000px) 100vw, 960px"
-                                  alt={images.fellowshipCert.alt}
-                                  width={images.fellowshipCert.width}
-                                  height={images.fellowshipCert.height}
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                              <figcaption>
-                                Dr. Das (in the grey blazer) receiving his
-                                fellowship certificate at the 53rd Comprehensive
-                                Course on Echocardiography, JROP Institute,
-                                Delhi, November 2026.
-                              </figcaption>
-                            </figure>
+                            <>
+                              {" "}
+                              <a href="#milestones">See Milestones</a>
+                            </>
                           ) : null}
                         </li>
                       ))}

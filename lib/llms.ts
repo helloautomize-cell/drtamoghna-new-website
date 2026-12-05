@@ -3,12 +3,13 @@
  * the site renders, so AI crawlers see exactly what visitors see.
  * No [CONFIRM] text and no build notes reach either file.
  */
+import { parse as parseYaml } from "yaml";
 import {
   allContentUrls,
   contentFile,
   dropBuildLines,
   getPage,
-  pageH1,
+  parseKv,
   readContentFile,
 } from "./content";
 import { IDENTITY, siteConfig } from "./site-config";
@@ -100,20 +101,44 @@ function groupOf(url: string): string {
   return GROUP_ORDER.find((g) => g.match(url))?.label ?? "Patient information";
 }
 
-function pageList(): { url: string; title: string; description: string }[] {
-  return allContentUrls()
-    .filter((u) => u !== "/thank-you/")
-    .map((url) => {
-      const page = getPage(url);
-      return {
-        url,
-        title: pageH1(page).replace(/\*/g, ""),
-        description: page.frontmatter.description || "",
-      };
-    });
+type PageEntry = {
+  url: string;
+  title: string;
+  description: string;
+  fmTitle?: string;
+  mainPage?: string;
+};
+
+function pageSummary(url: string): PageEntry {
+  const file = contentFile(url);
+  if (!file) return { url, title: "", description: "" };
+  const raw = readContentFile(file);
+  const yamlMatch = raw.match(/```yaml\n([\s\S]*?)```/);
+  if (!yamlMatch) return { url, title: "", description: "" };
+  const fm = parseYaml(yamlMatch[1]) as {
+    title?: string;
+    h1?: string;
+    description?: string;
+    mainPage?: string;
+  };
+  const body = raw.slice(yamlMatch.index! + yamlMatch[0].length).trim();
+  const firstHeading = body.match(/^###\s+(.+)$/m);
+  const preamble = body.slice(0, firstHeading?.index ?? body.length).trim();
+  const kv = parseKv(preamble);
+  return {
+    url,
+    title: String(fm.h1 || kv["H1"] || fm.title || "").replace(/\*/g, ""),
+    description: fm.description || "",
+    fmTitle: fm.title,
+    mainPage: fm.mainPage,
+  };
 }
 
-type PageEntry = { url: string; title: string; description: string };
+function pageList(): PageEntry[] {
+  return allContentUrls()
+    .filter((u) => u !== "/thank-you/")
+    .map(pageSummary);
+}
 
 export function llmsTxt(): string {
   const groups = new Map<string, PageEntry[]>();
@@ -157,9 +182,8 @@ export function llmsTxt(): string {
     for (const p of list) {
       const desc = p.description ? `, ${p.description}` : "";
       if (p.url.startsWith("/answers/") && p.url !== "/answers/") {
-        const fm = getPage(p.url).frontmatter as Record<string, unknown>;
-        const q = String(fm.title || p.title);
-        const main = typeof fm.mainPage === "string" ? fm.mainPage : "";
+        const q = String(p.fmTitle || p.title);
+        const main = p.mainPage || "";
         out.push(
           `- Q: ${q} A: ${SITE_BASE}${p.url}${main ? ` (main page: ${SITE_BASE}${main})` : ""}`,
         );
@@ -170,7 +194,7 @@ export function llmsTxt(): string {
         const entries = getPage(p.url).sections
           .filter((s) => /education and training|certifications and roles/i.test(s.heading))
           .flatMap((s) => s.raw.split("\n"))
-          .filter((line) => /^- /.test(line) && /Burkholderia|Artificial Pancreas|CCAIM|Training on AI in Medicine/.test(line));
+          .filter((line) => /^- /.test(line) && /Burkholderia|Artificial Pancreas|53rd Comprehensive Course|CCAIM|Training on AI in Medicine/.test(line));
         for (const entry of entries) out.push(`  ${mdToPlain(entry)}`);
       }
     }

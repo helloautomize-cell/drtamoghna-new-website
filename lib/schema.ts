@@ -187,6 +187,12 @@ export const physicianNode = {
     },
     {
       "@type": "PresentationDigitalDocument",
+      name: "Faculty, 53rd Comprehensive Course on Echocardiography (Hands-on Session)",
+      description: "Faculty, 53rd Comprehensive Course on Echocardiography (Hands-on Session), JROP Institute & Research Centre, Delhi, 19 to 22 November 2026.",
+      author: { "@id": `${base}/#dr-tamoghna-das` },
+    },
+    {
+      "@type": "PresentationDigitalDocument",
       name: "Optimizing the Design of an Artificial Pancreas to Improve Diabetes Management",
       description: "Speaker, World Congress of Diabetes Technology & Therapeutics (DTech 2025), Jaipur, 9 to 11 May 2025. Talk: Optimizing the Design of an Artificial Pancreas to Improve Diabetes Management.",
       author: { "@id": `${base}/#dr-tamoghna-das` },

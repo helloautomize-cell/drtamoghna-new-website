@@ -57,6 +57,34 @@ export const images = {
     height: 1067,
     alt: "Dr. Tamoghna Das receiving his Post Graduate Fellowship in Clinical Echocardiography certificate at the 53rd Comprehensive Course on Echocardiography, JROP Institute, Delhi",
   },
+  facultyBadge: {
+    src: `${B}/doctors/dr-das-faculty-badge.jpg`, widths: [480, 900],
+    avif: `${B}/doctors/dr-das-faculty-badge.avif`,
+    width: 900,
+    height: 1200,
+    alt: "Faculty badge reading Dr. Tamoghna Das, Faculty, 53rd Comprehensive Course on Echocardiography (Hands-on Session), 19 to 22 November 2026, JROP Institute & Research Centre, Delhi",
+  },
+  facultyTalk: {
+    src: `${B}/doctors/dr-das-faculty-talk.jpg`, widths: [640, 948],
+    avif: `${B}/doctors/dr-das-faculty-talk.avif`,
+    width: 948,
+    height: 632,
+    alt: "Dr. Tamoghna Das speaking at the 53rd Comprehensive Course on Echocardiography, JROP Institute, Delhi",
+  },
+  facultyFelicitation: {
+    src: `${B}/doctors/dr-das-faculty-felicitation.jpg`, widths: [640, 960, 1280],
+    avif: `${B}/doctors/dr-das-faculty-felicitation.avif`,
+    width: 1280,
+    height: 720,
+    alt: "Dr. Tamoghna Das holding a certificate on stage with the course faculty at the 53rd Comprehensive Course on Echocardiography, JROP Institute, Delhi",
+  },
+  fellowshipPortrait: {
+    src: `${B}/doctors/dr-das-fellowship-portrait.jpg`, widths: [480, 853],
+    avif: `${B}/doctors/dr-das-fellowship-portrait.avif`,
+    width: 853,
+    height: 1066,
+    alt: "Dr. Tamoghna Das holding his Post Graduate Fellowship in Clinical Echocardiography certificate and citation at JROP Institute, Delhi",
+  },
   plaques: {
     src: `${B}/doctors/dr-das-plaques.jpg`, widths: [640, 1536],
     width: 1536,
@@ -155,5 +183,16 @@ export function imgSrcSet(im: SiteImage, format?: string): string | undefined {
     .slice(0, -1)
     .map((w) => `${base}-${w}w${ext} ${w}w`);
   parts.push(`${im.src} ${im.widths[im.widths.length - 1]}w`);
+  return parts.join(", ");
+}
+
+export function imgFormatSrcSet(im: SiteImage, format: string): string | undefined {
+  if (!im.widths || im.widths.length < 2) return undefined;
+  const ext = format.startsWith(".") ? format : `.${format}`;
+  const base = im.src.slice(0, im.src.lastIndexOf("."));
+  const parts = im.widths
+    .slice(0, -1)
+    .map((w) => `${base}-${w}w${ext} ${w}w`);
+  parts.push(`${base}${ext} ${im.widths[im.widths.length - 1]}w`);
   return parts.join(", ");
 }

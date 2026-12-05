@@ -87,6 +87,7 @@ Memberships:
 - Doctors AI
 
 Talks and teaching:
+- Faculty, 53rd Comprehensive Course on Echocardiography (Hands-on Session), JROP Institute & Research Centre, Delhi, 19 to 22 November 2026.
 - Speaker at national and regional meetings of the Association of Physicians of India and RSSDI
 - Speaker, World Congress of Diabetes Technology & Therapeutics (DTech 2025), Jaipur, 9 to 11 May 2025. Talk: Optimizing the Design of an Artificial Pancreas to Improve Diabetes Management.
 - Speaker, API Assam State Chapter Mid Term CME

@@ -245,7 +245,7 @@ function renderMd(raw: string, tokens: RenderToken[]): string {
 /* ------------------------------- body parsing ----------------------------- */
 
 /** Parse "Key: value" preamble lines (values may continue on the next line). */
-function parseKv(text: string): Record<string, string> {
+export function parseKv(text: string): Record<string, string> {
   const kv: Record<string, string> = {};
   const lines = text.split("\n");
   let key: string | null = null;
@@ -411,7 +411,10 @@ export function readContentFile(file: string): string {
   return readFileSync(file, "utf8").replace(/\r\n/g, "\n");
 }
 
+let productionUrlIndex: Map<string, string> | undefined;
+
 const urlIndex = cache((): Map<string, string> => {
+  if (productionUrlIndex) return productionUrlIndex;
   const map = new Map<string, string>();
   const seen = new Map<string, string>();
   for (const file of walk(CONTENT_DIR)) {
@@ -426,6 +429,7 @@ const urlIndex = cache((): Map<string, string> => {
     seen.set(url, file);
     map.set(url, file);
   }
+  if (process.env.NODE_ENV === "production") productionUrlIndex = map;
   return map;
 });
 

@@ -3849,14 +3849,128 @@ button.ccard {
   color: var(--ink-2);
   margin-top: 8px;
 }
-/* Fellowship photo inside the Awards item in Certifications and roles: same
-   radius and spacing as .sec-img, framed 3:2 like the supplied file. */
-.sec-img.award-fig {
-  margin: 10px 0 4px;
+.milestones {
+  background: var(--primary-50);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 24px;
 }
-.sec-img.award-fig img {
-  aspect-ratio: 3 / 2;
+.milestones h2 {
+  margin-bottom: 10px;
+}
+.milestones-intro {
+  max-width: 72ch;
+  color: var(--ink-2);
+}
+.milestone-cards {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+.milestone-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  padding: 22px;
+  display: grid;
+  gap: 22px;
+}
+.milestone-copy {
+  min-width: 0;
+}
+.milestone-label {
+  margin-bottom: 12px;
+}
+.milestone-copy h3 {
+  margin: 0 0 10px;
+}
+.milestone-copy p {
+  margin: 0;
+  color: var(--ink-2);
+}
+.milestone-photos {
+  display: grid;
+  gap: 14px;
+  align-items: start;
+  min-width: 0;
+}
+.milestone-fig {
+  margin: 0;
+  min-width: 0;
+}
+.milestone-fig a {
+  display: block;
+  border-radius: 18px;
+}
+.milestone-fig img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 18px;
   object-fit: cover;
+}
+.milestone-fig figcaption {
+  font-size: 13.5px;
+  color: var(--ink-2);
+  margin-top: 8px;
+}
+.ratio-3x4 img {
+  aspect-ratio: 3 / 4;
+}
+.ratio-3x2 img {
+  aspect-ratio: 3 / 2;
+}
+.ratio-16x9 img {
+  aspect-ratio: 16 / 9;
+}
+.ratio-4x5 img {
+  aspect-ratio: 4 / 5;
+}
+.ratio-cert img {
+  aspect-ratio: 1600 / 1067;
+}
+@media (min-width: 1000px) {
+  .milestone-card {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 28px;
+    align-items: start;
+  }
+  .faculty-photos,
+  .fellowship-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .faculty-badge {
+    grid-row: span 2;
+  }
+}
+@media (max-width: 999px) {
+  .faculty-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .faculty-felicitation {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 600px) and (max-width: 999px) {
+  .fellowship-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599px) {
+  .milestones {
+    border-radius: 18px;
+    padding: 18px;
+  }
+  .milestone-card {
+    padding: 18px;
+  }
+  .faculty-photos {
+    grid-template-columns: 1fr;
+  }
+  .faculty-felicitation {
+    grid-column: auto;
+  }
 }
 /* Lead figure inside a content page (e.g. the About team photo): sits
    between the hero intro and the first section. Storefront rounding. */
