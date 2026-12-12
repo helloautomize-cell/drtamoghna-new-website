@@ -2,7 +2,7 @@
 
 ```yaml
 title: "Palpitations: Do You Need an ECG or a Holter Test?"
-description: "ECG or Holter for palpitations? Causes of a racing heart, which test suits which symptom, how the patch Holter works and when to see a cardiologist."
+description: "ECG or Holter for palpitations? Causes of a racing heart, which test suits which symptom, how the patch Holter works and when a procedure is needed."
 url: "/answers/palpitations-ecg-or-holter/"
 h1: "Palpitations in Bongaigaon: ECG or Holter Monitor Test?"
 category: "Patient answers"
@@ -99,9 +99,9 @@ If you can, check your pulse at the wrist during an episode and count it for 30 
 
 Cut down on strong tea, coffee and energy drinks, stop tobacco, limit alcohol, drink enough water in hot weather, and sleep regularly. Slow breathing can settle palpitations caused by anxiety. Do not stop prescribed medicines on your own. Return sooner if episodes become longer, more frequent, or come with dizziness.
 
-### When a cardiologist is needed
+### When a hospital procedure is needed
 
-A cardiologist is needed for ablation of a rhythm problem, pacemaker or defibrillator implantation, or complex rhythm disorders. At Medcare, I explain why and help you choose a hospital.
+Most palpitations are diagnosed and treated at Medcare with ECG, Holter and medicines. Ablation of a rhythm problem and pacemaker or defibrillator implantation are done in a hospital. If you need one, I explain why, help you choose a hospital, and continue your follow-up at Medcare.
 
 ### In short
 

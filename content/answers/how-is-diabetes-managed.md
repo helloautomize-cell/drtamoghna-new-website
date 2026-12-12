@@ -139,7 +139,7 @@ Diabetes cannot be wished away, but it can be controlled well enough to protect 
 5. **Will I need insulin for type 2 diabetes?**
    Not everyone does. Insulin is advised when tablets and other medicines no longer keep HbA1c near target, when sugar is very high at diagnosis, in pregnancy, or during serious illness. Starting insulin is not a failure and it can often be simplified later. Your doctor will explain the reasons and the dose.
 6. **Do you see type 1 diabetes and young people?**
-   Yes. Medcare treats adults and older teenagers, including young people with type 1 diabetes. Anyone under 18 must come with a parent or guardian. Insulin technique, treating low sugar and CGM are part of the care. Children with type 1 diabetes usually also need a paediatrician.
+   Yes. Medcare treats adults and older teenagers, including young people with type 1 diabetes. Anyone under 18 must come with a parent or guardian. Insulin technique, treating low sugar and CGM are part of the care. For younger children, I work alongside the child's paediatrician.
 7. **Can food advice be given in Assamese or Bengali?**
    Yes. I speak English, Assamese, Bengali, Bodo and Hindi, so food advice can be discussed in the language you are most comfortable with. The advice is built around the food you already eat at home, including rice, fish, pitha and festival meals, and is reviewed at follow-up visits.
 

@@ -65,7 +65,7 @@ Doctors describe a stage called stage B heart failure: the heart has changed in 
 
 ### What happens if a problem is found
 
-Treatment depends on what is found, and the doctor decides on the medicines. Common steps include tighter BP and sugar control, cholesterol-lowering medicines, and diabetes medicines from classes shown to protect the heart and kidneys, such as SGLT2 inhibitors and GLP-1 receptor agonists. ACE inhibitors or ARBs protect the heart and kidneys in many people. If the arteries may be blocked, or the heart is weak, I explain when a cardiologist is needed and help you choose a hospital. For symptoms of a weak heart, see [heart failure](/heart-health/heart-failure/).
+Treatment depends on what is found, and the doctor decides on the medicines. Common steps include tighter BP and sugar control, cholesterol-lowering medicines, and diabetes medicines from classes shown to protect the heart and kidneys, such as SGLT2 inhibitors and GLP-1 receptor agonists. ACE inhibitors or ARBs protect the heart and kidneys in many people. If the heart is weak, I treat it and follow it up with echo. If the arteries may be blocked, I treat you and decide if angiography is needed, and help you choose a hospital for it. For symptoms of a weak heart, see [heart failure](/heart-health/heart-failure/).
 
 ### How to bring an elderly parent for a heart check
 

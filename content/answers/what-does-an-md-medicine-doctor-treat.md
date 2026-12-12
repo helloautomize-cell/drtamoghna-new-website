@@ -15,7 +15,7 @@ datePublished: "2026-11-19"
 dateModified: "2026-11-19"
 readingTime: 7
 mainPage: "/internal-medicine/"
-directAnswer: "An MD Medicine physician (internist) diagnoses and manages adult medical problems without surgery, especially long-term conditions such as diabetes, high BP, heart, thyroid and breathing problems, and refers when a procedure is needed. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), sees patients at Medcare, Chapaguri Road, with ECG, echocardiography, Holter, 24-hour BP and diabetes tests at the clinic."
+directAnswer: "An MD Medicine physician (internist) diagnoses and manages adult medical problems without surgery, especially long-term conditions such as diabetes, high BP, heart, thyroid and breathing problems, and decides if and when a procedure or a specialist is needed. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), sees patients at Medcare, Chapaguri Road, with ECG, echocardiography, Holter, 24-hour BP and diabetes tests at the clinic."
 relatedLinks: [{"name": "Dr. Tamoghna Das, MD (Medicine)", "href": "/dr-tamoghna-das/"}, {"name": "One doctor for diabetes, BP, heart and thyroid", "href": "/answers/one-doctor-for-diabetes-bp-heart-thyroid/"}, {"name": "MD Medicine doctor or different specialists", "href": "/answers/md-medicine-doctor-or-specialist-first/"}, {"name": "Diabetes care in Bongaigaon", "href": "/diabetes-care/"}, {"name": "Heart tests under one roof", "href": "/answers/heart-tests-at-one-clinic/"}, {"name": "Preventive health check-up", "href": "/health-check-ups/"}]
 about: {"type": "MedicalSpecialty", "name": "Internal medicine"}
 ```
@@ -23,7 +23,7 @@ about: {"type": "MedicalSpecialty", "name": "Internal medicine"}
 **Who this page is for:** What an MD Medicine doctor (internist) does, when to see one, six checks for choosing a physician in Bongaigaon, and what happens at a first consultation at Medcare.
 
 **Quick answer**
-An MD Medicine physician (internist) diagnoses and manages adult medical problems without surgery, especially long-term conditions such as diabetes, high BP, heart, thyroid and breathing problems, and refers when a procedure is needed. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), sees patients at Medcare, Chapaguri Road, with ECG, echocardiography, Holter, 24-hour BP and diabetes tests at the clinic.
+An MD Medicine physician (internist) diagnoses and manages adult medical problems without surgery, especially long-term conditions such as diabetes, high BP, heart, thyroid and breathing problems, and decides if and when a procedure or a specialist is needed. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), sees patients at Medcare, Chapaguri Road, with ECG, echocardiography, Holter, 24-hour BP and diabetes tests at the clinic.
 
 An MD Medicine physician, also called an internist, is a doctor trained to diagnose and manage adult medical illness without surgery. In Bongaigaon, people often call this doctor a "medicine specialist" or simply "MD doctor".
 
@@ -43,7 +43,7 @@ Both are qualified doctors. The difference is the extra years of specialist trai
 
 #### What an internist does not do, and when they refer
 
-An internist does not operate or do invasive procedures such as angiography, stenting or endoscopy. A good physician knows when a specialist is needed and refers early: to a cardiologist for a blocked heart artery, a surgeon for a deep wound or a lump, or a pulmonologist for complex lung disease.
+An internist does not operate or do invasive procedures such as angiography, stenting or endoscopy. Everything else starts with the physician, including heart problems, known blocked arteries, people with stents and lumps. The physician examines you, does the tests, treats you and decides if and when a procedure or an operation is needed, then sends you with your reports and a clear question.
 
 ### When should you see an MD Medicine physician?
 
@@ -67,7 +67,7 @@ People often look for a ranking of doctors, but no doctor can honestly be ranked
 3. **Tests and who reads them.** Are routine tests available nearby, and does the doctor who treats you read them?
 4. **A written plan.** Do you leave with medicines, doses, tests and a follow-up date written down?
 5. **Follow-up you can keep up with.** Is the clinic close enough, open at times that suit you, and reachable between visits?
-6. **Knows when to refer.** Will the doctor tell you plainly when you need a specialist?
+6. **Decides on referral for you.** Will the doctor tell you plainly if a procedure or an operation is needed, and help you choose where to go?
 
 ### Dr. Tamoghna Das, MD (Medicine), at Medcare: the facts
 
@@ -110,7 +110,7 @@ Patients come to Medcare from Chirang, Kokrajhar, Dhubri, Goalpara, Barpeta and 
 
 ### In short
 
-- An MD Medicine physician manages adult medical illness without surgery and refers when a procedure is needed.
+- An MD Medicine physician manages adult medical illness without surgery and decides if and when a procedure is needed.
 - Choose a physician by qualification, registration, time to examine, tests, a written plan, follow-up and willingness to refer.
 - You can verify any doctor's registration on the NMC Indian Medical Register.
 - Dr. Tamoghna Das, MD (Medicine), Assam Reg. No. 20276, consults at Medcare, North Bongaigaon.
@@ -126,9 +126,9 @@ A physician you can reach, who examines you and explains the plan, is worth more
 1. **Is an MD Medicine doctor the same as a general physician?**
    Not exactly. A general physician may hold only an MBBS degree, while an MD Medicine physician has three more years of specialist training in adult medicine. Both treat common illnesses, but an MD Medicine physician is trained for complex, long-term and multi-system problems, and for adults who take many medicines.
 2. **Can an MD Medicine physician treat heart problems?**
-   Yes, medically. An MD Medicine physician diagnoses and manages high BP, heart failure, palpitations and heart risk with medicines and tests such as ECG and echocardiography. Procedures such as angiography, stenting, pacemakers and bypass surgery are done by cardiologists and cardiac surgeons, and the physician refers you when one is needed.
+   Yes, medically. An MD Medicine physician diagnoses and manages high BP, heart failure, palpitations and heart risk with medicines and tests such as ECG and echocardiography. This includes people with a known blocked artery, a stent or a valve problem, who are followed up with ECG, echo and medicine review. Procedures such as angiography, stenting, pacemakers and bypass surgery are done in a hospital cardiology unit, and the physician decides when one is needed.
 3. **Should I see an MD Medicine doctor or a specialist first?**
-   For several long-term problems, or symptoms that do not point to one organ, an MD Medicine physician is usually a sensible first doctor. For a known heart blockage, an injury or a condition already under a specialist, go to that specialist. The full decision guide is on the physician or specialist page.
+   Start with an MD Medicine physician for almost any adult medical problem, including heart problems, a known heart blockage, a lump or joint pain. The physician decides if and when a specialist is needed. Pregnancy is the exception and is looked after by an obstetrician, with the physician alongside. The full guide is on the physician or specialist page.
 4. **How often should someone with a chronic condition see a physician?**
    Most people with diabetes, high BP or thyroid disease need a review every 1 to 3 months until stable, then every 3 to 6 months. Your doctor sets the schedule based on your readings, medicines and complications. Come sooner if symptoms change, a new medicine causes problems or home readings stay high.
 5. **How do I check a doctor's registration in Assam?**

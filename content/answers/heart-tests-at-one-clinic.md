@@ -77,7 +77,7 @@ A cuff and small recorder measure BP every 15 to 30 minutes through a normal day
 
 Patients from Kokrajhar, Chirang, Dhubri, Goalpara and Barpeta often combine a consultation, ECG, echo and HbA1c in one day, and plan the Holter or BP return with the clinic.
 
-### What these tests cannot do, and when a cardiologist is needed
+### What these tests cannot do, and when a hospital procedure is needed
 
 - An ECG and echo at rest do not show the coronary arteries, so they cannot rule out blockages.
 - Treadmill testing and coronary angiography are not done at Medcare.

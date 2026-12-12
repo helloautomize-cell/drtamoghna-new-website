@@ -115,7 +115,7 @@ Stubborn BP is a puzzle with answers, and solving it protects your heart, brain 
 4. **Does salt in tea or khar matter for BP?**
    Yes. Salt in tea, khar, pickles, dried fish and papad all add sodium, which raises BP. Most Indians eat far more than the WHO limit of 5 g of salt a day. Cutting down slowly, using lemon, herbs and spices for taste, and checking packaged food labels can lower BP noticeably.
 5. **Which doctor should I see if my BP stays high on medicines?**
-   Start with an MD Medicine physician or your current doctor for a full review of readings, medicines and hidden causes, including a 24-hour BP test. A cardiologist, nephrologist or endocrinologist joins when a heart, kidney or hormone cause needs specialist tests or treatment. At Medcare, I explain when that is needed.
+   Start with an MD Medicine physician for a full review of readings, medicines and hidden causes, including a 24-hour BP test, ECG and echo. Most resistant BP is controlled this way. At Medcare, I decide if a heart, kidney or hormone cause needs any further specialist test.
 6. **Is a BP of 150/90 dangerous?**
    It is not an emergency, but it is above target for most adults, and if it stays there it raises the risk of stroke, heart attack, heart failure and kidney disease over time. Confirm it with home or 24-hour readings and see your doctor for a review of your treatment soon.
 

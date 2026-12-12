@@ -2,7 +2,7 @@
 
 ```yaml
 title: "Can a Physician Manage High BP and Heart Health?"
-description: "How to choose a physician for BP and heart health, what counts as high BP, how BP and the heart are checked at Medcare, and when a cardiologist is needed."
+description: "How to choose a physician for BP and heart health, what counts as high BP, how BP and the heart are checked at Medcare, and when a procedure is needed."
 url: "/answers/can-a-physician-manage-bp-and-heart-health/"
 h1: "High Blood Pressure and Heart Health: Physician Care in Bongaigaon"
 category: "Patient answers"
@@ -35,7 +35,7 @@ Look for a doctor who:
 2. **Checks the organs** BP can damage: heart, kidneys, eyes and brain.
 3. **Reviews all your medicines,** including painkillers and other tablets that raise BP.
 4. **Explains your target** and how you will get there.
-5. **Knows when to refer** to a cardiologist for angiography, stents, a pacemaker or a treadmill test.
+5. **Follows heart patients long term,** including people with stents or valve disease, and decides when a procedure such as angiography or a pacemaker is needed.
 
 At Medcare, Dr. Tamoghna Das, MBBS, MD (Medicine), Assam Reg. No. 20276, with a Post Graduate Fellowship in Clinical Echocardiography, checks heart risk using BP, sugar, cholesterol, age and other factors, and uses ECG, echo, Holter and 24-hour BP when useful. When angiography, a pacemaker or a treadmill test is needed, he explains why and helps you choose a hospital.
 
@@ -75,7 +75,7 @@ All the heart tests are explained together on [heart tests under one roof](/answ
 
 ### Can an MD Medicine physician manage BP and heart problems?
 
-Yes, for most people. An MD Medicine physician diagnoses and manages high BP, heart risk, heart failure and palpitations with medicines and tests. A cardiologist is needed for chest pain suggesting blocked arteries, angiography and stents, pacemakers and some rhythm treatments, and valve or heart surgery. At Medcare, a weekly heart failure clinic is run by Dr. Das. If your BP stays high despite treatment, see [BP still above 150/90 on medicines](/health-library/resistant-hypertension-bp-high-despite-medicines/).
+Yes, for most people. An MD Medicine physician diagnoses and manages high BP, heart risk, heart failure and palpitations with medicines and tests. Chest pain on exertion, known blocked arteries, people with stents and valve disease are seen and followed up at Medcare, with ECG and echo at the clinic. Procedures such as angiography, stenting, pacemakers and heart surgery are done in a hospital, and Dr. Das decides when one is needed and helps you choose where to go. At Medcare, a weekly heart failure clinic is run by Dr. Das. If your BP stays high despite treatment, see [BP still above 150/90 on medicines](/health-library/resistant-hypertension-bp-high-despite-medicines/).
 
 ### How often should BP be checked?
 
@@ -115,7 +115,7 @@ BP control is quiet, steady work that protects your heart, brain and kidneys for
 5. **How often should I check BP at home?**
    When BP is being diagnosed or adjusted, take two readings one minute apart, morning and evening, for 7 days before your visit, sitting quietly for 5 minutes first. Once BP is stable, a few readings a week are usually enough. Use a validated upper-arm machine and bring the readings to the clinic.
 6. **Will I need a cardiologist for high BP?**
-   Most people with high BP do not. A physician can diagnose and treat it and check the heart with ECG and echo. You need a cardiologist if you have chest pain suggesting blocked arteries, need angiography, a stent, a pacemaker or a treadmill test, or have a serious valve or rhythm problem.
+   Most people with high BP do not. A physician diagnoses and treats it and checks the heart with ECG and echo. If you have chest pain, a valve problem or an irregular heartbeat, Dr. Das assesses that too, and decides if a procedure such as angiography or a pacemaker is needed.
 
 ### Related questions this page covers
 

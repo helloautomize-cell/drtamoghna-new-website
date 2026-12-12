@@ -2,7 +2,7 @@
 
 ```yaml
 title: "Fatty Liver on Ultrasound or High SGPT: What Next?"
-description: "Fatty liver on ultrasound or high SGPT? What it means, tests that check for scarring, how weight loss and food changes help, and when to see a specialist."
+description: "Fatty liver on ultrasound or high SGPT? What it means, tests that check for scarring, how weight loss and food changes help, and how a physician treats it."
 url: "/answers/fatty-liver-on-ultrasound-what-next/"
 h1: "Fatty Liver Treatment in Bongaigaon: Weight Management, Not Surgery"
 category: "Patient answers"
@@ -84,7 +84,7 @@ Liver enzymes often begin to fall within 3 to 6 months of steady weight loss and
 
 ### When a liver specialist is needed
 
-A gastroenterologist or hepatologist is needed when tests suggest significant scarring or cirrhosis, when hepatitis B or C is found, when enzymes stay high without a clear cause, or with jaundice, vomiting blood, black stools, a swollen abdomen or confusion. A visiting gastroenterologist, Dr. Tajuddin Farooqui, sees patients at Medcare on dates available on request.
+Most fatty liver is treated by the physician. Dr. Das decides if a gastroenterologist's opinion is needed, for example when tests suggest significant scarring or cirrhosis, or when an endoscopy is needed. Vomiting blood, black stools, deep jaundice or confusion are emergencies: call the clinic straight away, or call 108 or 112. A visiting gastroenterologist, Dr. Tajuddin Farooqui, sees patients at Medcare on dates available on request.
 
 ### In short
 

@@ -100,7 +100,7 @@ He has spoken at national and regional meetings of API and RSSDI, at the API Ass
 
 ### Is Dr. Tamoghna Das a cardiologist or diabetologist?
 
-No. He is an MD (Medicine) physician, also called an internist, with additional training in echocardiography, diabetic foot management and sleep apnoea. He diagnoses and manages medical conditions without surgery. When a specialist procedure is needed, he explains why and helps you choose where to go: a cardiologist for angiography, angioplasty, a pacemaker or a treadmill test; a surgeon for a deep foot infection or bariatric surgery; and a pulmonologist or gastroenterologist for complex lung or liver problems. More on this in [MD Medicine physician in Bongaigaon](/internal-medicine/).
+He is an MD (Medicine) physician, also called an internist, with a Post Graduate Fellowship in Clinical Echocardiography and additional training in diabetic foot management and sleep apnoea. He sees all heart-related problems, including people with known blocked arteries, stents and artificial (prosthetic) heart valves, and performs and reports echocardiography himself. He also looks after diabetes at every stage. He diagnoses and treats medical conditions without surgery; when a procedure such as angiography, angioplasty or a pacemaker, or an operation, is needed, he decides that, explains why and helps you choose where to go. More on this in [MD Medicine physician in Bongaigaon](/internal-medicine/).
 
 ### Where does he consult?
 
@@ -118,7 +118,7 @@ Patients come from Bongaigaon, Kokrajhar, Chirang, Dhubri, Goalpara, Barpeta and
 ### In short
 
 - Dr. Tamoghna Das holds an MBBS (2010) and MD (Medicine) (2015) from Gauhati Medical College and Hospital, with Assam Council of Medical Registration No. 20276.
-- He is an internal medicine physician, not a cardiologist or endocrinologist, with a Post Graduate Fellowship in Clinical Echocardiography.
+- He is an internal medicine physician with a Post Graduate Fellowship in Clinical Echocardiography, and he sees all heart-related problems, including known blocked arteries, stents and prosthetic valves.
 - He performs every echocardiogram at Medcare himself and co-authored a 2025 Indian Heart Journal study on early heart failure.
 - He consults at Medcare, Chapaguri Road, North Bongaigaon, Monday to Saturday.
 

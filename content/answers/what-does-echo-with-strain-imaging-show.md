@@ -95,7 +95,7 @@ Reduced strain is a warning, not a diagnosis of heart failure. The plan usually 
 - Medicine classes that protect the heart muscle, chosen by the doctor
 - A repeat echo, often after 6 to 12 months, on the same machine to compare strain
 
-If the echo shows a weak pump, significant valve disease or a cardiomyopathy, I explain when a cardiologist is needed. Related pages: [heart check for diabetes and BP](/health-library/heart-tests-for-people-with-diabetes/), [heart failure](/heart-health/heart-failure/) and [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
+If the echo shows a weak pump, valve disease, an artificial valve that needs checking or a cardiomyopathy, I treat it and follow it up with repeat echo, and decide if a procedure or surgery is needed. Related pages: [heart check for diabetes and BP](/health-library/heart-tests-for-people-with-diabetes/), [heart failure](/heart-health/heart-failure/) and [heart tests under one roof](/answers/heart-tests-at-one-clinic/).
 
 ### In short
 

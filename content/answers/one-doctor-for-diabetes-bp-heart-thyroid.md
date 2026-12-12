@@ -71,7 +71,7 @@ Targets are set for each person. Older adults and people who get low sugar episo
 HbA1c every 3 to 6 months, kidney tests and urine albumin once a year, an eye check once a year, a foot check at least once a year, and heart tests when the history or examination suggests them. The full diabetes schedule is on [diabetes care](/diabetes-care/), and BP care on [heart health and BP](/heart-health/).
 
 #### Knowing when a specialist is needed
-A physician refers for angiography, stents, pacemakers, surgery, or complex kidney, eye or lung disease. Read more on what an [MD Medicine physician](/internal-medicine/) does. If you already see a cardiologist, the physician works with your cardiologist and shares reports.
+The physician decides when a procedure or another specialist is needed, such as angiography, a stent, a pacemaker, surgery or dialysis, and continues your care afterwards. Read more on what an [MD Medicine physician](/internal-medicine/) does. If you already see a cardiologist, the physician works with your cardiologist and shares reports.
 
 ### My father has diabetes, high BP and a heart problem: where should we start?
 
@@ -120,11 +120,11 @@ Fewer clinics and one clear list of medicines can make life much easier for an o
 ### Frequently asked questions
 
 1. **Will I still need a cardiologist if a physician manages my diabetes and BP?**
-   Sometimes. A physician manages most high BP, heart risk and heart failure with medicines and tests. You need a cardiologist for angiography, stents, pacemakers or a treadmill test, or if you already have a known heart blockage. At Medcare, I explain when this is needed and help you choose a hospital.
+   Usually not for routine care. A physician manages high BP, heart risk, heart failure and the follow-up of people with a known heart blockage or a stent, with medicines, ECG and echo. Procedures such as angiography, stents or a pacemaker are done in a hospital; at Medcare, I explain when one is needed and help you choose a hospital.
 2. **How often should someone with diabetes and BP get their heart checked?**
    An ECG is usually done at diagnosis and then when symptoms or risk change. An echocardiogram is useful if there is breathlessness, swelling, an abnormal ECG, long-standing BP or diabetes, or a heart murmur. Your physician decides the timing based on your history, examination and earlier results, not on a fixed package.
 3. **Can one doctor manage fatty liver, BP, diabetes and joint pain together?**
-   Yes, for most people. These problems are often linked through weight and insulin resistance, so one plan for food, activity and medicines helps all of them. The physician checks liver tests, BP, sugar and joints together, and refers to a gastroenterologist or orthopaedic doctor if a specialist procedure is needed.
+   Yes, for most people. These problems are often linked through weight and insulin resistance, so one plan for food, activity and medicines helps all of them. The physician checks liver tests, BP, sugar and joints together, and decides if a specialist procedure is needed.
 4. **What if my parent is already seeing several doctors?**
    Bring all prescriptions and medicine strips to one long review. The physician makes a single list, spots duplicates or clashes, and writes to the other doctors where needed. Your parent does not have to stop seeing a specialist; the aim is that everyone works from the same up-to-date list.
 5. **Can medicines be reduced if they are reviewed together?**

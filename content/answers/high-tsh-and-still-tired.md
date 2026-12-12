@@ -2,7 +2,7 @@
 
 ```yaml
 title: "High TSH and Still Tired? When to Review Thyroid Treatment"
-description: "High TSH or thyroid medicine not working? What TSH and FT4 patterns mean, why TSH stays off target, goitre and nodules, and when to see a specialist."
+description: "High TSH or thyroid medicine not working? What TSH and FT4 patterns mean, why TSH stays off target, goitre and nodules, and how a physician treats them."
 url: "/answers/high-tsh-and-still-tired/"
 h1: "Thyroid Doctor in Bongaigaon: High TSH, Tiredness and Treatment That Isn't Working"
 category: "Patient answers"
@@ -15,15 +15,15 @@ datePublished: "2026-11-19"
 dateModified: "2026-11-19"
 readingTime: 7
 mainPage: "/thyroid-disorders/"
-directAnswer: "Abnormal TSH is usually managed by a physician: confirming the result, checking free T4 and thyroid antibodies, adjusting medicine and finding why levels stay off target. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), manages thyroid disorders at Medcare, often alongside diabetes or weight problems, and refers to an endocrinologist when needed."
+directAnswer: "Abnormal TSH is usually managed by a physician: confirming the result, checking free T4 and thyroid antibodies, adjusting medicine and finding why levels stay off target. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), manages thyroid disorders at Medcare, often alongside diabetes or weight problems, and decides if any further specialist care is needed."
 relatedLinks: [{"name": "Tiredness and anaemia", "href": "/internal-medicine/anaemia/"}, {"name": "Medical weight management", "href": "/weight-management/"}, {"name": "One doctor for diabetes, BP, heart and thyroid", "href": "/answers/one-doctor-for-diabetes-bp-heart-thyroid/"}, {"name": "Physician or specialist", "href": "/answers/md-medicine-doctor-or-specialist-first/"}]
 about: {"type": "MedicalCondition", "name": "Hypothyroidism"}
 ```
 
-**Who this page is for:** High TSH, tiredness or thyroid medicine that is not working? TSH and FT4 patterns, eight common reasons TSH stays abnormal, and when an endocrinologist is needed.
+**Who this page is for:** High TSH, tiredness or thyroid medicine that is not working? TSH and FT4 patterns, eight common reasons TSH stays abnormal, and how the physician treats it.
 
 **Quick answer**
-Abnormal TSH is usually managed by a physician: confirming the result, checking free T4 and thyroid antibodies, adjusting medicine and finding why levels stay off target. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), manages thyroid disorders at Medcare, often alongside diabetes or weight problems, and refers to an endocrinologist when needed.
+Abnormal TSH is usually managed by a physician: confirming the result, checking free T4 and thyroid antibodies, adjusting medicine and finding why levels stay off target. In Bongaigaon, Dr. Tamoghna Das, MD (Medicine), manages thyroid disorders at Medcare, often alongside diabetes or weight problems, and decides if any further specialist care is needed.
 
 Thyroid problems are among the most common reasons for blood tests in Assam, especially in women. Most are managed well with the right test interpretation, the right dose and the right way of taking the tablet.
 
@@ -65,11 +65,11 @@ Bring your tablet strip and tell the doctor exactly when and how you take it.
 
 ### Overactive thyroid (hyperthyroidism)
 
-Signs include weight loss despite a good appetite, palpitations, tremor, heat intolerance, sweating, loose stools and anxiety. Causes include Graves' disease, toxic nodules and thyroiditis. A physician confirms the diagnosis and starts initial treatment to control symptoms, and an endocrinologist is usually involved for long-term treatment, radioiodine or surgery. A fast irregular heartbeat with overactive thyroid needs a prompt ECG.
+Signs include weight loss despite a good appetite, palpitations, tremor, heat intolerance, sweating, loose stools and anxiety. Causes include Graves' disease, toxic nodules and thyroiditis. A physician confirms the diagnosis, treats it with tablets and follows it up, and decides if radioiodine or surgery is needed. A fast irregular heartbeat with overactive thyroid needs a prompt ECG.
 
 ### Thyroid swelling (goitre) and nodules
 
-A swelling in the front of the neck can be a goitre or a nodule. Most nodules are harmless. An ultrasound of the thyroid is the first test, and an FNAC (a fine needle sample) is advised when the ultrasound shows features that need checking. A rapidly growing lump, a hard fixed lump, a hoarse voice or difficulty swallowing needs early specialist review. Iodised salt has made iodine deficiency less common in Assam, but it still matters in some families.
+A swelling in the front of the neck can be a goitre or a nodule. Most nodules are harmless. An ultrasound of the thyroid is the first test, and an FNAC (a fine needle sample) is advised when the ultrasound shows features that need checking. A rapidly growing lump, a hard fixed lump, a hoarse voice or difficulty swallowing needs an early ultrasound and FNAC, and a surgeon's opinion if the results suggest it. Iodised salt has made iodine deficiency less common in Assam, but it still matters in some families.
 
 ### Thyroid with diabetes or weight problems
 
@@ -94,7 +94,7 @@ Thyroid hormone needs rise early in pregnancy. Women on thyroid tablets who plan
 - A high TSH with low FT4 means an underactive thyroid; one borderline result is usually repeated.
 - Thyroid tablets work only when taken on an empty stomach, away from tea, food, calcium and iron.
 - Tiredness has many causes besides the thyroid, and a physician checks them together.
-- Overactive thyroid, suspicious nodules and eye disease need an endocrinologist.
+- Overactive thyroid and nodules are checked and treated by the physician, who decides if radioiodine, surgery or another specialist is needed.
 
 ### Next step
 
