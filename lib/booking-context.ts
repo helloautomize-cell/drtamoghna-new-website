@@ -57,6 +57,8 @@ const PAGE_REASON: Record<string, ReasonSlug> = {
 
 /** Health Library article -> booking reason, matched on the topic slug. */
 const HL_REASON: [RegExp, ReasonSlug][] = [
+  [/thyroid|tsh|goitre|hypothyroid|hyperthyroid/, "thyroid"],
+  [/fatty-liver|sgpt|sgot|liver/, "fatty-liver"],
   [/sleep|snoring|apnea/, "sleep"],
   [/foot|neuropathy/, "diabetic-foot"],
   [/glp|semaglutide|tirzepatide|insulin|metformin|sglt2/, "cgm-insulin"],

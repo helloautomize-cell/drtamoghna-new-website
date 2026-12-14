@@ -212,6 +212,7 @@ export const megaMenus: MegaMenu[] = [
 ];
 
 export const headerLinks: NavLink[] = [
+  { label: "Health Library", href: "/health-library/" },
   { label: "Dr. Das", href: "/dr-tamoghna-das/" },
   { label: "Visiting doctors", href: "/visiting-doctors/" },
   { label: "About", href: "/about/" },

@@ -9,6 +9,7 @@ h1: "Fatty liver and liver *disorders*"
 badge: liver
 about: { type: MedicalCondition, name: "Metabolic dysfunction-associated steatotic liver disease", alternateName: ["Fatty liver", "NAFLD", "MASLD"] }
 related: [/weight-management/, /diabetes-care/, /internal-medicine/]
+posts: [/health-library/fatty-liver-disease-guide/, /health-library/fatty-liver-grades/, /health-library/fatty-liver-diet/]
 dateModified: "2026-10-03"
 ```
 
