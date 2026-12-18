@@ -1,5 +1,5 @@
 import RouteLink from "@/components/RouteLink";
-import { CalendarDays } from "lucide-react";
+import { ArrowRight, CalendarDays } from "lucide-react";
 
 /**
  * The two-part Book button: teal icon block, deep slate label, single line.
@@ -23,7 +23,12 @@ export default function BookButton({
       <span className="ic">
         <CalendarDays size={22} strokeWidth={1.8} aria-hidden />
       </span>
-      <span className="lb">{label}</span>
+      <span className="lb">
+        {label}
+        <span className="bk-ar" aria-hidden="true">
+          <ArrowRight size={16} strokeWidth={2.4} />
+        </span>
+      </span>
     </RouteLink>
   );
 }
