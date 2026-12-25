@@ -33,7 +33,7 @@ wordCount: 863
 
 The main difference between asthma and COPD is that asthma narrows the airways on and off and is largely reversible, while COPD narrows them permanently and slowly worsens. The question comes up often, especially when an older person with a long cough is told they "have asthma". Getting the diagnosis right matters, because the treatment and the long-term outlook differ.
 
-This article is part of our complete guide: [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
+This article is part of our complete guide, [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
 
 ### How do asthma and COPD differ?
 

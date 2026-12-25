@@ -33,7 +33,7 @@ wordCount: 894
 
 Yes, non-smokers can get COPD, and in India it is common. "She never smoked a day in her life" is something doctors hear often. The kitchen fire has been a major silent source of lung damage for generations.
 
-This article is part of our complete guide: [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
+This article is part of our complete guide, [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
 
 ### How does chulha smoke harm the lungs?
 

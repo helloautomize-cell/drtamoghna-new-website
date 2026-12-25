@@ -33,7 +33,7 @@ wordCount: 929
 
 A chronic cough is tiring, embarrassing and disrupts sleep. Cough syrups often give only short relief because they do not treat the cause. Finding the cause is what brings lasting relief, and most causes can be found and treated by your physician.
 
-This article is part of our complete guide: [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
+This article is part of our complete guide, [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
 
 ### How long is too long for a cough?
 

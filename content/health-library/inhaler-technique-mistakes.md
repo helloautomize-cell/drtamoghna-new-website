@@ -33,7 +33,7 @@ wordCount: 902
 
 Good inhaler technique matters as much as the medicine inside. If the medicine stays in your mouth or throat instead of reaching your lungs, it cannot work, and it may seem as though the inhaler has "failed".
 
-This article is part of our complete guide: [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
+This article is part of our complete guide, [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
 
 ### What types of inhalers are there?
 
@@ -46,16 +46,16 @@ This article is part of our complete guide: [Asthma and COPD: Differences, Sympt
 
 ### What are the most common inhaler mistakes?
 
-1. Not shaking the MDI before use
-2. Not breathing out fully before inhaling
-3. Pressing too early or too late, so the spray hits the mouth or the air
-4. Breathing in too fast with an MDI, so the spray hits the throat
-5. Breathing in too gently with a DPI, so the powder is not drawn in
-6. Not holding the breath after inhaling
-7. Breathing out into a DPI, which can make the powder damp and clumped
-8. Taking two puffs too quickly without waiting
-9. Not rinsing the mouth after a steroid inhaler
-10. Using an empty inhaler without checking the dose counter
+1. **Not shaking the MDI** before use
+2. **Not breathing out fully** before inhaling
+3. **Pressing too early or too late**, so the spray hits the mouth or the air
+4. **Breathing in too fast with an MDI**, so the spray hits the throat
+5. **Breathing in too gently with a DPI**, so the powder is not drawn in
+6. **Not holding the breath** after inhaling
+7. **Breathing out into a DPI**, which can make the powder damp and clumped
+8. **Taking two puffs too quickly** without waiting
+9. **Not rinsing the mouth** after a steroid inhaler
+10. **Using an empty inhaler** without checking the dose counter
 
 ### How do you use a metered-dose inhaler correctly?
 

@@ -32,7 +32,7 @@ wordCount: 861
 
 A spirometry test, often called a lung function test or PFT, gives a clear picture of how well your lungs move air. Many people with long-term cough or breathlessness have never had one, even though it is quick and simple.
 
-This article is part of our complete guide: [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
+This article is part of our complete guide, [Asthma and COPD: Differences, Symptoms, Diagnosis and Treatment](/health-library/asthma-and-copd-guide/).
 
 ### Why is spirometry done?
 
