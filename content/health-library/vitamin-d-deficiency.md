@@ -33,7 +33,7 @@ wordCount: 913
 
 Vitamin D deficiency is one of the most common findings on blood tests in India. It is often blamed for every ache, and it is sometimes over-treated. Knowing when it matters, and when the ache has another cause, helps you get the right care.
 
-This article is part of our complete guide: [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
+This article is part of our complete guide, [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
 
 ### What does vitamin D do?
 

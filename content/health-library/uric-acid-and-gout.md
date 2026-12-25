@@ -33,7 +33,7 @@ wordCount: 957
 
 High uric acid and gout are increasingly common in India as diets change and obesity and diabetes rise. Gout is very treatable, but many people treat only the painful attacks and never address the underlying uric acid.
 
-This article is part of our complete guide: [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
+This article is part of our complete guide, [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
 
 ### What is uric acid?
 

@@ -32,7 +32,7 @@ wordCount: 939
 
 Knee pain after 40 is very common, especially in women. Many people assume nothing can be done, but most knee pain improves noticeably with the right exercises, weight management and sensible pain relief, all of which your physician can guide.
 
-This article is part of our complete guide: [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
+This article is part of our complete guide, [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
 
 ### What causes knee pain after 40?
 

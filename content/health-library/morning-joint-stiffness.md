@@ -33,7 +33,7 @@ wordCount: 876
 
 Morning stiffness in joints is something most people feel at some point. When it becomes a daily pattern, it is worth paying attention, because the duration and the joints involved can point to very different conditions.
 
-This article is part of our complete guide: [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
+This article is part of our complete guide, [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
 
 ### Why do joints feel stiff in the morning?
 

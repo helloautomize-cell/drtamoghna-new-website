@@ -32,7 +32,7 @@ wordCount: 896
 
 The key difference between rheumatoid arthritis and osteoarthritis is the cause: RA is the immune system attacking the joints, while OA is gradual wear of the cartilage. Both cause pain and stiffness, but they are very different diseases with different treatments, so telling them apart early matters.
 
-This article is part of our complete guide: [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
+This article is part of our complete guide, [Joint Pain and Arthritis: Types, Causes, Tests and Treatment](/health-library/joint-pain-and-arthritis/).
 
 ### How do RA and OA differ?
 
