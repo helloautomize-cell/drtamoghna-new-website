@@ -15,7 +15,7 @@ datePublished: "2026-12-11"
 dateModified: "2026-12-11"
 readingTime: 4
 related: [/asthma-copd/, /heart-health/echocardiography/, /health-check-ups/]
-posts: ["/health-library/asthma-and-copd-guide/", "/health-library/asthma-vs-copd/", "/health-library/chronic-cough-causes/"]
+posts: ["/health-library/asthma-and-copd-guide/", "/health-library/chronic-cough-causes/"]
 keywords: "COPD in non-smokers, chulha smoke lungs, household air pollution, biomass smoke COPD, COPD in women, post-TB lung disease, occupational dust"
 about: {"type": "MedicalCondition", "name": "Chronic obstructive pulmonary disease in non-smokers"}
 cluster: "Asthma and COPD"

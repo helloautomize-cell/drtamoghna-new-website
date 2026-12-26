@@ -49,6 +49,12 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [390, 640, 768, 1024, 1320, 1536],
   },
+  async redirects() {
+    return [
+      // Merged into the asthma and COPD guide (26 Dec 2026).
+      { source: "/health-library/asthma-vs-copd", destination: "/health-library/asthma-and-copd-guide/", permanent: true },
+    ];
+  },
   async rewrites() {
     // Old WordPress leftovers -> 410 Gone (app/api/gone/route.ts) so Google drops them fast.
     const gone = [

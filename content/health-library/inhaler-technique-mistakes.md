@@ -15,7 +15,7 @@ datePublished: "2026-12-07"
 dateModified: "2026-12-07"
 readingTime: 4
 related: [/asthma-copd/, /sleep-apnea/, /internal-medicine/]
-posts: ["/health-library/asthma-and-copd-guide/", "/health-library/spirometry-test/", "/health-library/asthma-vs-copd/"]
+posts: ["/health-library/asthma-and-copd-guide/", "/health-library/spirometry-test/"]
 keywords: "inhaler technique, how to use an inhaler, MDI technique, dry powder inhaler, spacer, rotacap, inhaler mistakes, asthma inhaler"
 about: {"type": "MedicalTherapy", "name": "Inhaler therapy"}
 cluster: "Asthma and COPD"

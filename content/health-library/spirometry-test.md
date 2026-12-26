@@ -15,7 +15,7 @@ datePublished: "2026-12-05"
 dateModified: "2026-12-05"
 readingTime: 4
 related: [/asthma-copd/, /health-check-ups/, /heart-health/]
-posts: ["/health-library/asthma-and-copd-guide/", "/health-library/asthma-vs-copd/", "/health-library/inhaler-technique-mistakes/"]
+posts: ["/health-library/asthma-and-copd-guide/", "/health-library/inhaler-technique-mistakes/"]
 keywords: "spirometry test, lung function test, PFT, FEV1, FVC, FEV1/FVC ratio, spirometry for asthma, spirometry for COPD"
 about: {"type": "MedicalTest", "name": "Spirometry"}
 cluster: "Asthma and COPD"
@@ -36,7 +36,7 @@ This article is part of our complete guide, [Asthma and COPD: Differences, Sympt
 
 ### Why is spirometry done?
 
-- To diagnose [asthma or COPD](/health-library/asthma-vs-copd/)
+- To diagnose [asthma or COPD](/health-library/asthma-and-copd-guide/)
 - To tell asthma and COPD apart
 - To measure how severe airway narrowing is
 - To track lung health over time

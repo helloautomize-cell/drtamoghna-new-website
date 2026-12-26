@@ -15,7 +15,7 @@ datePublished: "2026-12-01"
 dateModified: "2026-12-01"
 readingTime: 15
 related: [/asthma-copd/, /sleep-apnea/, /heart-health/echocardiography/]
-posts: ["/health-library/asthma-vs-copd/", "/health-library/spirometry-test/", "/health-library/inhaler-technique-mistakes/", "/health-library/chronic-cough-causes/", "/health-library/copd-in-non-smokers/"]
+posts: ["/health-library/spirometry-test/", "/health-library/inhaler-technique-mistakes/", "/health-library/chronic-cough-causes/", "/health-library/copd-in-non-smokers/"]
 keywords: "asthma and COPD, asthma symptoms, COPD symptoms, spirometry, inhaler treatment, breathlessness, wheezing, chronic bronchitis, emphysema, GINA, GOLD"
 about: {"type": "MedicalCondition", "name": "Asthma and chronic obstructive pulmonary disease (COPD)"}
 cluster: "Asthma and COPD"
@@ -86,7 +86,24 @@ Unlike asthma, the narrowing in COPD does not fully reverse. It tends to worsen 
 | Spirometry after reliever inhaler | Improves significantly | Improves little |
 | Course | Can be well controlled; many symptom-free periods | Progressive, but can be slowed |
 
-Some people have features of both, called asthma-COPD overlap. This is more common in older smokers with a history of asthma. Our guide on [asthma or COPD](/health-library/asthma-vs-copd/) goes through the differences in more depth.
+#### What clues come from your history?
+
+Doctors often get strong clues from the story alone.
+
+- A 25-year-old with wheezing during dust exposure and colds, and a family history of allergy, most likely has asthma.
+- A 60-year-old with years of morning cough and phlegm, who smoked bidis or cooked on a chulha for decades, most likely has COPD.
+
+Real life is often less clear-cut, which is why testing matters.
+
+#### What is asthma-COPD overlap?
+
+Some people, often older adults with long-standing asthma who also smoked, have features of both. They may have partly reversible airway narrowing and daily symptoms. Treatment usually combines an inhaled steroid with long-acting bronchodilators.
+
+#### Is the outlook different?
+
+Asthma can usually be well controlled, with many people living symptom-free. COPD is progressive, but avoiding smoke, regular treatment, pulmonary rehabilitation and vaccines can slow decline and improve daily life.
+
+**Tip.** If you have been treated for "asthma" for years without a breathing test, ask for spirometry. It may change your diagnosis and your inhaler.
 
 ### What are the symptoms of asthma and COPD?
 
