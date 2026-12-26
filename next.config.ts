@@ -66,6 +66,19 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     const rules = [
+      // Share images and Markdown copies are for link previews and AI tools,
+      // not search results: keep them out of Google's index.
+      ...[
+        "/opengraph-image",
+        "/:path*/opengraph-image",
+        "/twitter-image",
+        "/:path*/twitter-image",
+        "/og/:path*",
+        "/:path(.*\\.md)",
+      ].map((source) => ({
+        source,
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      })),
       {
         source: "/:path*",
         headers: securityHeaders,

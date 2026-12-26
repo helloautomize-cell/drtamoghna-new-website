@@ -26,13 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: "weekly",
   });
-  // Plain-text endpoints; listed so AI crawlers discover them.
-  for (const path of ["/llms.txt", "/llms-full.txt"]) {
-    entries.push({
-      url: `${SITE_BASE}${path}`,
-      lastModified: new Date(),
-      changeFrequency: "weekly" as const,
-    });
-  }
+  // llms.txt and llms-full.txt stay out of the sitemap: it lists pages for
+  // search engines, and AI crawlers find those files at their usual paths.
   return entries;
 }

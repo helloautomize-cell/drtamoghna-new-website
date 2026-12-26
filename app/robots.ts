@@ -47,11 +47,11 @@ export default function robots(): MetadataRoute.Robots {
   }
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: ["/thank-you/", "/api/"] },
+      { userAgent: "*", allow: "/", disallow: ["/thank-you/", "/api/", "/*?_rsc="] },
       ...AI_BOTS.map((ua) => ({
         userAgent: ua,
         allow: "/",
-        disallow: ["/thank-you/", "/api/"],
+        disallow: ["/thank-you/", "/api/", "/*?_rsc="],
       })),
     ],
     sitemap: `${SITE_BASE}/sitemap.xml`,
