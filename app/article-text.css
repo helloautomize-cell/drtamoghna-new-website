@@ -1,0 +1,45 @@
+/* Article text (Health Library posts and patient answers): paragraph spacing,
+   list markers and visible links. Scoped to the article copy only, so cards,
+   chips, buttons and every other page keep their own styles. */
+.post > span > p,
+.post-body .psec > span > p {
+  margin: 0 0 14px;
+}
+.post-body .psec > span > ul,
+.post-body .psec > span > ol {
+  margin: 0 0 18px;
+  padding-left: 24px;
+}
+.post-body .psec > span > ul {
+  list-style: disc;
+}
+.post-body .psec > span > ol {
+  list-style: decimal;
+}
+.post-body .psec > span li {
+  margin: 7px 0;
+  padding-left: 4px;
+}
+.post-body .psec > span li::marker {
+  color: var(--primary);
+}
+.post-body .psec > span > ol > li::marker {
+  font-weight: 600;
+}
+.post > span a,
+.post-body .psec > span a,
+.post-body .faq-b a,
+.answer-lead a {
+  color: #0b5cc4;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.post > span a:hover,
+.post-body .psec > span a:hover,
+.post-body .faq-b a:hover,
+.answer-lead a:hover {
+  color: #08428c;
+  text-decoration-thickness: 2.5px;
+}

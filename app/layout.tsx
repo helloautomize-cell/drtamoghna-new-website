@@ -12,6 +12,7 @@ import RevealObserver from "@/components/RevealObserver";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import "./globals.css";
+import "./article-text.css";
 
 const figtree = Figtree({
   subsets: ["latin"],
